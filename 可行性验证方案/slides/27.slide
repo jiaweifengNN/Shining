@@ -1,0 +1,13 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', position: 'relative', overflow: 'hidden' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'radial-gradient(circle at 15% 50%, rgba(29,158,117,0.16) 0%, rgba(10,15,31,0) 60%)' }} />
+    <Box style={{ position: 'absolute', left: 60, top: 0, width: 1160, height: 720, flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 15, color: '#1D9E75', letterSpacing: 6, fontWeight: 'bold' }}>CHAPTER 04</Text>
+        <Text style={{ fontSize: 200, color: 'rgba(29,158,117,0.20)', fontWeight: 'bold', fontFamily: 'Arial', lineHeight: 1, marginTop: -10 }}>04</Text>
+        <Text style={{ fontSize: 58, color: '#FFFFFF', fontWeight: 'bold', marginTop: -70 }}>验证实例</Text>
+        <Text style={{ fontSize: 19, color: '#AEB9CE', marginTop: 16, lineHeight: 1.6, width: 860 }}>不用从零开始造数据。学术界已经把第一视角素材和考题都准备好了，甚至有一整套 benchmark 就叫「情景记忆」。</Text>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 30 }}>
+            <Box style={{ width: 44, height: 2, background: '#FFB454' }} />
+            <Text style={{ fontSize: 15, color: '#FFB454', letterSpacing: 2 }}>P27 - P29 · 3 页 · 素材、考题、评分卡</Text>
+        </Box>
+    </Box>
+</Slide>

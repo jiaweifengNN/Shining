@@ -1,0 +1,62 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>IDEA 01 · 不可改写的重演</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>可以动手，但历史不许改</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 14 }} />
+    </Box>
+
+    <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.4)', borderRadius: 10, padding: '10px 22px', marginTop: 12 }}>
+        <Text style={{ fontSize: 14.5, color: '#E8EDF7', lineHeight: 1.4 }}>
+            交互不是为了改变结局，而是为了让你确认 <Text style={{ color: '#FFB454', fontWeight: 'bold' }}>这件事真的发生过</Text>。多元宇宙是每条线都不同；我们的历史只有一条，且已经发生。
+        </Text>
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 16, marginTop: 14 }}>
+        <Box style={{ flex: 1, background: '#131C33', border: '1px solid #26324E', borderLeft: '3px solid #D85A30', borderRadius: 10, padding: '12px 16px', flexDirection: 'column', gap: 6 }}>
+            <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline' }}>
+                <Text style={{ fontSize: 15, color: '#FFFFFF', fontWeight: 'bold' }}>历史层 · 只读</Text>
+                <Text style={{ fontSize: 11, color: '#D85A30', fontWeight: 'bold' }}>不可写</Text>
+            </Box>
+            <Text style={{ fontSize: 12, color: '#AEB9CE', lineHeight: 1.45 }}>L2 事件包 + 重演动画。带时间戳与哈希，只能看、能换角度，不能改。任何交互都不会写回这一层。</Text>
+        </Box>
+        <Box style={{ flex: 1, background: 'rgba(29,158,117,0.10)', border: '1px solid rgba(29,158,117,0.45)', borderLeft: '3px solid #1D9E75', borderRadius: 10, padding: '12px 16px', flexDirection: 'column', gap: 6 }}>
+            <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline' }}>
+                <Text style={{ fontSize: 15, color: '#FFFFFF', fontWeight: 'bold' }}>注脚层 · 可写</Text>
+                <Text style={{ fontSize: 11, color: '#1D9E75', fontWeight: 'bold' }}>属于你</Text>
+            </Box>
+            <Text style={{ fontSize: 12, color: '#AEB9CE', lineHeight: 1.45 }}>你的点击、评论、视角偏好、情绪标记。不是历史的一部分，是「此刻的你」留在历史旁边的东西。</Text>
+            <Text style={{ fontSize: 11.5, color: '#8FD9C0', lineHeight: 1.4, marginTop: 1 }}>副作用：这一层在持续采集「你会怎么看待这类事」——个人先验的来源</Text>
+        </Box>
+    </Box>
+
+    <Text style={{ fontSize: 12, color: '#8A97B0', letterSpacing: 2, marginTop: 13 }}>四种交互，全部不改变结局</Text>
+    <Box style={{ flexDirection: 'row', gap: 11, marginTop: 9 }}>
+        {[
+            { n: '①', t: '反应型', d: '踢一下画面里的人，他回头看你一眼，然后继续做他本来在做的事', c: '#4F46E5' },
+            { n: '②', t: '视角型', d: '绕到事件背后、蹲到翻倒垃圾桶的高度、把三秒钟慢放成三十秒', c: '#22D3EE' },
+            { n: '③', t: '填充型', d: '往那只已经翻倒的垃圾桶里丢垃圾——此刻的你和当时的事发生接触', c: '#FFB454' },
+            { n: '④', t: '探寻型', d: '点那个人问「他当时为什么踢」，模型给推测，并明确标注这是推测', c: '#1D9E75' },
+        ].map((r, i) => (
+            <Box key={i} style={{ flex: 1, background: '#131C33', border: '1px solid #26324E', borderRadius: 9, padding: '10px 13px', flexDirection: 'column', gap: 4 }}>
+                <Box style={{ flexDirection: 'row', alignItems: 'baseline', gap: 6 }}>
+                    <Text style={{ fontSize: 12, color: r.c, fontWeight: 'bold' }}>{r.n}</Text>
+                    <Text style={{ fontSize: 14, color: '#FFFFFF', fontWeight: 'bold' }}>{r.t}</Text>
+                </Box>
+                <Text style={{ fontSize: 11.5, color: '#AEB9CE', lineHeight: 1.42 }}>{r.d}</Text>
+            </Box>
+        ))}
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 14, marginTop: 13 }}>
+        <Box style={{ flex: 1, background: 'rgba(216,90,48,0.10)', border: '1px solid rgba(216,90,48,0.38)', borderRadius: 10, padding: '10px 18px' }}>
+            <Text style={{ fontSize: 12.5, color: '#F0A58C', lineHeight: 1.45 }}>
+                <Text style={{ fontWeight: 'bold', color: '#FFFFFF' }}>风险：</Text>交互会让「真实」变可疑——能动手，用户会怀疑整段都是编的。
+            </Text>
+        </Box>
+        <Box style={{ flex: 1.55, background: 'rgba(79,70,229,0.12)', border: '1px solid rgba(79,70,229,0.42)', borderRadius: 10, padding: '10px 18px' }}>
+            <Text style={{ fontSize: 12.5, color: '#E8EDF7', lineHeight: 1.45 }}>
+                <Text style={{ fontWeight: 'bold', color: '#FFFFFF' }}>三个解：</Text>① 拒绝时给理由——「这件事已经发生了」，而非「你不能这么做」　② 视觉分层——历史暖色实心，你的动作半透明　③ <Text style={{ color: '#FFB454', fontWeight: 'bold' }}>原始证物按钮</Text>：一键回到当时那一帧原始画面
+            </Text>
+        </Box>
+    </Box>
+</Slide>

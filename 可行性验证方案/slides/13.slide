@@ -1,0 +1,53 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>WHY NOBODY · 空缺成因</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>不是没人想到，是理性公司算下来不做划算</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 14 }} />
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 18, marginTop: 16 }}>
+        <Box style={{ flex: 1.3, flexDirection: 'column', gap: 9 }}>
+            <Text style={{ fontSize: 12, color: '#8A97B0', letterSpacing: 2 }}>三条结构性原因（真正让它不发生的力量）</Text>
+            {[
+                { n: '01', t: '端侧做减法 = 砍掉自己的收入', d: '全量上传，用得越多云成本越高，订阅费才合理；端侧筛掉 70%，上传几乎不变，就没有理由收订阅费。而硬件按出货估值、订阅按经常性收入估值，倍数差好几倍——做减法等于自降估值。' },
+                { n: '02', t: '三个能力其实都齐了，缺的是动机', d: '低功耗工程有（奇景把 5 mW 常驻做进了阿里 N1）、用户触达有（阿里、Meta 都在出货）、端侧取舍也被验证了（Looki 的 Sense 用打分代替生成，0.51 秒判 20 类事件）。没有一项做不到——但每一项被做出来的目的，都是让设备「醒过来」，不是让它「少记」。' },
+                { n: '03', t: '融资节奏奖励「多」、惩罚「少」', d: '10 年基金、前 3-4 年投完 → 里程碑制 → 每轮要 12-18 个月出进展。而硬件真实周期 18-24 个月。被压缩的只能是中间那段。「整天空记录 + 云端总结」演示炸裂，「我们筛掉了 70%」根本无法演示。' },
+            ].map((r, i) => (
+                <Box key={i} style={{ background: '#131C33', border: '1px solid #26324E', borderLeft: '3px solid #D85A30', borderRadius: 10, padding: '10px 16px', flexDirection: 'column', gap: 4 }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'baseline', gap: 9 }}>
+                        <Text style={{ fontSize: 11.5, color: '#D85A30', fontWeight: 'bold', fontFamily: 'Arial' }}>{r.n}</Text>
+                        <Text style={{ fontSize: 15, color: '#FFFFFF', fontWeight: 'bold' }}>{r.t}</Text>
+                    </Box>
+                    <Text style={{ fontSize: 12, color: '#AEB9CE', lineHeight: 1.5 }}>{r.d}</Text>
+                </Box>
+            ))}
+        </Box>
+        <Box style={{ flex: 0.82, flexDirection: 'column', gap: 9 }}>
+            <Text style={{ fontSize: 12, color: '#8A97B0', letterSpacing: 2 }}>四个加剧因素</Text>
+            {[
+                ['减法在营销上是负资产', '用户无法感知你少传了什么，只能感知你少给了一个功能'],
+                ['时间线错位得离谱', '低功耗感知这件兵器到 2026 年才齐：VD55G4 唤醒模式 2026-04 才有，奇景 5 mW 随阿里 N1 才量产；而 2024 正是 Humane 翻车、品类被打问号的那年'],
+                ['失败被错误归因', 'Humane 死于功耗与响应速度，行业记住的却是「AI 硬件是伪需求」'],
+                ['真正难的是脏活', '契约字段与阈值没有论文可引、没有开源可抄、demo 里也展示不出来'],
+            ].map((r, i) => (
+                <Box key={i} style={{ background: 'rgba(255,180,84,0.07)', border: '1px solid rgba(255,180,84,0.28)', borderRadius: 9, padding: '9px 14px', flexDirection: 'column', gap: 3 }}>
+                    <Text style={{ fontSize: 13, color: '#FFB454', fontWeight: 'bold' }}>{r[0]}</Text>
+                    <Text style={{ fontSize: 11.5, color: '#B8C2D4', lineHeight: 1.45 }}>{r[1]}</Text>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 14, marginTop: 13 }}>
+        <Box style={{ flex: 1, background: 'rgba(79,70,229,0.12)', border: '1px solid rgba(79,70,229,0.42)', borderRadius: 10, padding: '10px 20px' }}>
+            <Text style={{ fontSize: 13, color: '#E8EDF7', lineHeight: 1.45 }}>
+                所以真问题不是「有没有人做」，而是<Text style={{ color: '#FFB454', fontWeight: 'bold' }}>为什么没人做</Text>。答案是动机性的，不是能力性的。
+            </Text>
+        </Box>
+        <Box style={{ flex: 1.1, background: 'rgba(29,158,117,0.10)', border: '1px solid rgba(29,158,117,0.4)', borderRadius: 10, padding: '10px 20px' }}>
+            <Text style={{ fontSize: 13, color: '#E8EDF7', lineHeight: 1.45 }}>
+                这也意味着我们躲不开同样的引力：<Text style={{ color: '#FFB454', fontWeight: 'bold' }}>商业模式若不与上传量解耦，路线一定会被拉回「全量」</Text>。
+            </Text>
+        </Box>
+    </Box>
+</Slide>

@@ -1,0 +1,13 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', position: 'relative', overflow: 'hidden' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'radial-gradient(circle at 15% 50%, rgba(79,70,229,0.20) 0%, rgba(10,15,31,0) 60%)' }} />
+    <Box style={{ position: 'absolute', left: 60, top: 0, width: 1160, height: 720, flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 15, color: '#22D3EE', letterSpacing: 6, fontWeight: 'bold' }}>CHAPTER 03</Text>
+        <Text style={{ fontSize: 200, color: 'rgba(79,70,229,0.26)', fontWeight: 'bold', fontFamily: 'Arial', lineHeight: 1, marginTop: -10 }}>03</Text>
+        <Text style={{ fontSize: 58, color: '#FFFFFF', fontWeight: 'bold', marginTop: -70 }}>验证工作</Text>
+        <Text style={{ fontSize: 19, color: '#AEB9CE', marginTop: 16, lineHeight: 1.6, width: 840 }}>三步走，每一步的具体动作、花多久、产出什么、验收看哪几条。第一步只需要一台手机和一个周末。</Text>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 30 }}>
+            <Box style={{ width: 44, height: 2, background: '#FFB454' }} />
+            <Text style={{ fontSize: 15, color: '#FFB454', letterSpacing: 2 }}>P21 - P26 · 6 页 · 三步走 + 重演方法论</Text>
+        </Box>
+    </Box>
+</Slide>

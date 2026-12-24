@@ -1,0 +1,32 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>CHAPTER 03 · DATA PIPELINE</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>从光子到视频文件，一共七步</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center', gap: 20 }}>
+        <Box style={{ border: '1px solid #26324E', borderRadius: 12, background: '#101828', overflow: 'hidden' }}>
+            {[
+                ['01', '光电转换', '每个光电二极管把光子攒成电荷，光越亮、攒得越多', '量子效率 >80%'],
+                ['02', '读出电压', '浮置扩散节点把电荷变成电压，放大器就地放大', '每帧 5000 万次'],
+                ['03', '模数转换', '片上 ADC 把电压变成数字，定下明暗的"阶数"', '12-14 bit 精度'],
+                ['04', '高速传输', 'MIPI 接口把整帧数据搬出传感器芯片', '4K/240 的洪流'],
+                ['05', '图像处理', 'ISP 去马赛克、降噪、白平衡、HDR 合成、锐化', '每秒数万亿次运算'],
+                ['06', '压缩编码', 'H.265 把原始码流压小，人眼几乎看不出差别', '压缩掉约 98%'],
+                ['07', '显示与存储', '一路送进 OLED 屏幕取景，一路写进内置闪存', '103GB · Wi-Fi 6'],
+            ].map((r, i) => (
+                <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', padding: '12px 24px', borderBottom: i < 6 ? '1px solid #26324E' : 'none' }}>
+                    <Text style={{ fontSize: 17, color: '#22D3EE', fontWeight: 'bold', width: 56, fontFamily: 'Arial' }}>{r[0]}</Text>
+                    <Text style={{ fontSize: 18, color: '#FFFFFF', fontWeight: 'bold', width: 170 }}>{r[1]}</Text>
+                    <Text style={{ fontSize: 15, color: '#AEB9CE', flex: 1 }}>{r[2]}</Text>
+                    <Text style={{ fontSize: 15, color: '#FFB454', fontWeight: 'bold', width: 210, textAlign: 'right' }}>{r[3]}</Text>
+                </Box>
+            ))}
+        </Box>
+        <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.35)', borderRadius: 12, padding: '16px 28px' }}>
+            <Text style={{ fontSize: 18, color: '#E8EDF7', lineHeight: 1.5 }}>
+                光只负责忠实记录，<span style={{ color: '#FFB454', fontWeight: 'bold' }}>ISP 负责讨好眼睛</span>——画师脑子里那套"编解码"，在机器里由这几级电路分担。
+            </Text>
+        </Box>
+    </Box>
+</Slide>

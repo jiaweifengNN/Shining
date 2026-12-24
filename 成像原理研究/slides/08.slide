@@ -1,0 +1,12 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px', position: 'relative' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'radial-gradient(circle at 22% 45%, rgba(79,70,229,0.16) 0%, rgba(10,15,31,0) 60%)' }} />
+    <Box style={{ flexDirection: 'row', width: '100%', height: '100%', alignItems: 'center', gap: 64, position: 'relative' }}>
+        <Text style={{ fontSize: 150, fontWeight: 'bold', fontFamily: 'Arial', backgroundImage: 'linear-gradient(160deg, #4F46E5 20%, #22D3EE 100%)', backgroundClip: 'text', color: 'transparent', lineHeight: 1 }}>1.2</Text>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 18 }}>
+            <Text style={{ fontSize: 15, color: '#22D3EE', letterSpacing: 6, fontWeight: 'bold' }}>SECTION 1.2</Text>
+            <Text style={{ fontSize: 54, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.2 }}>把成像搬出大脑</Text>
+            <Box style={{ width: 44, height: 3, background: '#FFB454' }} />
+            <Text style={{ fontSize: 20, color: '#8A97B0', lineHeight: 1.6 }}>小孔成像让光自己画出倒像；随后化学与电子接力，把"眼睛"和"手"从链路里一件一件换掉。</Text>
+        </Box>
+    </Box>
+</Slide>

@@ -1,0 +1,13 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', position: 'relative', overflow: 'hidden' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'radial-gradient(circle at 15% 50%, rgba(255,180,84,0.15) 0%, rgba(10,15,31,0) 60%)' }} />
+    <Box style={{ position: 'absolute', left: 60, top: 0, width: 1160, height: 720, flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 15, color: '#FFB454', letterSpacing: 6, fontWeight: 'bold' }}>CHAPTER 02</Text>
+        <Text style={{ fontSize: 200, color: 'rgba(255,180,84,0.20)', fontWeight: 'bold', fontFamily: 'Arial', lineHeight: 1, marginTop: -10 }}>02</Text>
+        <Text style={{ fontSize: 58, color: '#FFFFFF', fontWeight: 'bold', marginTop: -70 }}>外部证据</Text>
+        <Text style={{ fontSize: 19, color: '#AEB9CE', marginTop: 16, lineHeight: 1.6, width: 860 }}>有人已经用 3,300 万美元融资、一年的真实使用、和一次被 Meta 收购的结局，替我们跑完了一场大实验。这一章读它的结果：哪些假设已经被证明，哪些坑是它替我们踩出来的。</Text>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 30 }}>
+            <Box style={{ width: 44, height: 2, background: '#FFB454' }} />
+            <Text style={{ fontSize: 15, color: '#FFB454', letterSpacing: 2 }}>P09 - P20 · 12 页 · 真实用户反馈 → 全球格局 → 空缺成因</Text>
+        </Box>
+    </Box>
+</Slide>

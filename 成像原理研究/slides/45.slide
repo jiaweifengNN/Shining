@@ -1,0 +1,33 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>RISK LIST · 诚实地列风险</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>这件事最可能死在哪</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center', gap: 14 }}>
+        {[
+            ['社交接受度', '身边人反感被持续记录——十年没解决，Meta 正重蹈', '红线', '隐私能力必须长在硬件/架构里（指示灯、本地可删、可一键暂停），不能是设置里的选项', '#D85A30'],
+            ['内容值不值得看', '普通一天的事件序列，重演出来可能依然无聊', '中风险', 'Events per Joule 只衡量「捕获了多少可理解事件」，不衡量「这些事件值不值得看」——这是产品侧要单独解决的问题', '#FFB454'],
+            ['商业模式', 'Narrative 死于买断硬件+免费云；云端理解是持续成本', '中风险', '第一天就定：订阅制，或端侧可独立导出原始事件流，二者至少占一个', '#FFB454'],
+            ['理解准确率的天花板', '云端"庄子逛商场吃烤肉"这类理解，当前大模型在复杂/模糊场景仍会误判', '中风险', '甜点曲线显示准确率在 60-100 kbps 饱和在 93-96%，意味着还有 4-7% 的事件会被理解错——需要给用户"纠错"入口', '#FFB454'],
+        ].map((r, i) => (
+            <Box key={i} style={{ flexDirection: 'row', gap: 16, alignItems: 'stretch' }}>
+                <Box style={{ width: 150, background: i === 0 ? '#2A1414' : '#131C33', border: '1px solid ' + (i === 0 ? '#D85A30' : '#26324E'), borderRadius: 10, padding: '12px 14px', justifyContent: 'center', flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 12, color: r[4], fontWeight: 'bold', letterSpacing: 1 }}>{r[2]}</Text>
+                    <Text style={{ fontSize: 15, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.3 }}>{r[0]}</Text>
+                </Box>
+                <Box style={{ flex: 1, background: '#131C33', border: '1px solid #26324E', borderRadius: 10, padding: '12px 16px', justifyContent: 'center' }}>
+                    <Text style={{ fontSize: 13, color: '#AEB9CE', lineHeight: 1.45 }}>{r[1]}</Text>
+                </Box>
+                <Box style={{ flex: 1.3, background: '#1A2642', border: '1px solid #3A4A74', borderRadius: 10, padding: '12px 16px', justifyContent: 'center' }}>
+                    <Text style={{ fontSize: 13, color: '#C4CDE0', lineHeight: 1.45 }}>{r[3]}</Text>
+                </Box>
+            </Box>
+        ))}
+        <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.35)', borderRadius: 12, padding: '14px 24px' }}>
+            <Text style={{ fontSize: 16, color: '#E8EDF7', lineHeight: 1.4 }}>
+                技术风险都有对策，<span style={{ color: '#FFB454', fontWeight: 'bold' }}>唯一的红线是信任</span>——这不是本次调研能回答的问题，是产品定义阶段必须回答的问题。
+            </Text>
+        </Box>
+    </Box>
+</Slide>

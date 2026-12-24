@@ -1,0 +1,17 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', position: 'relative', overflow: 'hidden' }}>
+    <Image src="assets/ch1-sensor.png" style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, objectFit: 'cover' }} />
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'linear-gradient(to top, rgba(6,10,22,0.95) 0%, rgba(6,10,22,0.72) 45%, rgba(6,10,22,0.45) 100%)' }} />
+    <Box style={{ position: 'absolute', left: 0, bottom: 0, width: 1280, height: 720, padding: '60px', flexDirection: 'column', justifyContent: 'flex-end' }}>
+        <Animation animType="fadeIn" duration={900}>
+            <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.5 }}>
+                成像的本质，两千年来只做了一件事：<br />
+                把人的器官，一件一件换成硅的器官。<br />
+                最后剩下的那一件，叫<span style={{ color: '#FFB454' }}>选择</span>。
+            </Text>
+        </Animation>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 30 }}>
+            <Box style={{ width: 44, height: 2, background: '#FFB454' }} />
+            <Text style={{ fontSize: 16, color: '#8A97B0' }}>第一章小结 · 下一个问题：如果不需要"看见"，还要不要换这么多器官？</Text>
+        </Box>
+    </Box>
+</Slide>

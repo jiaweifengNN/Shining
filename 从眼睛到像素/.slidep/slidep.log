@@ -1,0 +1,59 @@
+=== boot pid=11624 ts=2026-11-02 16:02:50.680 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js create 从眼睛到像素.pptx ===
+[2026-11-02 16:02:50.667] [INFO ] [pid=11624] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+=== boot pid=6812 ts=2026-11-02 16:12:40.340 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/01.slide ===
+[2026-11-02 16:12:40.338] [INFO ] [pid=6812] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:12:40.427] [INFO ] [pid=6812] [slide-version] fileId=sid_mvyz version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=14460 ts=2026-11-02 16:13:32.342 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/02.slide ===
+[2026-11-02 16:13:32.341] [INFO ] [pid=14460] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:13:32.396] [INFO ] [pid=14460] [slide-version] fileId=sid_mvyz version=1 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=6928 ts=2026-11-02 16:14:12.733 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/03.slide ===
+[2026-11-02 16:14:12.732] [INFO ] [pid=6928] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:14:12.791] [INFO ] [pid=6928] [slide-version] fileId=sid_mvyz version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=31472 ts=2026-11-02 16:15:29.618 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/04.slide ===
+[2026-11-02 16:15:29.617] [INFO ] [pid=31472] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:15:29.672] [INFO ] [pid=31472] [slide-version] fileId=sid_mvyz version=3 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=47768 ts=2026-11-02 16:16:02.635 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/04.slide --page-index 3 ===
+[2026-11-02 16:16:02.634] [INFO ] [pid=47768] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:16:02.689] [INFO ] [pid=47768] [slide-version] fileId=sid_mvyz version=4 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=42120 ts=2026-11-02 16:17:02.263 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/05.slide ===
+[2026-11-02 16:17:02.261] [INFO ] [pid=42120] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:17:02.319] [INFO ] [pid=42120] [slide-version] fileId=sid_mvyz version=5 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=42020 ts=2026-11-02 16:18:05.654 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/06.slide ===
+[2026-11-02 16:18:05.653] [INFO ] [pid=42020] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:18:05.710] [INFO ] [pid=42020] [slide-version] fileId=sid_mvyz version=6 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=34524 ts=2026-11-02 16:18:35.980 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/07.slide ===
+[2026-11-02 16:18:35.978] [INFO ] [pid=34524] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:18:36.033] [INFO ] [pid=34524] [slide-version] fileId=sid_mvyz version=7 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=43284 ts=2026-11-02 16:19:31.465 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/08.slide ===
+[2026-11-02 16:19:31.464] [INFO ] [pid=43284] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:19:31.566] [INFO ] [pid=43284] [slide-version] fileId=sid_mvyz version=8 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=3640 ts=2026-11-02 16:20:28.231 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/09.slide ===
+[2026-11-02 16:20:28.229] [INFO ] [pid=3640] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:20:28.289] [INFO ] [pid=3640] [slide-version] fileId=sid_mvyz version=9 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=50336 ts=2026-11-02 16:21:00.374 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/10.slide ===
+[2026-11-02 16:21:00.371] [INFO ] [pid=50336] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:21:00.433] [INFO ] [pid=50336] [slide-version] fileId=sid_mvyz version=10 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=42416 ts=2026-11-02 16:23:02.837 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/11.slide ===
+[2026-11-02 16:23:02.835] [INFO ] [pid=42416] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:23:02.960] [INFO ] [pid=42416] [slide-version] fileId=sid_mvyz version=11 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=20968 ts=2026-11-02 16:23:57.426 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/12.slide ===
+[2026-11-02 16:23:57.425] [INFO ] [pid=20968] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:23:57.490] [INFO ] [pid=20968] [slide-version] fileId=sid_mvyz version=12 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=48220 ts=2026-11-02 16:25:17.345 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/13.slide ===
+[2026-11-02 16:25:17.344] [INFO ] [pid=48220] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:25:17.412] [INFO ] [pid=48220] [slide-version] fileId=sid_mvyz version=13 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=45484 ts=2026-11-02 16:26:04.915 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/14.slide ===
+[2026-11-02 16:26:04.914] [INFO ] [pid=45484] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:26:04.969] [INFO ] [pid=45484] [slide-version] fileId=sid_mvyz version=14 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=34892 ts=2026-11-02 16:26:40.230 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/15.slide ===
+[2026-11-02 16:26:40.229] [INFO ] [pid=34892] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:26:40.327] [INFO ] [pid=34892] [slide-version] fileId=sid_mvyz version=15 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=15064 ts=2026-11-02 16:27:25.351 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/16.slide ===
+[2026-11-02 16:27:25.350] [INFO ] [pid=15064] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:27:25.427] [INFO ] [pid=15064] [slide-version] fileId=sid_mvyz version=16 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=48912 ts=2026-11-02 16:28:08.943 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/17.slide ===
+[2026-11-02 16:28:08.942] [INFO ] [pid=48912] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:28:09.010] [INFO ] [pid=48912] [slide-version] fileId=sid_mvyz version=17 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx
+=== boot pid=46440 ts=2026-11-02 16:28:43.618 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从眼睛到像素.pptx --dsl-file slides/18.slide ===
+[2026-11-02 16:28:43.617] [INFO ] [pid=46440] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-02 16:28:43.701] [INFO ] [pid=46440] [slide-version] fileId=sid_mvyz version=18 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从眼睛到像素\从眼睛到像素.pptx

@@ -1,0 +1,37 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>CHAPTER 01 · HUMAN CAMERA</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>把画师翻译成电路图：每个器官都有今天的名字</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center', gap: 22 }}>
+        <Box style={{ border: '1px solid #26324E', borderRadius: 12, background: '#101828', overflow: 'hidden' }}>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', padding: '12px 24px', background: 'rgba(79,70,229,0.30)' }}>
+                <Text style={{ fontSize: 16, color: '#C7D2F0', fontWeight: 'bold', width: 130 }}>环节</Text>
+                <Text style={{ fontSize: 16, color: '#C7D2F0', fontWeight: 'bold', width: 330 }}>画师用的是什么（1）</Text>
+                <Text style={{ fontSize: 16, color: '#C7D2F0', fontWeight: 'bold', width: 330 }}>Osmo Pocket 4P（2）</Text>
+                <Text style={{ fontSize: 16, color: '#C7D2F0', fontWeight: 'bold', width: 332 }}>一句话</Text>
+            </Box>
+            {[
+                ['镜头', '角膜 + 晶状体，瞳孔就是光圈', '6 片镜片组，f/2.0 大光圈', '都把发散的光收成一个清晰的像'],
+                ['传感器', '视网膜：1.2 亿个感光细胞', '1 英寸 CMOS：约 5000 万个光电二极管', '都把光强变成电信号'],
+                ['编解码', '大脑视觉皮层，边解码边修图', 'SoC 里的 ISP + NPU', '都把原始信号修成人眼爱看的画面'],
+                ['执行器', '手，20 多个关节协同', '云台电机 + 屏幕驱动 + 存储控制器', '都把结果"写"到介质上'],
+                ['存储', '画布和颜料，一张画只有一份', '103GB 内置闪存', '都让画面留得下来'],
+                ['显示', '观者的眼睛', '2 英寸 OLED', '多出来的一环：机器自己会"回看"'],
+            ].map((r, i) => (
+                <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', padding: '13px 24px', borderTop: '1px solid #26324E', background: i % 2 === 1 ? 'rgba(255,255,255,0.02)' : 'transparent' }}>
+                    <Text style={{ fontSize: 16, color: '#FFB454', fontWeight: 'bold', width: 130 }}>{r[0]}</Text>
+                    <Text style={{ fontSize: 16, color: '#DDE4F0', width: 330 }}>{r[1]}</Text>
+                    <Text style={{ fontSize: 16, color: '#DDE4F0', width: 330 }}>{r[2]}</Text>
+                    <Text style={{ fontSize: 15, color: '#8A97B0', width: 332 }}>{r[3]}</Text>
+                </Box>
+            ))}
+        </Box>
+        <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.35)', borderRadius: 12, padding: '16px 28px' }}>
+            <Text style={{ fontSize: 18, color: '#E8EDF7', lineHeight: 1.5 }}>
+                五个环节逐环对得上——所以问题从来不是"有没有成像"，而是<span style={{ color: '#FFB454', fontWeight: 'bold' }}>"每一环能跑多快"</span>。
+            </Text>
+        </Box>
+    </Box>
+</Slide>

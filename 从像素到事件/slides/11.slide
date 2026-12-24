@@ -1,0 +1,17 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', position: 'relative', overflow: 'hidden' }}>
+    <Image src="assets/ending.png" style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, objectFit: 'cover' }} />
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'linear-gradient(to bottom, rgba(6,10,22,0.92) 0%, rgba(6,10,22,0.62) 42%, rgba(6,10,22,0.10) 72%, rgba(6,10,22,0.25) 100%)' }} />
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 720, padding: '60px', flexDirection: 'column' }}>
+        <Animation animType="fadeIn" duration={900}>
+            <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.55 }}>
+                记录生活，但不记录精度。<br />
+                我们要的不是那一天<span style={{ color: '#FFB454' }}>"长什么样"</span>，<br />
+                而是那一天<span style={{ color: '#FFB454' }}>"发生了什么"</span>。
+            </Text>
+        </Animation>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 30 }}>
+            <Box style={{ width: 44, height: 2, background: '#FFB454' }} />
+            <Text style={{ fontSize: 16, color: '#8A97B0' }}>从像素到事件 · 成像原理研究 第二章 · 2026 年 11 月</Text>
+        </Box>
+    </Box>
+</Slide>

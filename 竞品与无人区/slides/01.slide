@@ -1,0 +1,21 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', position: 'relative', overflow: 'hidden' }}>
+    <Image src="assets/cover.png" style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, objectFit: 'cover' }} />
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'linear-gradient(to top, rgba(6,10,22,0.95) 0%, rgba(6,10,22,0.60) 40%, rgba(6,10,22,0.10) 72%, rgba(6,10,22,0.30) 100%)' }} />
+    <Box style={{ position: 'absolute', left: 0, bottom: 0, width: 1280, height: 720, padding: '60px', flexDirection: 'column', justifyContent: 'flex-end' }}>
+        <Animation animType="fadeIn" duration={700}>
+            <Text style={{ fontSize: 15, color: '#22D3EE', letterSpacing: 6, fontWeight: 'bold' }}>COMPETITIVE LANDSCAPE · 竞品调研</Text>
+        </Animation>
+        <Animation animType="floatIn" duration={800} delay={200}>
+            <Text style={{ fontSize: 76, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.15, marginTop: 18 }}>竞品与无人区</Text>
+        </Animation>
+        <Animation animType="fadeIn" duration={700} delay={500}>
+            <Text style={{ fontSize: 22, color: '#C9D4E8', marginTop: 16, lineHeight: 1.5 }}>有没有公司在做这台事件记录机？答案是：每块拼图都有人做，但没人拼完整</Text>
+        </Animation>
+        <Animation animType="fadeIn" duration={700} delay={750}>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 26 }}>
+                <Box style={{ width: 44, height: 2, background: '#FFB454' }} />
+                <Text style={{ fontSize: 17, color: '#FFB454', letterSpacing: 2 }}>成像原理研究 · 第三章 · 2026-11-04 全网调研</Text>
+            </Box>
+        </Animation>
+    </Box>
+</Slide>

@@ -1,0 +1,13 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', position: 'relative', overflow: 'hidden' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'radial-gradient(circle at 15% 50%, rgba(34,211,238,0.16) 0%, rgba(10,15,31,0) 60%)' }} />
+    <Box style={{ position: 'absolute', left: 60, top: 0, width: 1160, height: 720, flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 15, color: '#22D3EE', letterSpacing: 6, fontWeight: 'bold' }}>CHAPTER 01</Text>
+        <Text style={{ fontSize: 200, color: 'rgba(34,211,238,0.22)', fontWeight: 'bold', fontFamily: 'Arial', lineHeight: 1, marginTop: -10 }}>01</Text>
+        <Text style={{ fontSize: 58, color: '#FFFFFF', fontWeight: 'bold', marginTop: -70 }}>验证思路</Text>
+        <Text style={{ fontSize: 19, color: '#AEB9CE', marginTop: 16, lineHeight: 1.6, width: 840 }}>项目分成硬件和模型两半，中间靠「事件数据」连接。这一章先把这条缝说清楚，再回答一个更关键的问题：先动哪一半。</Text>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 30 }}>
+            <Box style={{ width: 44, height: 2, background: '#FFB454' }} />
+            <Text style={{ fontSize: 15, color: '#FFB454', letterSpacing: 2 }}>P03 - P08 · 6 页 · 契约、风险、路线</Text>
+        </Box>
+    </Box>
+</Slide>

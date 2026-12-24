@@ -1,0 +1,29 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px', position: 'relative' }}>
+    <Box style={{ position: 'absolute', top: 0, right: 0, width: 420, height: 420, background: 'radial-gradient(circle at 80% 20%, rgba(79,70,229,0.22) 0%, rgba(10,15,31,0) 70%)' }} />
+    <Box style={{ flexDirection: 'row', width: '100%', height: '100%', alignItems: 'center', gap: 64, position: 'relative' }}>
+        <Box style={{ width: 290, flexDirection: 'column', gap: 10 }}>
+            <Text style={{ fontSize: 56, color: '#FFFFFF', fontWeight: 'bold' }}>目录</Text>
+            <Text style={{ fontSize: 18, color: '#22D3EE', letterSpacing: 7, fontWeight: 'bold' }}>CONTENTS</Text>
+            <Box style={{ width: 56, height: 3, background: '#FFB454', marginTop: 14 }} />
+            <Text style={{ fontSize: 14, color: '#8A97B0', marginTop: 20, lineHeight: 1.6 }}>一个验证方案，<br />四种材料：思路、证据、做法、实例。</Text>
+        </Box>
+        <Box style={{ flex: 1, flexDirection: 'column' }}>
+            {[
+                { num: '01', name: '验证思路', sub: '两个半边与一条缝：事件数据契约，以及为什么先验模型', page: 'P03 - P08', c: '#22D3EE' },
+                { num: '02', name: '外部证据', sub: 'Limitless 的实测、全球格局里空着的那一级，以及为什么没人走完', page: 'P09 - P20', c: '#FFB454' },
+                { num: '03', name: '验证工作', sub: '三步走的具体动作，以及重演该怎么做的技术参考', page: 'P21 - P26', c: '#4F46E5' },
+                { num: '04', name: '验证实例', sub: '现成能用的公开素材库、现成考题，和一张评分卡', page: 'P27 - P29', c: '#1D9E75' },
+                { num: '05', name: '创意池', sub: '还没被验证、但值得记住的点子，持续追加', page: 'P30 - P31', c: '#FFB454' },
+            ].map((c, i) => (
+                <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', padding: '19px 0', borderBottom: i < 4 ? '1px solid #26324E' : 'none' }}>
+                    <Text style={{ fontSize: 26, color: c.c, fontWeight: 'bold', width: 62, fontFamily: 'Arial' }}>{c.num}</Text>
+                    <Box style={{ flex: 1, flexDirection: 'column', gap: 4 }}>
+                        <Text style={{ fontSize: 24, color: '#FFFFFF', fontWeight: 'bold' }}>{c.name}</Text>
+                        <Text style={{ fontSize: 14.5, color: '#8A97B0' }}>{c.sub}</Text>
+                    </Box>
+                    <Text style={{ fontSize: 14, color: '#8A97B0' }}>{c.page}</Text>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+</Slide>

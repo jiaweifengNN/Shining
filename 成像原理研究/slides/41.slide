@@ -1,0 +1,34 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>LESSON · NARRATIVE CLIP 2012-2016</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>十年前死过一次：三条死因</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center', gap: 18 }}>
+        <Box style={{ background: '#131C33', border: '1px solid #26324E', borderRadius: 12, padding: '14px 24px' }}>
+            <Text style={{ fontSize: 15.5, color: '#AEB9CE', lineHeight: 1.55 }}>每 30 秒自动一拍 · 无屏幕 · 云端整理成「Moments」——概念上就是事件记录机的祖先。2012 众筹 55 万美元，2016 全线倒闭。</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', gap: 16 }}>
+            {[
+                ['死因一', '买断硬件 + 免费云', '一次性收入养不起永久服务器成本，云一关、产品即死', '今日已解', '云端理解成本暴跌，Looki 无订阅也活下来了'],
+                ['死因二', '普通人的一天没那么多可记', '一天两千张照片是个草垛，用户翻不动也不想翻', '部分已解', '漫画/Vlog 让平凡日子值得回看——但只有厂商说最受欢迎，缺第三方验证'],
+                ['死因三', '身边人反感被持续拍摄', '社交接受度从未解决，Google Glass 同期同样死于注视', '依然致命', 'Meta 正为此焦头烂额；隐私是设计红线，不是设置项'],
+            ].map((c, i) => (
+                <Box key={i} style={{ flex: 1, background: '#1A2642', border: '1px solid #3A4A74', borderRadius: 12, padding: '20px 22px', flexDirection: 'column', gap: 10 }}>
+                    <Text style={{ fontSize: 14, color: '#D85A30', fontWeight: 'bold', letterSpacing: 2 }}>{c[0]}</Text>
+                    <Text style={{ fontSize: 18.5, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.35 }}>{c[1]}</Text>
+                    <Text style={{ fontSize: 14.5, color: '#AEB9CE', lineHeight: 1.55 }}>{c[2]}</Text>
+                    <Box style={{ marginTop: 'auto', flexDirection: 'column', gap: 6, borderTop: '1px solid #3A4A74', paddingTop: 12 }}>
+                        <Text style={{ fontSize: 13.5, color: i === 2 ? '#D85A30' : (i === 1 ? '#FFB454' : '#1D9E75'), fontWeight: 'bold', letterSpacing: 1 }}>{c[3]}</Text>
+                        <Text style={{ fontSize: 14, color: '#C4CDE0', lineHeight: 1.5 }}>{c[4]}</Text>
+                    </Box>
+                </Box>
+            ))}
+        </Box>
+        <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.35)', borderRadius: 12, padding: '16px 28px' }}>
+            <Text style={{ fontSize: 18, color: '#E8EDF7', lineHeight: 1.5 }}>
+                死因一、二已被技术消化，死因三没有——<span style={{ color: '#FFB454', fontWeight: 'bold' }}>隐私必须长在架构里，不能是设置里的一个开关</span>。
+            </Text>
+        </Box>
+    </Box>
+</Slide>

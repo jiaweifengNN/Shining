@@ -1,0 +1,26 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px', position: 'relative' }}>
+    <Box style={{ position: 'absolute', top: 0, right: 0, width: 420, height: 420, background: 'radial-gradient(circle at 80% 20%, rgba(79,70,229,0.22) 0%, rgba(10,15,31,0) 70%)' }} />
+    <Box style={{ flexDirection: 'row', width: '100%', height: '100%', alignItems: 'center', gap: 70, position: 'relative' }}>
+        <Box style={{ width: 300, flexDirection: 'column', gap: 10 }}>
+            <Text style={{ fontSize: 58, color: '#FFFFFF', fontWeight: 'bold' }}>目录</Text>
+            <Text style={{ fontSize: 19, color: '#22D3EE', letterSpacing: 7, fontWeight: 'bold' }}>CONTENTS</Text>
+            <Box style={{ width: 56, height: 3, background: '#FFB454', marginTop: 14 }} />
+        </Box>
+        <Box style={{ flex: 1, flexDirection: 'column' }}>
+            {[
+                { num: '01', name: '从眼睛到像素', sub: '成像原理：画师 vs 大疆 Pocket 4P，光路与数据流拆解', page: 'P04 - P19' },
+                { num: '02', name: '从像素到事件', sub: '硬件设计评估：一台只需 55 mW 的事件记录机', page: 'P21 - P29' },
+                { num: '03', name: '竞品与无人区', sub: '有没有人在做这件事：竞品全景、证据分级与风险清单', page: 'P31 - P45' },
+            ].map((c, i) => (
+                <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', padding: '26px 0', borderBottom: i < 2 ? '1px solid #26324E' : 'none' }}>
+                    <Text style={{ fontSize: 26, color: '#22D3EE', fontWeight: 'bold', width: 62, fontFamily: 'Arial' }}>{c.num}</Text>
+                    <Box style={{ flex: 1, flexDirection: 'column', gap: 4 }}>
+                        <Text style={{ fontSize: 25, color: '#FFFFFF', fontWeight: 'bold' }}>{c.name}</Text>
+                        <Text style={{ fontSize: 15, color: '#8A97B0' }}>{c.sub}</Text>
+                    </Box>
+                    <Text style={{ fontSize: 15, color: '#8A97B0' }}>{c.page}</Text>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+</Slide>

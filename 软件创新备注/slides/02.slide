@@ -1,0 +1,27 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>HOW TO USE · 这份文档怎么用</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>这不是产品文档，是想法仓库</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 14 }} />
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 16, marginTop: 22 }}>
+        {[
+            { n: '01', t: '只记一层', d: '硬件是事件生成器，云端做重演，这份只管最后那层——手机 app。不讨论做成什么形状的硬件，也不讨论模型怎么训。', c: '#22D3EE', a: '34,211,238' },
+            { n: '02', t: '不追求结论', d: '想法先在这儿占一格。等它长成能被验证的假设，再搬进《可行性验证方案》去做实验。这里允许粗糙、允许自相矛盾。', c: '#FFB454', a: '255,180,84' },
+            { n: '03', t: '编号只增不减', d: 'S01 / S02 / S03…，每页一个点子，不设上限。新页插在封底之前，旧页不改写——想法也是不可改写的。', c: '#1D9E75', a: '29,158,117' },
+        ].map((r, i) => (
+            <Box key={i} style={{ flex: 1, background: `rgba(${r.a},0.08)`, border: '1px solid #26324E', borderTop: `3px solid ${r.c}`, borderRadius: 12, padding: '20px 22px', flexDirection: 'column', gap: 10, height: 300 }}>
+                <Text style={{ fontSize: 26, color: r.c, fontWeight: 'bold', fontFamily: 'Arial' }}>{r.n}</Text>
+                <Text style={{ fontSize: 21, color: '#FFFFFF', fontWeight: 'bold' }}>{r.t}</Text>
+                <Text style={{ fontSize: 13.5, color: '#AEB9CE', lineHeight: 1.65 }}>{r.d}</Text>
+            </Box>
+        ))}
+    </Box>
+
+    <Box style={{ background: 'rgba(79,70,229,0.13)', border: '1px solid rgba(79,70,229,0.45)', borderRadius: 10, padding: '13px 24px', marginTop: 20 }}>
+        <Text style={{ fontSize: 14, color: '#E8EDF7', lineHeight: 1.5 }}>
+            与《可行性验证方案》附录「创意池」的分工：<Text style={{ color: '#FFB454', fontWeight: 'bold' }}>那边记整个产品（硬件、契约、重演、商业），这边只记 app 这一层</Text>。一个点子该去哪个本子，看它主要改的是"设备"还是"界面"。
+        </Text>
+    </Box>
+</Slide>

@@ -1,0 +1,16 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', position: 'relative', overflow: 'hidden' }}>
+    <Image src="assets/ending.png" style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, objectFit: 'cover' }} />
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'linear-gradient(to top, rgba(6,10,22,0.95) 0%, rgba(6,10,22,0.72) 45%, rgba(6,10,22,0.45) 100%)' }} />
+    <Box style={{ position: 'absolute', left: 0, bottom: 0, width: 1280, height: 720, padding: '60px', flexDirection: 'column', justifyContent: 'flex-end' }}>
+        <Animation animType="fadeIn" duration={900}>
+            <Text style={{ fontSize: 36, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.55 }}>
+                行业的惯性，是让相机看得越来越清楚。<br />
+                真正的机会，是问一句：<span style={{ color: '#FFB454' }}>它需要看见吗？</span>
+            </Text>
+        </Animation>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 36 }}>
+            <Box style={{ width: 44, height: 2, background: '#FFB454' }} />
+            <Text style={{ fontSize: 16, color: '#8A97B0' }}>竞品与无人区 · 成像原理研究 第三章 · 2026 年 11 月</Text>
+        </Box>
+    </Box>
+</Slide>

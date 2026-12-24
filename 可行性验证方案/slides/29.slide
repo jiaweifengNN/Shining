@@ -1,0 +1,47 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>SCORECARD · 评分卡</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>只记三个数字，一周见分晓</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 16, marginTop: 22 }}>
+        {[
+            { n: '①', t: '相关性', q: '它记住的，是我在意的吗？', how: '每天从模型输出的事件里随机抽 10 条，人工标注「在意 / 不在意」，算比例', good: '≥ 60% 值得继续', bad: '≤ 30% 立即停手', c: '#1D9E75' },
+            { n: '②', t: '召回率', q: '我在意的，它漏了吗？', how: '每晚自己回想当天最在意的 3 件事，看模型有没有提到，算命中比例', good: '≥ 80% 核心事件不丢', bad: '连续两天漏掉主事件=判负', c: '#FFB454' },
+            { n: '③', t: '留存意愿', q: '我明天还想打开它吗？', how: '连续 7 天，每天睡前给一个 1-5 分的主观意愿，不解释理由', good: '均值 ≥ 3.5 且不下降', bad: '第 4 天就懒得看=产品性需求不成立', c: '#4F46E5' },
+        ].map((r, i) => (
+            <Box key={i} style={{ flex: 1, background: '#131C33', border: '1px solid #26324E', borderTop: '3px solid ' + r.c, borderRadius: 12, padding: '17px 19px', flexDirection: 'column', gap: 8 }}>
+                <Box style={{ flexDirection: 'row', alignItems: 'baseline', gap: 8 }}>
+                    <Text style={{ fontSize: 19, color: r.c, fontWeight: 'bold' }}>{r.n}</Text>
+                    <Text style={{ fontSize: 22, color: '#FFFFFF', fontWeight: 'bold' }}>{r.t}</Text>
+                </Box>
+                <Text style={{ fontSize: 13.5, color: r.c, fontWeight: 'bold', lineHeight: 1.4 }}>{r.q}</Text>
+                <Text style={{ fontSize: 12, color: '#AEB9CE', lineHeight: 1.45, flex: 1 }}>{r.how}</Text>
+                <Box style={{ borderTop: '1px solid #26324E', paddingTop: 8, flexDirection: 'column', gap: 4 }}>
+                    <Text style={{ fontSize: 11.5, color: '#8FD9C0' }}>✓ {r.good}</Text>
+                    <Text style={{ fontSize: 11.5, color: '#F0A58C' }}>✕ {r.bad}</Text>
+                </Box>
+            </Box>
+        ))}
+    </Box>
+
+    <Box style={{ background: 'rgba(79,70,229,0.14)', border: '1px solid rgba(79,70,229,0.48)', borderRadius: 12, padding: '16px 22px', marginTop: 20, flexDirection: 'column', gap: 8 }}>
+        <Text style={{ fontSize: 13.5, color: '#9A93F0', letterSpacing: 2, fontWeight: 'bold' }}>一页纸执行清单（可打印）</Text>
+        <Box style={{ flexDirection: 'row', gap: 24 }}>
+            {[
+                ['第 1 天', '手机拍一天第一视角素材，写好差分脚本'],
+                ['第 2 天', '拼出第一批 L2 事件包，接通多模态模型'],
+                ['第 3-7 天', '每天跑、每天记三个数，不做任何调优'],
+                ['第 8 天', '看趋势：三个数是否稳定在阈值以上'],
+                ['第 2 周', '字段存活审计，冻结 schema v0.1'],
+                ['第 3-10 周', 'STM32 U5 + VD55G4 打 EVT，跑三条验收线'],
+            ].map((r, i) => (
+                <Box key={i} style={{ flex: 1, flexDirection: 'column', gap: 3 }}>
+                    <Text style={{ fontSize: 11.5, color: '#FFB454', fontWeight: 'bold', letterSpacing: 1 }}>{r[0]}</Text>
+                    <Text style={{ fontSize: 11.5, color: '#DDE4F0', lineHeight: 1.4 }}>{r[1]}</Text>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+</Slide>

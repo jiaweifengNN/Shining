@@ -1,0 +1,51 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>PRIVACY COST · 隐私的账</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>那颗不能关的灯，是它最大的设计债</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 20, marginTop: 20 }}>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 10 }}>
+            <Text style={{ fontSize: 13, color: '#8A97B0', letterSpacing: 2 }}>用户描述到的具体摩擦</Text>
+            {[
+                ['灯必须亮、必须朝外、不能关', '白色录制灯可以调暗，但设计上不允许关闭——「戴的人看起来像个小灯塔」'],
+                ['每戴一次都要做一次选择', '告诉所有人？关掉？还是祈祷没人发现？——「没有舒服的中间选项」'],
+                ['它把佩戴者变成了房间的隐私管理员', '在会议室还能问一句「介意我记个笔记吗」，在游乐场、诊所、家庭聚餐就不行'],
+                ['「像桌上放了个窃听器」', '收购消息公布后，用户的第一反应是这句话'],
+                ['技术上很强，社交上很尴尬', '评测原话：privacy is technically strong but socially awkward'],
+            ].map((r, i) => (
+                <Box key={i} style={{ background: '#131C33', border: '1px solid #26324E', borderLeft: '3px solid #D85A30', borderRadius: 9, padding: '10px 14px', flexDirection: 'column', gap: 3 }}>
+                    <Text style={{ fontSize: 13.5, color: '#FFFFFF', fontWeight: 'bold' }}>{r[0]}</Text>
+                    <Text style={{ fontSize: 12, color: '#AEB9CE', lineHeight: 1.4 }}>{r[1]}</Text>
+                </Box>
+            ))}
+        </Box>
+
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 12 }}>
+            <Box style={{ background: 'rgba(79,70,229,0.14)', border: '1px solid rgba(79,70,229,0.48)', borderRadius: 12, padding: '16px 18px', flexDirection: 'column', gap: 8 }}>
+                <Text style={{ fontSize: 13, color: '#9A93F0', letterSpacing: 2, fontWeight: 'bold' }}>它自己已经证明过的判断</Text>
+                <Text style={{ fontSize: 14, color: '#E8EDF7', lineHeight: 1.55 }}>它的前身 Rewind 是<Text style={{ color: '#FFB454', fontWeight: 'bold' }}>录屏幕</Text>的（纯视觉产品，压缩 3750 倍）。做硬件时，它主动<Text style={{ color: '#FFB454', fontWeight: 'bold' }}>砍掉了视觉，只留音频</Text>——因为录音的隐私攻击感，比拍照低一个数量级。</Text>
+            </Box>
+            <Box style={{ background: 'rgba(29,158,117,0.10)', border: '1px solid rgba(29,158,117,0.45)', borderRadius: 12, padding: '16px 18px', flexDirection: 'column', gap: 9, flex: 1 }}>
+                <Text style={{ fontSize: 13, color: '#1D9E75', letterSpacing: 2, fontWeight: 'bold' }}>我们的位置：比它更靠前一步</Text>
+                <Text style={{ fontSize: 13.5, color: '#DDE4F0', lineHeight: 1.55 }}>我们做的是视觉，看似更危险。但产品定义里有两条<Text style={{ color: '#FFB454', fontWeight: 'bold' }}>结构性让步</Text>：</Text>
+                {[
+                    ['不还原画质', '160×120 到 320×240，且只保留变化帧。这些数据本身不构成「能认出人的照片」，从架构上限制了滥用空间'],
+                    ['不需要连续时间线', '只在有事时记录，没有 24 小时全量素材。调查权、取证权、家庭监控这些用途，天然做不了'],
+                ].map((r, i) => (
+                    <Box key={i} style={{ flexDirection: 'column', gap: 3 }}>
+                        <Text style={{ fontSize: 13, color: '#FFFFFF', fontWeight: 'bold' }}>{r[0]}</Text>
+                        <Text style={{ fontSize: 12, color: '#AEB9CE', lineHeight: 1.45 }}>{r[1]}</Text>
+                    </Box>
+                ))}
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.35)', borderRadius: 12, padding: '12px 24px', marginTop: 16 }}>
+        <Text style={{ fontSize: 14, color: '#E8EDF7', lineHeight: 1.4 }}>
+            验证时要把这条做成<Text style={{ color: '#FFB454', fontWeight: 'bold' }}>可测项</Text>：不是问用户「你在意隐私吗」（人人都会说在意），而是实测「拿到 30 张事件卡之后，你能不能认出是谁、能不能定位到具体门牌」。
+        </Text>
+    </Box>
+</Slide>

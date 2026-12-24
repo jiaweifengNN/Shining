@@ -1,0 +1,40 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>STANDARD DEEP DIVE · MPEG FCM</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>FCM 标准怎么定义"要编码器不要视频编码器"</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center', gap: 16 }}>
+        <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'center' }}>
+            {[
+                ['端侧', '神经网络前半段', '摄像头画面先过几层卷积，提取特征图，不是压缩像素', '#131C33', '#26324E', '#22D3EE'],
+                ['传输', '压缩特征流', '特征图比原始像素小得多，带宽降 85-90%，这是传输的对象', '#1A2642', '#3A4A74', '#FFB454'],
+                ['云端', '神经网络后半段', '接着跑剩下的网络层，直接输出任务结果（检测/识别/理解）', '#131C33', '#26324E', '#1D9E75'],
+            ].map((c, i) => (
+                <Box key={i} style={{ flex: 1, flexDirection: 'column', gap: 8 }}>
+                    <Box style={{ background: c[3], border: '1px solid ' + c[4], borderRadius: 12, padding: '16px 18px', flexDirection: 'column', gap: 6, minHeight: 120 }}>
+                        <Text style={{ fontSize: 13, color: c[5], fontWeight: 'bold', letterSpacing: 1 }}>{c[0]}</Text>
+                        <Text style={{ fontSize: 17, color: '#FFFFFF', fontWeight: 'bold' }}>{c[1]}</Text>
+                        <Text style={{ fontSize: 13, color: '#AEB9CE', lineHeight: 1.45 }}>{c[2]}</Text>
+                    </Box>
+                    {i < 2 && <Text style={{ textAlign: 'center', fontSize: 18, color: '#4F46E5' }}>→</Text>}
+                </Box>
+            ))}
+        </Box>
+        <Box style={{ flexDirection: 'row', gap: 16 }}>
+            <Box style={{ flex: 1, background: '#131C33', border: '1px solid #26324E', borderRadius: 12, padding: '16px 20px', flexDirection: 'column', gap: 6 }}>
+                <Text style={{ fontSize: 15.5, color: '#FFFFFF', fontWeight: 'bold' }}>VCM vs FCM，分工不同</Text>
+                <Text style={{ fontSize: 13.5, color: '#AEB9CE', lineHeight: 1.5 }}>VCM（面向机器的视频编码）已到国际标准草案 DIS 阶段，编码后画面仍可还原成视频，供机器+人混合使用；FCM 更彻底，特征流不可逆、不能回放成画面，机器专用——我们的事件记录机属于 FCM 阵营。</Text>
+            </Box>
+            <Box style={{ flex: 1, background: '#1A2642', border: '1px solid #3A4A74', borderRadius: 12, padding: '16px 20px', flexDirection: 'column', gap: 6 }}>
+                <Text style={{ fontSize: 15.5, color: '#FFFFFF', fontWeight: 'bold' }}>标准化的意义</Text>
+                <Text style={{ fontSize: 13.5, color: '#C4CDE0', lineHeight: 1.5 }}>ISO/IEC 23888 一旦定稿，意味着"只传特征不传像素"会有统一的互通格式——我们不需要自己发明一套协议，可以直接对接正在成形的国际标准，降低长期维护成本。</Text>
+            </Box>
+        </Box>
+        <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.35)', borderRadius: 12, padding: '16px 28px' }}>
+            <Text style={{ fontSize: 18, color: '#E8EDF7', lineHeight: 1.5 }}>
+                "要编码器、不要视频编码器"不是我们的发明，<span style={{ color: '#FFB454', fontWeight: 'bold' }}>是国际标准正在走的路——我们只是把它用在了消费场景</span>。
+            </Text>
+        </Box>
+    </Box>
+</Slide>

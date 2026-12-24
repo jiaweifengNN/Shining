@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一棵菜，一张网。｜电影的想法 · 片段 02</title>
+<style>
+:root{
+  --paper:#f3ead7;
+  --paper-hi:#faf4e6;
+  --paper-deep:#e7d8bc;
+  --ink:#1f2a24;
+  --ink-soft:#3c473f;
+  --muted:#766f5d;
+  --line:rgba(31,42,36,.2);
+  --green:#2c6b50;
+  --caramel:#b7582a;
+  --accent:#d04c32;
+  --ochre:#a78437;
+  --gold:#dba43a;
+  --berry:#c76678;
+  --apricot:#d9864b;
+  --salt:#4f7d9b;
+  --plum:#7b698e;
+  --pack:#5e7b86;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","STZhongsong","SimSun",serif;
+  --sans:"Noto Sans SC","HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:"Cascadia Mono","JetBrains Mono","SFMono-Regular",Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;min-height:100vh;overflow-x:hidden;
+  color:var(--ink);font-family:var(--sans);
+  background-color:var(--paper);
+  background-image:
+    radial-gradient(1100px 760px at 82% -8%,rgba(219,164,58,.16),rgba(219,164,58,0) 62%),
+    radial-gradient(900px 700px at -8% 102%,rgba(44,107,80,.09),rgba(44,107,80,0) 60%);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+::selection{background:rgba(183,88,42,.22)}
+.grain{
+  position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:.05;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.86' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+}
+button{font:inherit;color:inherit}
+button:focus-visible{outline:2px solid var(--caramel);outline-offset:4px}
+kbd{
+  display:inline-block;font-family:var(--mono);font-size:10.5px;line-height:1;
+  padding:4px 6px;border:1px solid rgba(31,42,36,.28);border-radius:4px;
+  background:rgba(250,244,230,.5);color:var(--ink-soft);
+}
+
+/* ---------- masthead ---------- */
+.mast{
+  position:relative;z-index:30;max-width:1620px;margin:0 auto;
+  padding:22px clamp(20px,3.6vw,56px) 14px;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+}
+.brand{display:flex;align-items:center;gap:11px;font-family:var(--serif);font-weight:700;font-size:16px;letter-spacing:.09em;white-space:nowrap}
+.brand-mark{
+  width:17px;height:17px;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(90deg,var(--green) 0 50%,var(--caramel) 50% 100%);
+  box-shadow:0 0 0 2px var(--paper),0 0 0 3px rgba(31,42,36,.32);
+}
+.brand .sep{font-family:var(--mono);font-weight:400;color:var(--muted);margin:0 1px}
+.brand-sub{font-family:var(--sans);font-weight:500;font-size:12.5px;letter-spacing:.15em;color:var(--muted)}
+.mast-right{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.12em;color:var(--muted);white-space:nowrap}
+.mast-tag{display:inline-flex;align-items:center;gap:9px}
+.mast-tag::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.mast-restart{
+  appearance:none;border:1px solid rgba(31,42,36,.22);background:transparent;border-radius:999px;
+  padding:8px 14px;font-size:12px;letter-spacing:.08em;color:var(--ink-soft);cursor:pointer;
+  transition:background .25s ease,border-color .25s ease;
+}
+.mast-restart:hover{background:rgba(31,42,36,.06);border-color:rgba(31,42,36,.4)}
+[hidden]{display:none !important}
+
+/* ---------- screens ---------- */
+.screen{display:none}
+.screen.active{display:block;animation:screenIn .6s cubic-bezier(.22,.61,.36,1) both}
+@keyframes screenIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+.eyebrow{
+  display:flex;align-items:center;gap:13px;margin:0;
+  font-size:12.5px;font-weight:500;letter-spacing:.2em;color:var(--muted);
+}
+.eyebrow::before{content:"";width:32px;height:1px;background:currentColor;opacity:.65;flex:0 0 auto}
+
+/* ---------- buttons ---------- */
+.btn{
+  appearance:none;border:1px solid var(--btn,#1f2a24);background:var(--btn,#1f2a24);color:#fbf5e8;
+  font-family:var(--sans);font-weight:600;font-size:16px;line-height:1;letter-spacing:.06em;
+  padding:17px 26px;border-radius:999px;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;gap:11px;white-space:nowrap;
+  box-shadow:0 10px 22px -14px rgba(31,42,36,.65);
+  transition:transform .25s ease,background .25s ease,color .25s ease,border-color .25s ease,box-shadow .25s ease;
+}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.09);box-shadow:0 14px 24px -14px rgba(31,42,36,.6)}
+.btn:active{transform:translateY(0)}
+.btn .ar{display:inline-block;font-family:var(--mono);font-weight:500;transition:transform .25s ease}
+.btn:hover .ar{transform:translateX(3px)}
+.btn.back:hover .ar{transform:translateX(-3px)}
+.btn.ghost{
+  background:transparent;color:var(--ink-soft);border-color:rgba(31,42,36,.26);box-shadow:none;
+  font-weight:500;font-size:14px;padding:12px 18px;letter-spacing:.04em;
+}
+.btn.ghost:hover{background:rgba(31,42,36,.06);filter:none;border-color:rgba(31,42,36,.42);transform:none}
+.btn.auto .ico{display:inline-block;font-size:9px;line-height:1;width:10px;text-align:center}
+.btn.auto .ico::before{content:"▶"}
+.btn.auto.on{background:var(--accent);border-color:var(--accent);color:#fff8ec}
+.btn.auto.on .ico::before{content:"Ⅱ"}
+.btn.auto.on:hover{background:var(--accent);filter:brightness(1.05)}
+.dot-sep{font-family:var(--mono);opacity:.55}
+
+/* ---------- intro ---------- */
+.intro-inner{
+  max-width:1580px;margin:0 auto;min-height:calc(100vh - 72px);
+  padding:clamp(6px,1.6vh,26px) clamp(22px,4.4vw,76px) clamp(24px,4vh,44px);
+  display:flex;flex-direction:column;justify-content:center;
+}
+.hero{display:grid;grid-template-columns:minmax(0,1.07fr) minmax(0,.93fr);align-items:center;gap:clamp(16px,3vw,52px)}
+.hero-title{
+  font-family:var(--serif);font-weight:700;font-size:clamp(68px,10.4vw,154px);
+  line-height:1.02;letter-spacing:-.015em;margin:26px 0 24px;
+  font-feature-settings:"palt" 0;
+}
+.hero-title .green{color:var(--green)}
+.hero-title .caramel{color:var(--caramel)}
+.hero-lede{font-family:var(--serif);font-weight:600;font-size:clamp(23px,2.25vw,34px);letter-spacing:.03em;line-height:1.4;margin:0 0 16px}
+.hero-desc{font-size:clamp(14.5px,1.12vw,17px);line-height:1.95;color:var(--ink-soft);margin:0 0 36px;max-width:33em}
+.hero-cta{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.hero-cta .btn{padding:20px 32px;font-size:17px}
+.hero-hint{font-size:12px;line-height:2;color:var(--muted);letter-spacing:.04em}
+.hero-art{position:relative;height:min(63vh,600px);min-height:430px}
+.hero-art::before{
+  content:"";position:absolute;left:4%;top:0;width:88%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle at 42% 38%,rgba(219,164,58,.24),rgba(219,164,58,0) 66%);pointer-events:none;
+}
+.peek{
+  position:absolute;background:var(--paper-hi);border:1px solid rgba(31,42,36,.15);
+  box-shadow:0 28px 50px -28px rgba(62,46,22,.48),0 3px 0 rgba(31,42,36,.05);
+  padding:18px 20px 16px;overflow:hidden;
+}
+.peek::after{
+  content:"";position:absolute;inset:7px;border:1px solid rgba(31,42,36,.08);pointer-events:none;
+}
+.peek-cab{
+  left:0;top:5%;width:56%;transform:rotate(-3.6deg);
+  background:linear-gradient(155deg,#fcf7eb,#f0e8d3);
+}
+.peek-cookie{
+  right:0;top:26%;width:69%;transform:rotate(2.4deg);
+  background:linear-gradient(155deg,#fbf1dd,#f0dfc4);
+}
+.peek header{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:11.5px;letter-spacing:.16em;color:var(--muted);margin-bottom:9px}
+.peek-tag{font-family:var(--serif);font-size:12.5px;letter-spacing:.12em;color:var(--ink-soft)}
+.peek svg{position:relative;z-index:1;display:block;width:100%;height:auto}
+.peek footer{position:relative;z-index:1;display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-top:8px;font-size:12px;letter-spacing:.05em;color:var(--ink-soft)}
+.peek footer b{font-family:var(--serif);font-weight:700;font-size:30px;line-height:.9;margin-right:5px}
+.peek-cab footer b{color:var(--green)}
+.peek-cookie footer b{color:var(--caramel)}
+.peek-note{color:var(--muted);letter-spacing:.06em}
+.intro-foot{
+  display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;
+  margin-top:clamp(20px,4vh,42px);font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--muted);
+}
+.intro-foot i{display:block;width:34px;height:1px;background:rgba(31,42,36,.25)}
+
+/* ---------- shared dock ---------- */
+.dock{position:relative}
+.rail{display:flex;gap:6px;height:3px;margin-bottom:17px}
+.rail span{flex:1;height:3px;border-radius:2px;background:rgba(31,42,36,.13);transition:background .45s ease}
+.cabbage .rail span.on{background:var(--green)}
+.cookie .rail span.on{background:var(--caramel)}
+.dock-top{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:9px}
+.counter{display:inline-flex;align-items:baseline;gap:9px;font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;color:var(--muted);white-space:nowrap}
+.counter b{font-family:var(--serif);font-weight:700;font-size:40px;line-height:.9;letter-spacing:0;color:var(--ink);min-width:1.15em;text-align:right}
+.counter .slash{opacity:.5;margin-right:2px}
+.dock-tag{font-size:11.5px;letter-spacing:.18em;color:var(--muted);white-space:nowrap}
+.dock-copy h3{font-family:var(--serif);font-weight:700;font-size:clamp(27px,2.45vw,36px);line-height:1.25;margin:0 0 8px;letter-spacing:.01em}
+.dock-copy p{margin:0;font-size:clamp(14.5px,1.18vw,17.5px);line-height:1.85;color:var(--ink-soft)}
+.dock-copy.enter{animation:copyIn .5s cubic-bezier(.22,.61,.36,1) both}
+@keyframes copyIn{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+.dock-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.dock-minor{display:flex;align-items:center;gap:12px}
+.keyhint{font-size:11px;color:var(--muted);letter-spacing:.03em;white-space:nowrap}
+
+/* ---------- cabbage act ---------- */
+.act-inner{max-width:1560px;margin:0 auto;padding:clamp(8px,2.2vh,28px) clamp(22px,4.2vw,68px) clamp(24px,4vh,46px)}
+.cab-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px 44px;flex-wrap:wrap}
+.act-title{font-family:var(--serif);font-weight:700;font-size:clamp(40px,4.7vw,74px);line-height:1.1;letter-spacing:-.012em;margin:15px 0 0}
+.act-lede{font-family:var(--serif);font-weight:600;font-size:clamp(17px,1.5vw,22px);line-height:1.72;letter-spacing:.03em;color:var(--ink-soft);margin:0 0 4px;text-align:right}
+.cab-stage{position:relative;margin:clamp(4px,1.4vh,16px) -6px clamp(6px,1.8vh,18px)}
+#cabbageSvg{display:block;width:100%;height:auto;overflow:visible}
+.cab-dock{padding-top:2px}
+.cab-dock-grid{display:flex;align-items:flex-end;justify-content:space-between;gap:28px 44px;flex-wrap:wrap}
+.cab-copy-wrap{flex:1 1 540px;min-width:0;max-width:820px}
+.cab-dock .dock-actions{flex:0 0 auto;flex-direction:column;align-items:flex-end;gap:13px}
+.cab-dock .btn.primary{padding:19px 32px;font-size:17px}
+.cabbage{--btn:var(--green)}
+
+/* cabbage svg */
+.cab-edge{
+  fill:none;stroke:var(--green);stroke-width:3;stroke-linecap:round;
+  stroke-dasharray:1;stroke-dashoffset:1;opacity:.9;
+  transition:stroke-dashoffset 1.05s cubic-bezier(.55,0,.25,1);
+}
+.cab-edge.lit{stroke-dashoffset:0}
+.cab-node{opacity:0;transition:opacity .5s ease}
+.cab-node.lit{opacity:1}
+.cab-node .dot{
+  fill:var(--paper);stroke:var(--green);stroke-width:3;
+  transform-box:fill-box;transform-origin:center;transform:scale(.2);
+  transition:transform .62s cubic-bezier(.34,1.56,.64,1),fill .35s ease,stroke .35s ease;
+}
+.cab-node.lit .dot{fill:var(--green);transform:scale(1)}
+.cab-node.you .dot{stroke:var(--accent)}
+.cab-node.you.lit .dot{fill:var(--accent);stroke:var(--accent)}
+.cab-node.fresh .dot{fill:var(--accent);stroke:var(--accent)}
+.cab-node .label{
+  font-family:var(--serif);font-weight:700;font-size:26px;fill:var(--ink);
+  paint-order:stroke;stroke:var(--paper);stroke-width:7px;stroke-linejoin:round;
+  transition:fill .4s ease;
+}
+.cab-node.fresh .label{fill:var(--accent)}
+.cab-node .meta{font-family:var(--mono);font-size:11px;letter-spacing:1.8px;fill:var(--muted)}
+.cab-node .halo{
+  fill:none;stroke:var(--accent);stroke-width:1.6;opacity:0;
+  transform-box:fill-box;transform-origin:center;
+}
+.cab-node.fresh .halo{animation:ping 1.7s cubic-bezier(.2,.55,.3,1) both}
+@keyframes ping{0%{opacity:.8;transform:scale(.55)}100%{opacity:0;transform:scale(2.7)}}
+.cab-caption{font-family:var(--mono);font-size:12px;letter-spacing:1.8px;fill:var(--green)}
+
+/* ---------- cookie act ---------- */
+.cookie{--btn:var(--caramel)}
+.cookie-wrap{width:100%;max-width:1620px;margin:0 auto;padding:0 clamp(10px,2vw,34px) clamp(12px,2vh,26px)}
+.map-wrap{position:relative;width:100%;aspect-ratio:1500/840;margin:0 auto}
+.map-scroll{position:absolute;inset:0}
+#cookieSvg{display:block;width:100%;height:100%;overflow:visible}
+.map-title{position:absolute;z-index:3;left:71.3%;top:4.6%;width:26.4%;pointer-events:none}
+.map-title .eyebrow{font-size:11.5px;letter-spacing:.17em;gap:10px}
+.map-title .eyebrow::before{width:24px}
+.map-title h2{
+  font-family:var(--serif);font-weight:700;font-size:clamp(32px,3.35vw,54px);
+  line-height:1.16;letter-spacing:-.005em;margin:12px 0 9px;color:var(--ink);
+}
+.map-title .map-sub{font-size:clamp(12px,.95vw,14.5px);line-height:1.7;letter-spacing:.05em;color:var(--muted);margin:0}
+.swipe-hint{display:none;font-size:11px;letter-spacing:.12em;color:var(--muted);margin:0}
+.cookie-dock{
+  position:absolute;z-index:4;right:2.7%;bottom:3.8%;width:41.5%;
+  background:linear-gradient(180deg,rgba(243,234,215,0) 0%,rgba(243,234,215,.94) 13%,var(--paper) 100%);
+  padding-bottom:2px;
+}
+.cookie-dock .rail{margin-bottom:14px}
+.cookie-dock .counter b{font-size:clamp(31px,2.45vw,41px)}
+.cookie-dock .dock-top{margin-bottom:8px}
+.cookie-dock .dock-copy h3{font-size:clamp(24px,2.15vw,34px);margin-bottom:7px}
+.cookie-dock .dock-copy p{font-size:clamp(13.5px,1.07vw,16.5px);line-height:1.78}
+.cookie-dock .dock-actions{margin-top:14px;justify-content:space-between;gap:12px;flex-wrap:nowrap}
+.cookie-dock .btn.primary{padding:15px 24px;font-size:clamp(14px,1.05vw,16px)}
+.cookie-dock .btn.ghost{padding:11px 15px;font-size:13px}
+.cookie-dock .keyhint{display:none}
+
+/* cookie svg */
+.fam-caramel{--fam:#b7582a}
+.fam-flour{--fam:#a78437}
+.fam-butter{--fam:#d49a2f}
+.fam-berry{--fam:#c76678}
+.fam-egg{--fam:#d9864b}
+.fam-salt{--fam:#4f7d9b}
+.fam-plum{--fam:#7b698e}
+.fam-pack{--fam:#5e7b86}
+.k-edge{
+  fill:none;stroke:var(--fam);stroke-width:2.2;stroke-linecap:round;
+  stroke-dasharray:1;stroke-dashoffset:1;opacity:0;
+  transition:stroke-dashoffset 1s cubic-bezier(.55,0,.22,1) var(--d,0ms),opacity .04s linear var(--d,0ms);
+}
+.k-edge.lit{stroke-dashoffset:0;opacity:.68}
+.k-edge.trunk{stroke-width:3.4}
+.k-edge.trunk.lit{opacity:.92}
+.k-edge.main{stroke-width:2.9}
+.k-edge.main.lit{opacity:.8}
+.k-edge.packedge{stroke-width:2.2}
+.k-edge.packedge.lit{opacity:.64}
+.k-node{opacity:0;transition:opacity .5s ease var(--d,0ms)}
+.k-node.lit{opacity:1}
+.k-node .dot{
+  fill:var(--fam);stroke:var(--paper);stroke-width:2;
+  transform-box:fill-box;transform-origin:center;transform:scale(.15);
+  transition:transform .62s cubic-bezier(.34,1.56,.64,1) var(--d,0ms);
+}
+.k-node.lit .dot{transform:scale(1)}
+.k-node.root .dot{fill:var(--accent);stroke:var(--paper);stroke-width:3}
+.k-node.trunk .dot{fill:var(--paper);stroke:var(--fam);stroke-width:3.1}
+.k-node.hub .dot{fill:var(--caramel);stroke:var(--paper);stroke-width:3}
+.k-node.main .dot{stroke-width:2.4}
+.k-node.sub .dot{fill:var(--paper);stroke:var(--fam);stroke-width:2.6}
+.k-node.leaf .dot{stroke-width:1.6}
+.k-node.fam-pack .dot{stroke-dasharray:2.5 2}
+.k-node .halo{
+  fill:none;stroke:var(--fam);stroke-width:1.6;opacity:0;
+  transform-box:fill-box;transform-origin:center;
+}
+.k-node.fresh .halo{animation:ping 1.75s cubic-bezier(.2,.55,.3,1) var(--d,0ms) both}
+.vlabel{
+  font-family:var(--serif);font-weight:700;fill:var(--ink);
+  paint-order:stroke;stroke:var(--paper);stroke-width:6px;stroke-linejoin:round;
+  transition:fill .35s ease;
+}
+.vlabel.sans{font-family:var(--sans);font-weight:500;stroke-width:5px}
+.k-node.fresh.main .vlabel{fill:var(--ink)}
+.vnote{font-family:var(--sans);font-weight:500;fill:var(--muted);letter-spacing:.06em;paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+
+/* ---------- shared ornament accent ---------- */
+.accent-text{color:var(--accent)}
+
+/* ---------- finale ---------- */
+.finale-inner{max-width:1500px;margin:0 auto;padding:clamp(6px,1.5vh,22px) clamp(22px,4.2vw,68px) 34px}
+.finale-head{display:flex;align-items:flex-end;justify-content:space-between;gap:26px 56px;flex-wrap:wrap;margin-bottom:clamp(16px,2.6vh,30px)}
+.finale-title{font-family:var(--serif);font-weight:700;font-size:clamp(44px,5.1vw,84px);line-height:1.08;letter-spacing:-.012em;margin:15px 0 0}
+.finale-title .g{color:var(--green)}
+.finale-title .c{color:var(--caramel)}
+.finale-side{max-width:26em;margin:0 0 6px;font-size:clamp(14px,1.1vw,16px);line-height:1.95;color:var(--ink-soft)}
+.finale-side strong{color:var(--ink);font-weight:600}
+.compare{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(14px,1.7vw,26px);align-items:stretch}
+.compare-card{
+  position:relative;display:flex;flex-direction:column;overflow:hidden;
+  border:1px solid rgba(31,42,36,.16);
+  padding:clamp(18px,1.9vw,28px) clamp(18px,2.2vw,32px) clamp(16px,1.7vw,24px);
+  min-height:clamp(230px,31vh,330px);
+}
+.cab-card{background:linear-gradient(150deg,rgba(44,107,80,.13),rgba(250,244,230,.78) 60%)}
+.cook-card{background:linear-gradient(150deg,rgba(183,88,42,.13),rgba(250,244,230,.78) 60%)}
+.card-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.card-head h3{font-family:var(--serif);font-weight:700;font-size:clamp(21px,1.9vw,29px);line-height:1.3;margin:0}
+.card-head .idx{font-family:var(--mono);font-size:11px;letter-spacing:.09em;color:var(--muted);white-space:nowrap}
+.card-visual{flex:1;display:flex;align-items:center;justify-content:center;min-height:84px;padding:8px 0 2px}
+.card-visual svg{display:block;width:100%;height:auto}
+.card-visual.net{height:clamp(150px,22vh,240px);padding:2px 0}
+.card-visual.net svg{height:100%;width:100%}
+.card-bottom{display:flex;align-items:flex-end;gap:clamp(14px,1.6vw,24px);margin-top:4px}
+.card-stat{display:flex;align-items:baseline;gap:8px;flex:0 0 auto}
+.card-stat b{font-family:var(--serif);font-weight:700;font-size:clamp(54px,4.9vw,84px);line-height:.84;letter-spacing:-.02em}
+.cab-card .card-stat b{color:var(--green)}
+.cook-card .card-stat b{color:var(--caramel)}
+.card-stat span{font-size:12px;line-height:1.65;letter-spacing:.07em;color:var(--muted);white-space:nowrap}
+.card-note{font-size:clamp(13px,1vw,15px);line-height:1.78;color:var(--ink-soft);margin:0 0 4px}
+.finale-close{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(14px,1.7vw,26px);align-items:center;margin-top:clamp(18px,2.7vh,32px)}
+.finale-close .small{font-size:clamp(13px,.98vw,15px);line-height:1.95;color:var(--muted);margin:0}
+.finale-close blockquote{margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(21px,2.15vw,33px);line-height:1.6;letter-spacing:.015em}
+.finale-close blockquote em{font-style:normal;color:var(--caramel);white-space:nowrap}
+.finale-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:clamp(16px,2.4vh,28px)}
+.finale-actions .btn.primary{background:var(--ink)}
+.finale-foot{display:flex;justify-content:space-between;align-items:flex-start;gap:24px 40px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:22px;padding-top:14px}
+.disclaimer{font-size:11.5px;line-height:1.8;color:var(--muted);margin:0;max-width:66em}
+.sign{font-family:var(--mono);font-size:10.5px;letter-spacing:.09em;color:var(--muted);white-space:nowrap;padding-top:2px}
+
+/* ---------- silhouette / mini diagrams ---------- */
+.sil-edge{fill:none;stroke:var(--fam);stroke-width:2.3;stroke-linecap:round;opacity:.5}
+.sil-dot{fill:var(--fam);opacity:.85}
+.sil-dot.hollow{fill:var(--paper-hi);stroke:var(--fam);stroke-width:2;opacity:1}
+.run .sil-edge{stroke-dasharray:1;stroke-dashoffset:1;animation:silDraw 1.15s cubic-bezier(.5,0,.3,1) forwards;animation-delay:calc(var(--i) * 24ms + 140ms)}
+@keyframes silDraw{to{stroke-dashoffset:0}}
+.sil-c-edge{fill:none;stroke:var(--green);stroke-width:2.6;stroke-linecap:round}
+.sil-c-dot{fill:var(--green)}
+.sil-c-dot.you{fill:var(--accent)}
+.run .sil-c-edge{stroke-dasharray:1;stroke-dashoffset:1;animation:silDraw 1.05s cubic-bezier(.5,0,.3,1) forwards;animation-delay:calc(var(--i) * 110ms + 120ms)}
+.run .sil-c-dot{opacity:0;animation:dotIn .45s cubic-bezier(.34,1.56,.64,1) forwards;animation-delay:calc(var(--i) * 110ms + 180ms)}
+@keyframes dotIn{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+
+.no-anim .cab-edge,.no-anim .cab-node,.no-anim .cab-node .dot,.no-anim .k-edge,.no-anim .k-node,.no-anim .k-node .dot{transition:none !important;animation:none !important}
+
+/* ---------- responsive ---------- */
+/* 桌面：矮屏（如 1366×768）时按可用高度收一点宽度，让整张网和按钮落在一屏里 */
+@media (min-width:1021px){
+  .map-wrap{width:min(100%, calc((100vh - 80px) * 1.785714));margin-left:auto;margin-right:auto}
+}
+@media (max-width:1180px){
+  .hero-title{font-size:clamp(64px,10vw,112px)}
+  .cookie-dock{width:43.5%;right:2.4%}
+  .map-title{left:71%;width:27%}
+  .cookie-dock .keyhint{display:none}
+  .card-stat span{white-space:normal}
+}
+@media (max-width:1020px){
+  .mast{padding-top:18px}
+  .mast-tag,.mast-dot,#mastChapter{display:none}
+  .hero{grid-template-columns:1fr;gap:26px}
+  .hero-art{height:340px;min-height:0;max-width:600px;width:100%;margin:4px auto 0}
+  .peek{padding:14px 16px 13px}
+  .peek footer b{font-size:25px}
+  .peek footer{font-size:11px}
+  .intro-foot{display:none}
+  .intro-inner{justify-content:flex-start;padding-top:16px}
+  .hero-title{font-size:clamp(64px,13vw,122px);margin:20px 0 18px}
+  .hero-desc br{display:none}
+  .act-lede{text-align:left}
+
+  .map-wrap{aspect-ratio:auto;display:flex;flex-direction:column}
+  .map-title{position:static;width:auto;order:1;padding:4px 10px 8px;pointer-events:auto}
+  .map-title h2{font-size:clamp(34px,6vw,50px);margin:10px 0 7px}
+  .map-title h2 br{display:none}
+  .map-title .map-sub{font-size:13.5px}
+  .swipe-hint{display:block}
+  .map-title .swipe-hint{margin-top:7px;color:var(--caramel);opacity:.8}
+  .cab-hint{text-align:right;padding:0 20px 12px;margin-top:-4px}
+  .map-scroll{position:relative;inset:auto;order:2;overflow-x:auto;overflow-y:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:8px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:rgba(183,88,42,.4) transparent}
+  #cookieSvg{width:100%;min-width:1060px;height:auto;aspect-ratio:1500/840}
+  .cookie-dock{position:static;width:auto;order:3;background:none;padding:20px 10px 4px}
+  .cookie-dock .dock-actions{flex-wrap:wrap;margin-top:16px}
+  .cookie-dock .btn.primary{padding:16px 24px;font-size:15.5px}
+  .cookie-dock .btn.auto{padding:12px 16px;font-size:13px}
+  .cookie-dock .keyhint{display:inline}
+  .cookie-dock .dock-copy p{font-size:15.5px}
+  .cookie-dock .dock-copy h3{font-size:29px}
+  .cookie-dock .counter b{font-size:36px}
+  .cookie-wrap{padding-left:0;padding-right:0;padding-bottom:20px}
+
+  .compare{grid-template-columns:1fr}
+  .finale-close{grid-template-columns:1fr;gap:14px}
+  .card-visual.net{height:230px}
+}
+@media (max-width:680px){
+  .mast{padding:16px 18px 8px}
+  .brand{font-size:14.5px;gap:9px}
+  .brand-sub{font-size:11px}
+  .mast-restart{padding:7px 12px;font-size:11px}
+  .intro-inner{padding-left:22px;padding-right:22px}
+  .eyebrow{font-size:11.5px;letter-spacing:.16em;gap:10px}
+  .eyebrow::before{width:24px}
+  .hero-title{font-size:clamp(62px,18vw,92px);margin-top:22px}
+  .hero-lede{font-size:23px}
+  .hero-desc{font-size:14.5px;line-height:1.9;margin-bottom:28px}
+  .hero-cta{gap:16px}
+  .hero-cta .btn{padding:17px 27px;font-size:16px}
+  .hero-hint{font-size:11.5px}
+  .hero-art{height:268px;margin-top:8px}
+  .peek{padding:11px 12px 10px}
+  .peek header{font-size:10px;letter-spacing:.1em;margin-bottom:5px}
+  .peek-tag{font-size:11px}
+  .peek footer{font-size:10px;margin-top:5px}
+  .peek footer b{font-size:21px}
+  .peek-cab{top:2%;width:57%}
+  .peek-cookie{top:28%;width:70%}
+  .act-inner{padding:12px 20px 30px}
+  .act-title{font-size:clamp(36px,10vw,50px);margin-top:12px}
+  .act-lede{font-size:17px}
+  .act-lede br{display:none}
+  .cab-stage{margin-left:-12px;margin-right:-12px;overflow:hidden}
+  #cabbageSvg{min-width:760px;width:760px;margin-left:0}
+  .cab-stage{overflow-x:auto;scrollbar-width:thin;scrollbar-color:rgba(44,107,80,.4) transparent}
+  .cab-dock-grid{display:block}
+  .dock-tag{font-size:10.5px;letter-spacing:.1em}
+  .cab-dock .dock-actions{flex-direction:column;align-items:stretch;margin-top:18px;gap:12px}
+  .cab-dock .btn.primary{width:100%;padding:18px 24px}
+  .cab-dock .dock-minor{justify-content:space-between}
+  .counter b{font-size:36px}
+  .dock-copy h3{font-size:27px}
+  .dock-copy p{font-size:15px;line-height:1.85}
+  .cookie-wrap{padding:0 0 20px}
+  .map-title{padding:8px 22px 4px}
+  .cookie-dock{padding:20px 22px 4px}
+  .cookie-dock .dock-actions{gap:12px}
+  .finale-inner{padding:8px 20px 28px}
+  .finale-title{font-size:clamp(40px,11.5vw,58px);margin-top:12px}
+  .finale-side{font-size:14px}
+  .compare-card{padding:18px 18px 18px}
+  .card-visual.net{height:180px}
+  .card-bottom{align-items:flex-start;flex-direction:column;gap:10px}
+  .card-stat b{font-size:64px}
+  .card-stat span{white-space:normal}
+  .finale-close blockquote{font-size:23px}
+  .finale-close blockquote br{display:none}
+  .finale-actions{gap:10px}
+  .finale-actions .btn.primary{padding:15px 22px;font-size:15px}
+  .sign{white-space:normal}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-delay:0ms !important;transition-duration:.01ms !important;transition-delay:0ms !important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<header class="mast">
+  <div class="brand"><span class="brand-mark" aria-hidden="true"></span><span>电影的想法</span><span class="sep">/</span><span class="brand-sub">片段 02</span></div>
+  <div class="mast-right">
+    <span class="mast-tag">互动动态样片</span><span class="mast-dot">·</span><span id="mastChapter">封面</span>
+    <button class="mast-restart" id="mastRestart" type="button" hidden>↺ 从头再来</button>
+  </div>
+</header>
+<main>
+
+<!-- ======================= 封面 ======================= -->
+<section class="screen intro" id="screen-intro" aria-label="封面">
+  <div class="intro-inner">
+    <div class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">片段 02 · 动画短片 ／ 互动动态样片</p>
+        <h1 class="hero-title"><span class="green">一棵菜</span>，<br><span class="caramel">一张网</span>。</h1>
+        <p class="hero-lede">从一口食物开始，往回追。</p>
+        <p class="hero-desc">自己煮的大白菜，你差一点就能看见它的一生；<br>店里买的一盒黄油曲奇，得追上一整部片子，才追到面粉。</p>
+        <div class="hero-cta">
+          <button class="btn primary" id="introStart" type="button">从一口开始 <span class="ar">→</span></button>
+          <span class="hero-hint">先煮白菜，再拆曲奇<br>也可以按 <kbd>空格</kbd> ／ <kbd>→</kbd> 一步步追</span>
+        </div>
+      </div>
+      <div class="hero-art run" aria-hidden="true">
+        <article class="peek peek-cab">
+          <header><span>01 ／ 大白菜</span><span class="peek-tag">一条线</span></header>
+          <svg id="peekLine" viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet" role="presentation"></svg>
+          <footer><span><b data-total="cabbage">7</b> 个环节</span><span>从种子，到你的嘴</span></footer>
+        </article>
+        <article class="peek peek-cookie">
+          <header><span>02 ／ 黄油曲奇</span><span class="peek-tag">一张网</span></header>
+          <svg id="peekNet" viewBox="0 0 1500 840" preserveAspectRatio="xMidYMid meet" role="presentation"></svg>
+          <footer><span><b data-total="cookies">40</b> 个环节</span><span class="peek-note">这版样片画出的示意</span></footer>
+        </article>
+      </div>
+    </div>
+    <div class="intro-foot" aria-hidden="true"><span>第一口 · 煮白菜</span><i></i><span>第二口 · 拆曲奇</span><i></i><span>最后 · 放在一起看</span></div>
+  </div>
+</section>
+
+<!-- ======================= 第一口：大白菜 ======================= -->
+<section class="screen act cabbage" id="screen-cabbage" aria-label="第一口：大白菜">
+  <div class="act-inner">
+    <div class="cab-head">
+      <div>
+        <p class="eyebrow">第一口 · 自己煮的大白菜</p>
+        <h2 class="act-title">先煮一颗大白菜。</h2>
+      </div>
+      <p class="act-lede">一条线。<br>从你的嘴，倒着走回土里。</p>
+    </div>
+    <div class="cab-stage" id="cabStage">
+      <svg id="cabbageSvg" viewBox="0 0 1400 330" preserveAspectRatio="xMidYMid meet" role="img" aria-label="大白菜的追溯路径：从吃下往回，到种子"></svg>
+    </div>
+    <p class="swipe-hint cab-hint" aria-hidden="true">← 左右滑动，看完整条线 →</p>
+    <div class="dock cab-dock" id="cabDock">
+      <div class="rail" id="cRail" aria-hidden="true"></div>
+      <div class="cab-dock-grid">
+        <div class="cab-copy-wrap">
+          <div class="dock-top">
+            <span class="counter"><b id="cCount">01</b><span><span class="slash">/</span> <span id="cTotal">07</span> 个环节</span></span>
+            <span class="dock-tag">第一口 · 大白菜</span>
+          </div>
+          <div class="dock-copy" id="cCopy" aria-live="polite"><h3>你吃下</h3><p>筷子夹起一片白菜。清甜、软烂。从这一口往回追。</p></div>
+        </div>
+        <div class="dock-actions">
+          <button class="btn primary back" id="cabNext" type="button"><span class="ar">←</span> 再往回追</button>
+          <div class="dock-minor">
+            <button class="btn ghost auto-toggle" type="button" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">自动播放</span></button>
+            <span class="keyhint"><kbd>空格</kbd> ／ <kbd>→</kbd> 也可以</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 第二口：黄油曲奇 ======================= -->
+<section class="screen act cookie" id="screen-cookie" aria-label="第二口：黄油曲奇">
+  <div class="cookie-wrap">
+    <div class="map-wrap" id="mapWrap">
+      <div class="map-scroll" id="mapScroll">
+        <svg id="cookieSvg" viewBox="0 0 1500 840" preserveAspectRatio="xMidYMid meet" role="img" aria-label="黄油曲奇的追溯网络：从咬下一口往回，经过货架、仓库、卡车、包装、烘烤到搅拌缸，再分出面粉、黄油、糖、鸡蛋、盐、其他配料与包装材料"></svg>
+      </div>
+      <div class="map-title">
+        <p class="eyebrow">第二口 · 店里买的</p>
+        <h2>再拆一盒<br>黄油曲奇。</h2>
+        <p class="map-sub">这一口，线开始分叉。</p>
+        <p class="swipe-hint cookie-hint" aria-hidden="true">← 左右滑动，看整张网 →</p>
+      </div>
+      <div class="dock cookie-dock" id="cookieDock">
+        <div class="rail" id="kRail" aria-hidden="true"></div>
+        <div class="dock-top">
+          <span class="counter"><b id="kCount">01</b><span><span class="slash">/</span> <span id="kTotal">40</span> 个环节</span></span>
+          <span class="dock-tag">第二口 · 黄油曲奇</span>
+        </div>
+        <div class="dock-copy" id="kCopy" aria-live="polite"><h3>先咬一口</h3><p>酥、甜、奶香。只用了一秒。现在，从这一口往回追。</p></div>
+        <div class="dock-actions">
+          <button class="btn primary back" id="cookieNext" type="button"><span class="ar">←</span> 从这一口往回追</button>
+          <div class="dock-minor">
+            <button class="btn ghost auto-toggle" type="button" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="lbl">自动播放</span></button>
+            <span class="keyhint"><kbd>空格</kbd> ／ <kbd>→</kbd></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 对照 ======================= -->
+<section class="screen finale" id="screen-finale" aria-label="把两口放在一起看">
+  <div class="finale-inner">
+    <div class="finale-head">
+      <div>
+        <p class="eyebrow">把两口放在一起看</p>
+        <h2 class="finale-title">一口是<span class="g">线</span>，一口是<span class="c">网</span>。</h2>
+      </div>
+      <p class="finale-side">不是谁好谁坏，也不是叫你戒掉曲奇。我们只是把同一件事——<strong>我吃的东西，从哪儿来</strong>——放在同一张纸上量一量。</p>
+    </div>
+    <div class="compare">
+      <article class="compare-card cab-card">
+        <div class="card-head"><h3>自己煮的大白菜</h3><span class="idx">01 ／ 一条线</span></div>
+        <div class="card-visual"><svg id="miniCabbage" viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg></div>
+        <div class="card-bottom">
+          <div class="card-stat"><b data-total="cabbage">7</b><span>个环节<br>一条线</span></div>
+          <p class="card-note">从种子到你，几乎一眼就能看到头。</p>
+        </div>
+      </article>
+      <article class="compare-card cook-card">
+        <div class="card-head"><h3>店里买的黄油曲奇</h3><span class="idx">02 ／ 一张网</span></div>
+        <div class="card-visual net"><svg id="miniCookie" viewBox="0 0 1500 840" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg></div>
+        <div class="card-bottom">
+          <div class="card-stat"><b data-total="cookies">40</b><span>个环节<br>这版样片画出的</span></div>
+          <p class="card-note">每一个节点，都还连着别的节点；每一根线，都通向别处。</p>
+        </div>
+      </article>
+    </div>
+    <div class="finale-close">
+      <p class="small">白菜背后也有种子、化肥、运输和卖菜的人。<br>曲奇也可能有一张很短的配料表。<br>真正拉开差距的，是你对它们的来路，能看见多少。</p>
+      <blockquote>一颗白菜，你差一点就能看见它的一生。<br>一盒曲奇，你得追上一整部片子，<em>才追到面粉。</em></blockquote>
+    </div>
+    <div class="finale-actions">
+      <button class="btn primary" id="finaleBack" type="button">回到封面 <span class="ar">↺</span></button>
+      <button class="btn ghost" id="finaleReplayCab" type="button">重看白菜</button>
+      <button class="btn ghost" id="finaleReplayCook" type="button">重拆曲奇</button>
+    </div>
+    <div class="finale-foot">
+      <p class="disclaimer">样片里的节点、分支和「<span data-total="cookies">40</span> 个环节」是为对照而画的示意，不是某一款产品的完整供应链；曲奇的配方与添加剂因产品而异，面粉与黄油的比例也各家不同——请以你手上那盒的实际配料表为准。</p>
+      <span class="sign">一棵菜，一张网 · 互动动态样片 v0.1 · 2026.12</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+(function(){
+'use strict';
+
+/* ============================================================
+   一、数据
+   ============================================================ */
+
+/* 大白菜：时间顺序从左到右；追溯时从右往左点亮 */
+var cabbageNodes = [
+  {id:'seed',   x:95,  y:215, label:'种子',      meta:'01 / SEED',        en:'SEED',        story:'再往回，是一粒种子。线到头了——你认识它的一生。'},
+  {id:'soil',   x:300, y:185, label:'土、水、肥', meta:'02 / SOIL',        en:'SOIL',        story:'土是床，水是饭，肥是力气。农家肥也好，化肥也好，都是这条线上的一环。'},
+  {id:'grow',   x:505, y:225, label:'一天天长',   meta:'03 / GROW',        en:'GROW',        story:'阳光、水和土里的养分，被它一天天卷进叶子里，长成一颗沉甸甸的菜。'},
+  {id:'pick',   x:705, y:190, label:'摘下',      meta:'04 / PICK',        en:'PICK',        story:'从土里起一棵菜，抖掉根上的泥，装进筐里。'},
+  {id:'kitchen',x:900, y:222, label:'来到厨房',   meta:'05 / KITCHEN',     en:'KITCHEN',     story:'从菜筐到砧板，再到灶台——不过几米路。'},
+  {id:'boil',   x:1095,y:185, label:'开水一煮',   meta:'06 / BOIL',        en:'BOIL',        story:'没有别的了：一锅滚水，几片叶子。'},
+  {id:'eat',    x:1300,y:215, label:'你吃下',     meta:'07 / YOU',         en:'EAT',         story:'筷子夹起一片白菜。清甜、软烂。从这一口往回追。'}
+];
+
+/* 黄油曲奇：节点（从嘴到源头，step = 第几次点击时亮起） */
+var cookieNodes = [
+  {id:'mouth',     x:1400, y:410, label:'你咬下一口', family:'accent', kind:'root',  step:0,  labelDy:48, fs:27},
+  {id:'shelf',     x:1292, y:410, label:'货架',       family:'caramel',kind:'trunk', step:1,  labelDy:36},
+  {id:'warehouse', x:1184, y:410, label:'仓库',       family:'caramel',kind:'trunk', step:2,  labelDy:36},
+  {id:'truck',     x:1076, y:410, label:'卡车',       family:'caramel',kind:'trunk', step:3,  labelDy:36},
+  {id:'pack',      x:968,  y:410, label:'包装',       family:'caramel',kind:'trunk', step:4,  labelDy:36},
+  {id:'oven',      x:858,  y:410, label:'烘烤',       family:'caramel',kind:'trunk', step:5,  labelDy:36},
+  {id:'hub',       x:748,  y:410, label:'搅拌缸',     family:'caramel',kind:'hub',   step:6,  labelDy:48, fs:25},
+
+  {id:'flour',  x:592, y:58,  label:'面粉',     family:'flour', kind:'main', step:7, labelDy:-19, fs:25},
+  {id:'butter', x:592, y:196, label:'黄油',     family:'butter',kind:'main', step:7, labelDy:-19, fs:25},
+  {id:'sugar',  x:592, y:334, label:'糖',       family:'berry', kind:'main', step:7, labelDy:-19, fs:25},
+  {id:'egg',    x:592, y:472, label:'鸡蛋',     family:'egg',   kind:'main', step:7, labelDy:-19, fs:25},
+  {id:'salt',   x:592, y:610, label:'盐',       family:'salt',  kind:'main', step:7, labelDy:-19, fs:25},
+  {id:'others', x:592, y:748, label:'其他配料', family:'plum',  kind:'main', step:7, labelDy:-19, fs:25, note:'看配料表', noteDy:32},
+
+  /* 面粉 */
+  {id:'mill',  x:456, y:50, label:'磨粉·精制', family:'flour', kind:'sub', step:8, labelDy:29},
+  {id:'wheat', x:326, y:62, label:'小麦',       family:'flour', kind:'sub', step:8, labelDy:30},
+  {id:'field', x:200, y:50, label:'麦田',       family:'flour', kind:'sub', step:8, labelDy:29},
+  {id:'seedW', x:74,  y:62, label:'种子',       family:'flour', kind:'sub', step:8, labelDy:30},
+  /* 黄油 */
+  {id:'cream', x:456, y:188, label:'稀奶油',     family:'butter', kind:'sub', step:8, labelDy:30},
+  {id:'milk',  x:326, y:200, label:'牛奶',       family:'butter', kind:'sub', step:8, labelDy:30},
+  {id:'cow',   x:200, y:188, label:'奶牛',       family:'butter', kind:'sub', step:8, labelDy:30},
+  {id:'feedB', x:74,  y:200, label:'饲料·牧草', family:'butter', kind:'sub', step:8, labelDy:30},
+  /* 糖 */
+  {id:'cane',   x:456, y:324, label:'甘蔗·甜菜', family:'berry', kind:'sub', step:9, labelDy:31},
+  {id:'refine', x:322, y:338, label:'压榨·精炼', family:'berry', kind:'sub', step:9, labelDy:31},
+  {id:'farmS',  x:190, y:324, label:'农田',       family:'berry', kind:'sub', step:9, labelDy:31},
+  /* 鸡蛋 */
+  {id:'eggFarm', x:456, y:462, label:'蛋鸡场',   family:'egg', kind:'sub', step:9, labelDy:31},
+  {id:'hen',     x:326, y:476, label:'蛋鸡',     family:'egg', kind:'sub', step:9, labelDy:31},
+  {id:'feedE',   x:200, y:462, label:'饲料',     family:'egg', kind:'sub', step:9, labelDy:31},
+  {id:'corn',    x:74,  y:474, label:'玉米·豆粕', family:'egg', kind:'sub', step:9, labelDy:31},
+  /* 盐 */
+  {id:'harvest', x:452, y:600, label:'采盐·晒盐', family:'salt', kind:'sub', step:10, labelDy:31},
+  {id:'mine',    x:310, y:616, label:'盐矿·盐湖', family:'salt', kind:'sub', step:10, labelDy:31},
+  {id:'sea',     x:186, y:600, label:'海水',       family:'salt', kind:'sub', step:10, labelDy:31},
+  /* 其他配料 */
+  {id:'plant', x:452, y:748, label:'配料厂', family:'plum', kind:'sub', step:10, labelDy:31},
+  {id:'leav',  x:318, y:668, label:'膨松剂',   family:'plum', kind:'leaf', step:10, anchor:'end', labelDx:-13, labelDy:5.5},
+  {id:'flavor',x:318, y:698, label:'食用香精', family:'plum', kind:'leaf', step:10, anchor:'end', labelDx:-13, labelDy:5.5},
+  {id:'emul',  x:318, y:728, label:'乳化剂',   family:'plum', kind:'leaf', step:10, anchor:'end', labelDx:-13, labelDy:5.5},
+  {id:'anti',  x:318, y:758, label:'抗氧化剂', family:'plum', kind:'leaf', step:10, anchor:'end', labelDx:-13, labelDy:5.5},
+  {id:'pres',  x:318, y:788, label:'防腐剂等', family:'plum', kind:'leaf', step:10, anchor:'end', labelDx:-13, labelDy:5.5, fs:16},
+  /* 包装材料（不入口，但在这一趟里） */
+  {id:'packFilm', x:900, y:330, label:'纸盒·薄膜', family:'pack', kind:'sub', step:11, labelDy:-17},
+  {id:'wood',     x:792, y:256, label:'木材·纸浆', family:'pack', kind:'sub', step:11, labelDy:29},
+  {id:'petro',    x:1000,y:256, label:'石油',       family:'pack', kind:'sub', step:11, labelDy:29}
+];
+
+/* 边：from 是离嘴更近的节点，to 是往上游走的下一个节点；family 决定线色 */
+var cookieEdges = [
+  /* 主干（离嘴最近 → 工厂） */
+  {from:'mouth', to:'shelf',     step:1, cls:'trunk', family:'caramel'},
+  {from:'shelf', to:'warehouse', step:2, cls:'trunk', family:'caramel'},
+  {from:'warehouse', to:'truck', step:3, cls:'trunk', family:'caramel'},
+  {from:'truck', to:'pack',      step:4, cls:'trunk', family:'caramel'},
+  {from:'pack',  to:'oven',      step:5, cls:'trunk', family:'caramel'},
+  {from:'oven',  to:'hub',       step:6, cls:'trunk', family:'caramel'},
+  /* 搅拌缸分叉 */
+  {from:'hub', to:'flour',  step:7, cls:'main', family:'flour'},
+  {from:'hub', to:'butter', step:7, cls:'main', family:'butter'},
+  {from:'hub', to:'sugar',  step:7, cls:'main', family:'berry'},
+  {from:'hub', to:'egg',    step:7, cls:'main', family:'egg'},
+  {from:'hub', to:'salt',   step:7, cls:'main', family:'salt'},
+  {from:'hub', to:'others', step:7, cls:'main', family:'plum'},
+  /* 面粉 */
+  {from:'flour', to:'mill',  step:8, family:'flour'},
+  {from:'mill',  to:'wheat', step:8, family:'flour'},
+  {from:'wheat', to:'field', step:8, family:'flour'},
+  {from:'field', to:'seedW', step:8, family:'flour'},
+  /* 黄油 */
+  {from:'butter', to:'cream', step:8, family:'butter'},
+  {from:'cream',  to:'milk',  step:8, family:'butter'},
+  {from:'milk',   to:'cow',   step:8, family:'butter'},
+  {from:'cow',    to:'feedB', step:8, family:'butter'},
+  /* 糖 */
+  {from:'sugar',  to:'cane',   step:9, family:'berry'},
+  {from:'cane',   to:'refine', step:9, family:'berry'},
+  {from:'refine', to:'farmS',  step:9, family:'berry'},
+  /* 鸡蛋 */
+  {from:'egg', to:'eggFarm', step:9, family:'egg'},
+  {from:'eggFarm', to:'hen',  step:9, family:'egg'},
+  {from:'hen',  to:'feedE',   step:9, family:'egg'},
+  {from:'feedE',to:'corn',    step:9, family:'egg'},
+  /* 盐 */
+  {from:'salt',    to:'harvest', step:10, family:'salt'},
+  {from:'harvest', to:'mine',    step:10, family:'salt'},
+  {from:'harvest', to:'sea',     step:10, family:'salt'},
+  /* 其他配料 */
+  {from:'others', to:'plant', step:10, family:'plum'},
+  {from:'plant', to:'leav',   step:10, family:'plum'},
+  {from:'plant', to:'flavor', step:10, family:'plum'},
+  {from:'plant', to:'emul',   step:10, family:'plum'},
+  {from:'plant', to:'anti',   step:10, family:'plum'},
+  {from:'plant', to:'pres',   step:10, family:'plum'},
+  /* 包装材料 */
+  {from:'pack',     to:'packFilm', step:11, cls:'packedge', family:'pack'},
+  {from:'packFilm', to:'wood',     step:11, cls:'packedge', family:'pack'},
+  {from:'packFilm', to:'petro',    step:11, cls:'packedge', family:'pack'}
+];
+
+var cookieScript = [
+  {title:'先咬一口', text:'酥、甜、奶香。只用了一秒。现在，从这一口往回追。'},
+  {title:'刚才，它在货架上', text:'一盒盒黄油曲奇，安安静静躺在商场里。'},
+  {title:'仓库', text:'在到你手上之前，它先在仓库里等过。'},
+  {title:'卡车', text:'然后，它坐卡车走了很长一段路。'},
+  {title:'包装', text:'装进纸盒，封上薄膜——才成了你买到的那一盒。'},
+  {title:'烘烤', text:'烤炉里，面团摊开、上色、变脆。'},
+  {title:'搅拌缸', text:'再往前，是工厂的搅拌缸。面粉、黄油、糖……马上就要在这里相遇。'},
+  {title:'配料表，分叉了', text:'面粉、黄油、糖、鸡蛋、盐，还有一长串名字。线，到这里变成了网。'},
+  {title:'面粉，和黄油', text:'面粉来自小麦：磨粉、精制。黄油来自牛奶：先从稀奶油里分出来；再往前，是奶牛和它吃的饲料、牧草。'},
+  {title:'糖，和鸡蛋', text:'糖来自甘蔗或甜菜，压榨、精炼。鸡蛋背后是蛋鸡场、蛋鸡，和玉米、豆粕喂成的饲料。'},
+  {title:'盐，和其他名字', text:'盐从盐矿、盐湖或海水中来。还有膨松剂、食用香精、乳化剂、抗氧化剂……每一样都还有自己的来路。不是每盒曲奇都加这些——有的配料表很短，所以要看标签。'},
+  {title:'还有盒子和膜', text:'装它的纸盒和薄膜，一个来自木材纸浆，一个来自石油。它们不会进到你嘴里，但也在这一趟里。'}
+];
+
+/* ============================================================
+   二、小工具
+   ============================================================ */
+var NS = 'http://www.w3.org/2000/svg';
+function $(id){ return document.getElementById(id); }
+function svgEl(tag, attrs){
+  var e = document.createElementNS(NS, tag);
+  if(attrs){ for(var k in attrs){ if(Object.prototype.hasOwnProperty.call(attrs,k)) e.setAttribute(k, attrs[k]); } }
+  return e;
+}
+function pad2(n){ return (n<10 ? '0' : '') + n; }
+function $all(sel, root){ return Array.prototype.slice.call((root||document).querySelectorAll(sel)); }
+function restartAnim(el){
+  el.classList.remove('enter');
+  void el.offsetWidth;
+  el.classList.add('enter');
+}
+function edgeD(parent, child){
+  if(Math.abs(parent.y - child.y) < 0.6) return 'M ' + parent.x + ' ' + parent.y + ' L ' + child.x + ' ' + child.y;
+  var mx = (parent.x + child.x) / 2;
+  return 'M ' + parent.x + ' ' + parent.y + ' C ' + mx + ' ' + parent.y + ', ' + mx + ' ' + child.y + ', ' + child.x + ' ' + child.y;
+}
+
+/* ============================================================
+   三、大白菜 SVG
+   ============================================================ */
+function buildCabbage(){
+  var svg = $('cabbageSvg');
+  while(svg.firstChild) svg.removeChild(svg.firstChild);
+
+  var cap = svgEl('text', {x:1396, y:22, 'text-anchor':'end', 'class':'cab-caption'});
+  cap.textContent = '从这一口往回追 · 往左走';
+  svg.appendChild(cap);
+
+  /* 线段：从右往左，每点亮一个更早的节点时画出下一段 */
+  for(var i=6;i>=1;i--){
+    var p = cabbageNodes[i], c = cabbageNodes[i-1];
+    var d = 'M ' + p.x + ' ' + p.y + ' C ' + (p.x-86) + ' ' + p.y + ', ' + (c.x+86) + ' ' + c.y + ', ' + c.x + ' ' + c.y;
+    var path = svgEl('path', {d:d, 'class':'cab-edge', 'data-step':(8-i), pathLength:1});
+    svg.appendChild(path);
+  }
+
+  cabbageNodes.forEach(function(n, idx){
+    var step = 7 - idx; /* 时间序最右 = 第1步 */
+    var g = svgEl('g', {transform:'translate(' + n.x + ' ' + n.y + ')', 'class':'cab-node' + (idx===6 ? ' you' : ''), 'data-step':step, 'data-id':n.id});
+    g.appendChild(svgEl('circle', {'class':'halo', r:18}));
+    g.appendChild(svgEl('circle', {'class':'dot', r:8}));
+    var label = svgEl('text', {x:0, y:-38, 'text-anchor':'middle', 'class':'label'});
+    label.textContent = n.label;
+    g.appendChild(label);
+    var meta = svgEl('text', {x:0, y:43, 'text-anchor':'middle', 'class':'meta'});
+    meta.textContent = pad2(idx+1) + '  /  ' + n.meta.split(' / ')[1];
+    g.appendChild(meta);
+    svg.appendChild(g);
+  });
+
+  /* 进度齿 */
+  var rail = $('cRail');
+  rail.innerHTML = '';
+  for(var r=0;r<cabbageNodes.length;r++){ rail.appendChild(document.createElement('span')); }
+}
+
+function applyCabbage(step, opts){
+  var instant = opts && opts.instant;
+  var svg = $('cabbageSvg');
+  if(instant) svg.classList.add('no-anim');
+  $all('.cab-node', svg).forEach(function(g){
+    var ds = +g.getAttribute('data-step');
+    g.classList.toggle('lit', ds <= step);
+    g.classList.toggle('fresh', ds === step);
+  });
+  $all('.cab-edge', svg).forEach(function(p){
+    p.classList.toggle('lit', (+p.getAttribute('data-step')) <= step);
+  });
+  if(instant){ void svg.getBBox(); svg.classList.remove('no-anim'); }
+
+  /* 叙述 */
+  var n = cabbageNodes[7 - step];
+  var h3 = $('cCopy').querySelector('h3'), p = $('cCopy').querySelector('p');
+  h3.textContent = n.label;
+  p.textContent = n.story;
+  restartAnim($('cCopy'));
+  $('cCount').textContent = pad2(step);
+  $('cTotal').textContent = pad2(cabbageNodes.length);
+  $all('#cRail span').forEach(function(s, i){ s.classList.toggle('on', i < step); });
+
+  var btn = $('cabNext');
+  if(step < 7){
+    btn.classList.add('back');
+    btn.innerHTML = '<span class="ar">←</span> 再往回追';
+  } else {
+    btn.classList.remove('back');
+    btn.innerHTML = '现在，去拆一盒黄油曲奇 <span class="ar">→</span>';
+  }
+
+  /* 小屏：这条线是横向滚动的，让最新点亮的节点留在画面里 */
+  var stage = $('cabStage');
+  if(stage && stage.scrollWidth > stage.clientWidth + 4){
+    var active = cabbageNodes[7 - step];
+    var ratio = stage.scrollWidth / 1400;
+    var target = active.x * ratio - stage.clientWidth / 2;
+    target = Math.max(0, Math.min(stage.scrollWidth - stage.clientWidth, target));
+    if(instant) stage.scrollLeft = target;
+    else stage.scrollTo({left:target, behavior:'smooth'});
+  }
+}
+
+/* ============================================================
+   四、曲奇 SVG
+   ============================================================ */
+var cookieById = {};
+cookieNodes.forEach(function(n){ cookieById[n.id] = n; });
+
+/* 为每一批新节点排一个出现次序，用来做沿枝生长的延迟 */
+(function(){
+  var counters = {};
+  cookieNodes.forEach(function(n){
+    if(n.step === 0){ n._ord = 0; return; }
+    var i = counters[n.step] || 0;
+    n._ord = i;
+    counters[n.step] = i + 1;
+    n.r = n.r || 0;
+  });
+})();
+
+var NODE_GAP = 150;   /* 同一批节点之间的间隔 ms */
+var NODE_LAG = 480;   /* 线先画，节点稍后亮 */
+
+function buildCookie(){
+  var svg = $('cookieSvg');
+  while(svg.firstChild) svg.removeChild(svg.firstChild);
+  var gEdges = svgEl('g', {'class':'k-edges'});
+  var gNodes = svgEl('g', {'class':'k-nodes'});
+  svg.appendChild(gEdges); svg.appendChild(gNodes);
+
+  cookieEdges.forEach(function(e){
+    var p = cookieById[e.from], c = cookieById[e.to];
+    var d = edgeD(p, c);
+    var cls = 'k-edge ' + (e.cls || '') + ' fam-' + e.family;
+    var path = svgEl('path', {d:d, 'class':cls, 'data-step':e.step, 'data-to':e.to, pathLength:1});
+    path.style.setProperty('--d', ((c._ord || 0) * NODE_GAP) + 'ms');
+    gEdges.appendChild(path);
+  });
+
+  cookieNodes.forEach(function(n){
+    var r = n.r || ({root:11, trunk:7.5, hub:13, main:10.5, sub:6.2, leaf:4.2})[n.kind];
+    var cls = 'k-node ' + n.kind + ' fam-' + n.family;
+    var g = svgEl('g', {transform:'translate(' + n.x + ' ' + n.y + ')', 'class':cls, 'data-step':n.step, 'data-id':n.id});
+    if(n.step > 0) g.style.setProperty('--d', ((n._ord||0) * NODE_GAP + NODE_LAG) + 'ms');
+    g.appendChild(svgEl('circle', {'class':'halo', r:r + 8}));
+    g.appendChild(svgEl('circle', {'class':'dot', r:r}));
+    var small = (n.kind === 'sub' || n.kind === 'leaf');
+    var label = svgEl('text', {
+      'class':'vlabel' + (small ? ' sans' : ''),
+      x:(n.labelDx || 0), y:(n.labelDy || 0),
+      'text-anchor':(n.anchor || 'middle'),
+      'font-size':(n.fs || ({root:27, trunk:22, hub:25, main:25, sub:18.5, leaf:16.5})[n.kind])
+    });
+    label.textContent = n.label;
+    g.appendChild(label);
+    if(n.note){
+      var note = svgEl('text', {'class':'vnote', x:0, y:(n.noteDy || 30), 'text-anchor':'middle', 'font-size':13.5});
+      note.textContent = n.note;
+      g.appendChild(note);
+    }
+    gNodes.appendChild(g);
+  });
+
+  var kRail = $('kRail');
+  kRail.innerHTML = '';
+  var maxStep = 0;
+  cookieNodes.forEach(function(n){ if(n.step > maxStep) maxStep = n.step; });
+  for(var r=0;r<=maxStep;r++){ kRail.appendChild(document.createElement('span')); }
+
+  $('kTotal').textContent = pad2(cookieNodes.length);
+  $all('[data-total="cookies"]').forEach(function(el){ el.textContent = String(cookieNodes.length); });
+  $all('[data-total="cabbage"]').forEach(function(el){ el.textContent = String(cabbageNodes.length); });
+}
+
+function applyCookie(step, opts){
+  var instant = opts && opts.instant;
+  var svg = $('cookieSvg');
+  if(instant) svg.classList.add('no-anim');
+  var litCount = 0;
+  $all('.k-node', svg).forEach(function(g){
+    var ds = +g.getAttribute('data-step');
+    var on = ds <= step;
+    g.classList.toggle('lit', on);
+    g.classList.toggle('fresh', ds === step && step !== 0);
+    if(on) litCount++;
+  });
+  $all('.k-edge', svg).forEach(function(p){
+    p.classList.toggle('lit', (+p.getAttribute('data-step')) <= step);
+  });
+  if(instant){ void svg.getBBox(); svg.classList.remove('no-anim'); }
+
+  /* 叙述 */
+  var s = cookieScript[step];
+  var h3 = $('kCopy').querySelector('h3'), p = $('kCopy').querySelector('p');
+  h3.textContent = s.title;
+  p.textContent = s.text;
+  restartAnim($('kCopy'));
+  $('kCount').textContent = pad2(litCount);
+  $all('#kRail span').forEach(function(el, i){ el.classList.toggle('on', i <= step); });
+
+  var btn = $('cookieNext');
+  if(step < cookieScript.length - 1){
+    btn.classList.add('back');
+    btn.innerHTML = '<span class="ar">←</span> ' + (step === 0 ? '从这一口往回追' : '继续往回追');
+  } else {
+    btn.classList.remove('back');
+    btn.innerHTML = '把两口放在一起看 <span class="ar">→</span>';
+  }
+
+  /* 小屏：让横向滚动的图跟上最新点亮的区域 */
+  if(!instant && window.innerWidth <= 1020){
+    var sc = $('mapScroll');
+    if(sc.scrollWidth > sc.clientWidth + 4){
+      var newest = null;
+      cookieNodes.forEach(function(n){ if(n.step === step) newest = n; });
+      if(newest){
+        var ratio = sc.scrollWidth / 1500;
+        var target = newest.x * ratio - sc.clientWidth / 2;
+        target = Math.max(0, Math.min(sc.scrollWidth - sc.clientWidth, target));
+        sc.scrollTo({left:target, behavior:'smooth'});
+      }
+    }
+  }
+}
+
+/* ============================================================
+   五、缩略图 / 剪影（用于封面和结尾对照）
+   ============================================================ */
+function buildSilhouette(svg){
+  while(svg.firstChild) svg.removeChild(svg.firstChild);
+  cookieEdges.forEach(function(e, i){
+    var p = cookieById[e.from], c = cookieById[e.to];
+    var path = svgEl('path', {d:edgeD(p,c), 'class':'sil-edge fam-' + e.family, pathLength:1});
+    path.style.setProperty('--i', i);
+    svg.appendChild(path);
+  });
+  cookieNodes.forEach(function(n){
+    var r = ({root:11, trunk:7.5, hub:13, main:10, sub:6, leaf:4.2})[n.kind] * 0.86;
+    var hollow = (n.kind === 'trunk' || n.kind === 'sub');
+    var circle = svgEl('circle', {cx:n.x, cy:n.y, r:r, 'class':'sil-dot fam-' + n.family + (hollow ? ' hollow' : '')});
+    svg.appendChild(circle);
+  });
+}
+
+function buildMiniLine(svg){
+  while(svg.firstChild) svg.removeChild(svg.firstChild);
+  var pts = cabbageNodes.map(function(n){
+    return {
+      x: 36 + (n.x - 95) * (328 / 1205),
+      y: 75 + (n.y - 205) * 0.55
+    };
+  });
+  for(var i=pts.length-1;i>=1;i--){
+    var p = pts[i], c = pts[i-1];
+    var d = 'M ' + p.x + ' ' + p.y + ' C ' + (p.x-34) + ' ' + p.y + ', ' + (c.x+34) + ' ' + c.y + ', ' + c.x + ' ' + c.y;
+    var path = svgEl('path', {d:d, 'class':'sil-c-edge', pathLength:1});
+    path.style.setProperty('--i', (pts.length - 1 - i));
+    svg.appendChild(path);
+  }
+  pts.forEach(function(pt, i){
+    var dot = svgEl('circle', {cx:pt.x, cy:pt.y, r:(i===6 ? 5.4 : 4.6), 'class':'sil-c-dot' + (i===6 ? ' you' : '')});
+    dot.style.setProperty('--i', i);
+    svg.appendChild(dot);
+  });
+}
+
+/* ============================================================
+   六、状态机与播放
+   ============================================================ */
+var state = {act:'intro', cStep:1, kStep:0, auto:false, timer:null};
+var CHAPTER = {intro:'封面', cabbage:'第一口 · 大白菜', cookie:'第二口 · 黄油曲奇', finale:'把两口放在一起看'};
+
+function clearAutoTimer(){
+  if(state.timer){ clearTimeout(state.timer); state.timer = null; }
+}
+function updateAutoUI(){
+  $all('.auto-toggle').forEach(function(b){
+    b.classList.toggle('on', state.auto);
+    b.setAttribute('aria-pressed', state.auto ? 'true' : 'false');
+    b.querySelector('.lbl').textContent = state.auto ? '暂停自动' : '自动播放';
+  });
+}
+function autoDelay(){
+  if(state.act === 'cabbage') return 2450;
+  if(state.act === 'cookie') return state.kStep >= 7 ? 3300 : 2500;
+  return 0;
+}
+function scheduleAuto(){
+  clearAutoTimer();
+  if(!state.auto) return;
+  if(state.act !== 'cabbage' && state.act !== 'cookie') return;
+  state.timer = setTimeout(function(){
+    state.timer = null;
+    if(!state.auto) return;
+    if(state.act === 'cabbage') advanceCabbage(true);
+    else if(state.act === 'cookie') advanceCookie(true);
+  }, autoDelay());
+}
+function updateMast(){
+  $('mastChapter').textContent = CHAPTER[state.act];
+  $('mastRestart').hidden = state.act === 'intro';
+}
+function stopAuto(){
+  if(state.auto){ state.auto = false; clearAutoTimer(); updateAutoUI(); }
+}
+
+function show(act, keepAuto){
+  clearAutoTimer();
+  if(!keepAuto) state.auto = false;
+  updateAutoUI();
+  state.act = act;
+  $all('.screen').forEach(function(s){ s.classList.toggle('active', s.id === 'screen-' + act); });
+  updateMast();
+  try{ window.scrollTo({top:0, left:0, behavior:'auto'}); }catch(err){ window.scrollTo(0,0); }
+
+  if(act === 'intro'){
+    var art = document.querySelector('.hero-art');
+    if(art){ art.classList.remove('run'); void art.offsetWidth; art.classList.add('run'); }
+  } else if(act === 'cabbage'){
+    state.cStep = 1;
+    var sc = $('cabStage'); if(sc) sc.scrollLeft = 0;
+    applyCabbage(1, {instant:true});
+  } else if(act === 'cookie'){
+    state.kStep = 0;
+    var ms = $('mapScroll'); if(ms) ms.scrollLeft = 0;
+    applyCookie(0, {instant:true});
+  } else if(act === 'finale'){
+    var fin = $('screen-finale');
+    fin.classList.remove('run'); void fin.offsetWidth; fin.classList.add('run');
+  }
+  scheduleAuto();
+}
+
+function advanceCabbage(autoTriggered){
+  if(!autoTriggered) stopAuto(); else clearAutoTimer();
+  if(state.cStep < 7){
+    state.cStep += 1;
+    applyCabbage(state.cStep);
+  } else {
+    show('cookie', state.auto);
+    return;
+  }
+  scheduleAuto();
+}
+function advanceCookie(autoTriggered){
+  if(!autoTriggered) stopAuto(); else clearAutoTimer();
+  if(state.kStep < cookieScript.length - 1){
+    state.kStep += 1;
+    applyCookie(state.kStep);
+  } else {
+    show('finale', false);
+    return;
+  }
+  scheduleAuto();
+}
+
+/* ============================================================
+   七、绑定
+   ============================================================ */
+function bind(){
+  $('introStart').addEventListener('click', function(){ show('cabbage', false); });
+  $('cabNext').addEventListener('click', function(){ advanceCabbage(false); });
+  $('cookieNext').addEventListener('click', function(){ advanceCookie(false); });
+  $('mastRestart').addEventListener('click', function(){ show('intro', false); });
+
+  $all('.auto-toggle').forEach(function(b){
+    b.addEventListener('click', function(){
+      state.auto = !state.auto;
+      updateAutoUI();
+      if(state.auto) scheduleAuto(); else clearAutoTimer();
+    });
+  });
+
+  $('finaleBack').addEventListener('click', function(){ show('intro', false); });
+  $('finaleReplayCab').addEventListener('click', function(){ show('cabbage', false); });
+  $('finaleReplayCook').addEventListener('click', function(){ show('cookie', false); });
+
+  window.addEventListener('keydown', function(e){
+    if(e.key === 'ArrowRight' || (e.key === ' ' && !(e.target && e.target.closest && e.target.closest('button')))){
+      e.preventDefault();
+      if(state.act === 'intro') show('cabbage', false);
+      else if(state.act === 'cabbage') advanceCabbage(false);
+      else if(state.act === 'cookie') advanceCookie(false);
+    } else if(e.key === 'r' || e.key === 'R'){
+      if(state.act !== 'intro') show('intro', false);
+    }
+  });
+
+  window.addEventListener('resize', function(){
+    if(state.act === 'cookie'){ /* 让滚动位置自然重算即可 */ }
+  });
+}
+
+/* ============================================================
+   八、启动
+   ============================================================ */
+function init(){
+  buildCabbage();
+  buildCookie();
+  buildSilhouette($('peekNet'));
+  buildSilhouette($('miniCookie'));
+  buildMiniLine($('peekLine'));
+  buildMiniLine($('miniCabbage'));
+  $('cTotal').textContent = pad2(cabbageNodes.length);
+  $('kTotal').textContent = pad2(cookieNodes.length);
+  $all('[data-total="cabbage"]').forEach(function(el){ el.textContent = String(cabbageNodes.length); });
+  $all('[data-total="cookies"]').forEach(function(el){ el.textContent = String(cookieNodes.length); });
+  bind();
+  show('intro', false);
+}
+
+if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+else init();
+
+})();
+</script>
+</body>
+</html>

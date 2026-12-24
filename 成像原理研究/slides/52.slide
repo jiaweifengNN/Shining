@@ -1,0 +1,13 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', position: 'relative', overflow: 'hidden' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'radial-gradient(circle at 15% 50%, rgba(79,70,229,0.18) 0%, rgba(10,15,31,0) 60%)' }} />
+    <Box style={{ position: 'absolute', left: 60, top: 0, width: 1160, height: 720, flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 15, color: '#22D3EE', letterSpacing: 6, fontWeight: 'bold' }}>CHAPTER 04</Text>
+        <Text style={{ fontSize: 200, color: 'rgba(79,70,229,0.28)', fontWeight: 'bold', fontFamily: 'Arial', lineHeight: 1, marginTop: -10 }}>04</Text>
+        <Text style={{ fontSize: 58, color: '#FFFFFF', fontWeight: 'bold', marginTop: -70 }}>产品生命周期路线图</Text>
+        <Text style={{ fontSize: 19, color: '#AEB9CE', marginTop: 16, lineHeight: 1.6, width: 820 }}>如果真的要把这台"不需要看见的相机"做出来，从调研到推广要走过六个阶段。每一步都有真实案例可参照，也有真实的坑要避开。</Text>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 30 }}>
+            <Box style={{ width: 44, height: 2, background: '#FFB454' }} />
+            <Text style={{ fontSize: 15, color: '#FFB454', letterSpacing: 2 }}>P52 - P60 · 9 页 · 六阶段方法论</Text>
+        </Box>
+    </Box>
+</Slide>

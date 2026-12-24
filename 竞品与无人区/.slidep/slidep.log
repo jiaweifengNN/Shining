@@ -1,0 +1,44 @@
+=== boot pid=12240 ts=2026-11-04 11:26:16.926 cwd=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js create 竞品与无人区.pptx ===
+[2026-11-04 11:26:16.921] [INFO ] [pid=12240] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+=== boot pid=34484 ts=2026-11-04 11:32:18.849 cwd=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 竞品与无人区.pptx --dsl-file slides/01.slide --page-index 0 ===
+[2026-11-04 11:32:18.847] [INFO ] [pid=34484] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-04 11:32:18.955] [INFO ] [pid=34484] [slide-version] fileId=2017ADFA version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区\竞品与无人区.pptx
+=== boot pid=26736 ts=2026-11-04 11:32:34.429 cwd=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 竞品与无人区.pptx --dsl-file slides/02.slide --page-index 1 ===
+[2026-11-04 11:32:34.427] [INFO ] [pid=26736] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-04 11:32:34.495] [INFO ] [pid=26736] [slide-version] fileId=2017ADFA version=1 filePath=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区\竞品与无人区.pptx
+=== boot pid=26572 ts=2026-11-04 11:32:46.843 cwd=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 竞品与无人区.pptx --dsl-file slides/03.slide --page-index 2 ===
+[2026-11-04 11:32:46.840] [INFO ] [pid=26572] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-04 11:32:46.932] [INFO ] [pid=26572] [slide-version] fileId=2017ADFA version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区\竞品与无人区.pptx
+=== boot pid=28916 ts=2026-11-04 11:32:59.759 cwd=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 竞品与无人区.pptx --dsl-file slides/04.slide --page-index 3 ===
+[2026-11-04 11:32:59.758] [INFO ] [pid=28916] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-04 11:32:59.841] [INFO ] [pid=28916] [slide-version] fileId=2017ADFA version=3 filePath=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区\竞品与无人区.pptx
+=== boot pid=11744 ts=2026-11-04 11:33:11.825 cwd=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 竞品与无人区.pptx --dsl-file slides/05.slide --page-index 4 ===
+[2026-11-04 11:33:11.824] [INFO ] [pid=11744] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-04 11:33:11.933] [INFO ] [pid=11744] [slide-version] fileId=2017ADFA version=4 filePath=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区\竞品与无人区.pptx
+=== boot pid=29128 ts=2026-11-04 11:33:23.694 cwd=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 竞品与无人区.pptx --dsl-file slides/06.slide --page-index 5 ===
+[2026-11-04 11:33:23.692] [INFO ] [pid=29128] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-04 11:33:23.764] [INFO ] [pid=29128] [slide-version] fileId=2017ADFA version=5 filePath=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区\竞品与无人区.pptx
+=== boot pid=26688 ts=2026-11-04 11:33:35.386 cwd=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 竞品与无人区.pptx --dsl-file slides/07.slide --page-index 6 ===
+[2026-11-04 11:33:35.384] [INFO ] [pid=26688] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-04 11:33:35.456] [INFO ] [pid=26688] [slide-version] fileId=2017ADFA version=6 filePath=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区\竞品与无人区.pptx
+=== boot pid=25704 ts=2026-11-04 11:33:46.773 cwd=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 竞品与无人区.pptx --dsl-file slides/08.slide --page-index 7 ===
+[2026-11-04 11:33:46.772] [INFO ] [pid=25704] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-04 11:33:46.836] [INFO ] [pid=25704] [slide-version] fileId=2017ADFA version=7 filePath=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区\竞品与无人区.pptx
+=== boot pid=27140 ts=2026-11-04 11:33:58.045 cwd=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 竞品与无人区.pptx --dsl-file slides/09.slide --page-index 8 ===
+[2026-11-04 11:33:58.044] [INFO ] [pid=27140] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-04 11:33:58.107] [INFO ] [pid=27140] [slide-version] fileId=2017ADFA version=8 filePath=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区\竞品与无人区.pptx
+=== boot pid=24508 ts=2026-11-04 11:47:37.012 cwd=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 竞品与无人区.pptx --dsl-file slides/04.slide --page-index 3 ===
+[2026-11-04 11:47:37.010] [INFO ] [pid=24508] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-04 11:47:37.100] [INFO ] [pid=24508] [slide-version] fileId=sid_mw1k version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区\竞品与无人区.pptx
+=== boot pid=34444 ts=2026-11-04 11:47:48.900 cwd=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 竞品与无人区.pptx --dsl-file slides/07.slide --page-index 6 ===
+[2026-11-04 11:47:48.898] [INFO ] [pid=34444] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-04 11:47:48.966] [INFO ] [pid=34444] [slide-version] fileId=sid_mw1k version=1 filePath=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区\竞品与无人区.pptx
+=== boot pid=5924 ts=2026-11-04 11:48:26.573 cwd=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 竞品与无人区.pptx --dsl-file slides/02.slide --page-index 1 ===
+[2026-11-04 11:48:26.571] [INFO ] [pid=5924] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-04 11:48:26.637] [INFO ] [pid=5924] [slide-version] fileId=sid_mw1k version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区\竞品与无人区.pptx
+=== boot pid=22708 ts=2026-11-04 11:48:40.189 cwd=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 竞品与无人区.pptx --dsl-file slides/05.slide --page-index 4 ===
+[2026-11-04 11:48:40.188] [INFO ] [pid=22708] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-04 11:48:40.252] [INFO ] [pid=22708] [slide-version] fileId=sid_mw1k version=3 filePath=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区\竞品与无人区.pptx
+=== boot pid=28056 ts=2026-11-04 11:48:51.664 cwd=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 竞品与无人区.pptx --dsl-file slides/08.slide --page-index 7 ===
+[2026-11-04 11:48:51.663] [INFO ] [pid=28056] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-04 11:48:51.718] [INFO ] [pid=28056] [slide-version] fileId=sid_mw1k version=4 filePath=D:\workbuddyspace\2026-11-02-15-30-28\竞品与无人区\竞品与无人区.pptx

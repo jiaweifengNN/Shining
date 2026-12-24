@@ -1,0 +1,37 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>CHAPTER 01 · BOTTLENECK</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>进来一千万比特，写出去只有十</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center', gap: 26 }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'stretch', gap: 20 }}>
+            <Box style={{ width: 470, height: 330, background: 'rgba(79,70,229,0.16)', border: '1px solid #3A4A74', borderRadius: 12, padding: '26px 30px', flexDirection: 'column' }}>
+                <Text style={{ fontSize: 16, color: '#22D3EE', fontWeight: 'bold', letterSpacing: 2 }}>眼睛 · 输入</Text>
+                <Box style={{ flexDirection: 'row', alignItems: 'flex-end', marginTop: 20 }}>
+                    <Text style={{ fontSize: 104, color: '#FFFFFF', fontWeight: 'bold', fontFamily: 'Arial', lineHeight: 1 }}>10⁷</Text>
+                    <Text style={{ fontSize: 22, color: '#8A97B0', marginBottom: 14, marginLeft: 10 }}>bit/s</Text>
+                </Box>
+                <Text style={{ fontSize: 17, color: '#AEB9CE', lineHeight: 1.6, marginTop: 22 }}>视神经约有 100 万根纤维并行工作，把视网膜的电信号成批送进大脑。</Text>
+            </Box>
+            <Box style={{ width: 180, flexDirection: 'column', justifyContent: 'center', alignItems: 'center', gap: 10 }}>
+                <svg width={30} height={46} viewBox="0 0 30 46"><path d="M15 3v34M5 28l10 12 10-12" fill="none" stroke="#FFB454" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                <Text style={{ fontSize: 22, color: '#FFB454', fontWeight: 'bold' }}>慢 100 万倍</Text>
+                <Text style={{ fontSize: 14, color: '#8A97B0' }}>输出 ÷ 输入</Text>
+            </Box>
+            <Box style={{ width: 470, height: 330, background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.40)', borderRadius: 12, padding: '26px 30px', flexDirection: 'column' }}>
+                <Text style={{ fontSize: 16, color: '#FFB454', fontWeight: 'bold', letterSpacing: 2 }}>手 · 输出</Text>
+                <Box style={{ flexDirection: 'row', alignItems: 'flex-end', marginTop: 20 }}>
+                    <Text style={{ fontSize: 104, color: '#FFFFFF', fontWeight: 'bold', fontFamily: 'Arial', lineHeight: 1 }}>10</Text>
+                    <Text style={{ fontSize: 22, color: '#8A97B0', marginBottom: 14, marginLeft: 10 }}>bit/s</Text>
+                </Box>
+                <Text style={{ fontSize: 17, color: '#AEB9CE', lineHeight: 1.6, marginTop: 22 }}>写字画画每秒只能做出 1-2 个笔触决策，还要靠多年练习来压缩。</Text>
+            </Box>
+        </Box>
+        <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.35)', borderRadius: 12, padding: '16px 28px' }}>
+            <Text style={{ fontSize: 18, color: '#E8EDF7', lineHeight: 1.5 }}>
+                人肉成像的瓶颈不在"看见"，在"写出"——<span style={{ color: '#FFB454', fontWeight: 'bold' }}>眼睛是一根光纤，手是一根拨号线</span>。想提速，只能把整条链路换成机器。
+            </Text>
+        </Box>
+    </Box>
+</Slide>

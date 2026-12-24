@@ -1,0 +1,41 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>POWER MAP · 功耗地图</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>功耗大头不在镜头，也不在传感器</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center', gap: 20 }}>
+        <Box style={{ flexDirection: 'row', gap: 36, alignItems: 'center' }}>
+            <Box style={{ width: 380, flexDirection: 'column', gap: 6 }}>
+                <Text style={{ fontSize: 16, color: '#8A97B0' }}>高保真连续录制 ≈ 1900 mW</Text>
+                <Box style={{ flexDirection: 'row', alignItems: 'flex-end', marginTop: 6 }}>
+                    <Text style={{ fontSize: 130, color: '#FFB454', fontWeight: 'bold', fontFamily: 'Arial', lineHeight: 1 }}>55</Text>
+                    <Text style={{ fontSize: 26, color: '#FFB454', fontWeight: 'bold', marginBottom: 20, marginLeft: 10 }}>mW</Text>
+                </Box>
+                <Text style={{ fontSize: 16, color: '#8A97B0', marginTop: 4 }}>本设计平均功耗 · 约 <span style={{ color: '#FFFFFF', fontWeight: 'bold' }}>35 倍</span> 差距</Text>
+                <Text style={{ fontSize: 14, color: '#5F6B85', marginTop: 10, lineHeight: 1.5 }}>工程估算：320×240 灰度、平均 5 fps、攒批上传</Text>
+            </Box>
+            <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center', gap: 18 }}>
+                {[
+                    ['无线上传（攒批平均）', 25, '#FFB454'],
+                    ['CMOS 传感器', 12, '#1D9E75'],
+                    ['闪存写入（按块攒批）', 8, '#1D9E75'],
+                    ['MCU 与轻量压缩', 6, '#1D9E75'],
+                    ['接口与内存搬运', 4, '#1D9E75'],
+                    ['定焦镜头', 0, '#1D9E75'],
+                ].map((m, i) => (
+                    <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+                        <Text style={{ fontSize: 16, color: '#C4CDE0', width: 200 }}>{m[0]}</Text>
+                        <Box style={{ width: Math.max(m[1] * 15, 5), height: 26, background: m[2], borderRadius: 6 }} />
+                        <Text style={{ fontSize: 17, color: m[2], fontWeight: 'bold', fontFamily: 'Arial' }}>{m[1]} mW</Text>
+                    </Box>
+                ))}
+            </Box>
+        </Box>
+        <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.35)', borderRadius: 12, padding: '16px 28px' }}>
+            <Text style={{ fontSize: 18, color: '#E8EDF7', lineHeight: 1.5 }}>
+                镜头是被动光学件，<span style={{ color: '#FFB454', fontWeight: 'bold' }}>真正的耗电源头是"数据量"和"把数据搬出去"</span>——无线上传是最大的单点。
+            </Text>
+        </Box>
+    </Box>
+</Slide>

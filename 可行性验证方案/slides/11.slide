@@ -1,0 +1,39 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>LANDSCAPE · 全球格局</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>不是没人做，是所有人都停在同一个台阶的前一级</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 14 }} />
+    </Box>
+
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 13 }}>
+        <Text style={{ fontSize: 12.5, color: '#8A97B0' }}>2026 年整个行业都在沿同一条滑梯往下滑，从「必须上传一切」滑向「根本不产生」——</Text>
+        <Text style={{ fontSize: 12.5, color: '#FFB454', fontWeight: 'bold' }}>每一级都有人，最后一级空着</Text>
+    </Box>
+
+    <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 11, marginTop: 15 }}>
+        {[
+            { n: '①', h: 150, tag: '最拥挤', t: '全量录 · 云端筛', who: 'Plaud / Bee / 高通 AI Recall（2 fps）', d: '定时采样，全部上传，事后理解', c: '#D85A30', a: 0.09, b: 0.32 },
+            { n: '②', h: 174, tag: '最接近', t: '有事件层 · 采集没变', who: 'Looki Loom', d: '三层结构已建好，但每 2-3 分钟仍录 9-15 秒，夜里云端批量处理', c: '#FFB454', a: 0.10, b: 0.38 },
+            { n: '③', h: 198, tag: '硬件已量产', t: '稀疏采集 · 只为省电', who: '阿里千问 N1 · 奇景 HX6538', d: '5 mW 常驻只抓灰度帧，端侧判断后分级唤醒主系统', c: '#22D3EE', a: 0.09, b: 0.36 },
+            { n: '④', h: 222, tag: '空位', t: '采集即事件 · 事件即价值', who: '还没有人走到这里', d: '判定发生在快门之前：那 90% 的废料根本不进内存', c: '#1D9E75', a: 0.16, b: 0.68 },
+        ].map((r, i) => (
+            <Box key={i} style={{ flex: 1, height: r.h, background: `rgba(${i === 0 ? '216,90,48' : i === 1 ? '255,180,84' : i === 2 ? '34,211,238' : '29,158,117'},${r.a})`, border: `1px solid rgba(${i === 0 ? '216,90,48' : i === 1 ? '255,180,84' : i === 2 ? '34,211,238' : '29,158,117'},${r.b})`, borderTop: `3px solid ${r.c}`, borderRadius: 10, padding: '11px 14px', flexDirection: 'column', justifyContent: 'space-between' }}>
+                <Box style={{ flexDirection: 'column', gap: 5 }}>
+                    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+                        <Text style={{ fontSize: 13, color: r.c, fontWeight: 'bold', fontFamily: 'Arial' }}>{r.n}</Text>
+                        <Text style={{ fontSize: 10.5, color: r.c, fontWeight: 'bold' }}>{r.tag}</Text>
+                    </Box>
+                    <Text style={{ fontSize: 14, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.3 }}>{r.t}</Text>
+                    <Text style={{ fontSize: 11, color: '#B8C2D4', lineHeight: 1.35 }}>{r.who}</Text>
+                </Box>
+                <Text style={{ fontSize: 11, color: '#8A97B0', lineHeight: 1.4 }}>{r.d}</Text>
+            </Box>
+        ))}
+    </Box>
+
+    <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.38)', borderRadius: 10, padding: '11px 22px', marginTop: 15 }}>
+        <Text style={{ fontSize: 13.5, color: '#E8EDF7', lineHeight: 1.45 }}>
+            没有一级是做不到的——<Text style={{ color: '#FFB454', fontWeight: 'bold' }}>但每往前一级，上传量就掉一个量级，而今天所有 AI 硬件的订阅费，都长在上传量上</Text>。所以停在②③是理性的，走完④要换一套商业模式。
+        </Text>
+    </Box>
+</Slide>

@@ -1,0 +1,68 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#D85A30', letterSpacing: 4, fontWeight: 'bold' }}>IDEA S01 · 边界与改造</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>但「万人践踏」这一步，必须换掉</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 14 }} />
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 16, marginTop: 16 }}>
+        <Box style={{ flex: 1.3, flexDirection: 'column', gap: 10 }}>
+            <Text style={{ fontSize: 12, color: '#8A97B0', letterSpacing: 2 }}>四条过不去的坎（不是保守，是产品会死在这里）</Text>
+            <Box style={{ flexDirection: 'row', gap: 10 }}>
+                {[
+                    ['01', '法律红线', '《民法典》人格权编保护名誉权与人格尊严。组织化的公开羞辱可能构成侮辱，产品化等于平台成为共同侵权方。'],
+                    ['02', '平台责任', '一个「践踏广场」意味着每一条 UGC 都要平台兜底。这类内容的审核成本与合规风险，消费级产品扛不住。'],
+                ].map((r, i) => (
+                    <Box key={i} style={{ flex: 1, background: 'rgba(216,90,48,0.08)', border: '1px solid rgba(216,90,48,0.35)', borderLeft: '3px solid #D85A30', borderRadius: 9, padding: '10px 13px', flexDirection: 'column', gap: 5, height: 152 }}>
+                        <Text style={{ fontSize: 11, color: '#D85A30', fontWeight: 'bold', fontFamily: 'Arial' }}>{r[0]}</Text>
+                        <Text style={{ fontSize: 13, color: '#FFFFFF', fontWeight: 'bold' }}>{r[1]}</Text>
+                        <Text style={{ fontSize: 11.5, color: '#B8C2D4', lineHeight: 1.55 }}>{r[2]}</Text>
+                    </Box>
+                ))}
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: 10 }}>
+                {[
+                    ['03', '一定会被武器化', '刷量、组织化攻击、断章取义、翻旧账、误伤无关的人。机制一上线，边界就不由设计者决定了。'],
+                    ['04', '没有「适度」这一档', '公开批斗一旦变成产品功能，它只会越来越激烈，不会越来越温和。这是历史反复验证过的。'],
+                ].map((r, i) => (
+                    <Box key={i} style={{ flex: 1, background: 'rgba(216,90,48,0.08)', border: '1px solid rgba(216,90,48,0.35)', borderLeft: '3px solid #D85A30', borderRadius: 9, padding: '10px 13px', flexDirection: 'column', gap: 5, height: 152 }}>
+                        <Text style={{ fontSize: 11, color: '#D85A30', fontWeight: 'bold', fontFamily: 'Arial' }}>{r[0]}</Text>
+                        <Text style={{ fontSize: 13, color: '#FFFFFF', fontWeight: 'bold' }}>{r[1]}</Text>
+                        <Text style={{ fontSize: 11.5, color: '#B8C2D4', lineHeight: 1.55 }}>{r[2]}</Text>
+                    </Box>
+                ))}
+            </Box>
+        </Box>
+
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 9 }}>
+            <Text style={{ fontSize: 12, color: '#8A97B0', letterSpacing: 2 }}>可行的改造：把「践踏」换成「留痕」</Text>
+            {[
+                ['正向做满', '爱戴是安全的，值得做成产品。公开、署名、可累积、可回看。', '#1D9E75'],
+                ['负向只「记录在案」', '不做聚众羞辱，只做不可篡改的记录：时间戳 + 证据链 + 申诉口。', '#FFB454'],
+                ['把「到场」变成机制', '不是点赞，是需要成本的表达——但要让它落在「陈述事实」上，不是「施加痛苦」上。', '#22D3EE'],
+            ].map((r, i) => (
+                <Box key={i} style={{ background: '#131C33', border: '1px solid #26324E', borderLeft: `3px solid ${r[2]}`, borderRadius: 9, padding: '10px 14px', flexDirection: 'column', gap: 3 }}>
+                    <Text style={{ fontSize: 13, color: r[2], fontWeight: 'bold' }}>{r[0]}</Text>
+                    <Text style={{ fontSize: 11.5, color: '#B8C2D4', lineHeight: 1.5 }}>{r[1]}</Text>
+                </Box>
+            ))}
+            <Box style={{ background: 'rgba(29,158,117,0.12)', border: '1px solid rgba(29,158,117,0.5)', borderRadius: 9, padding: '11px 14px' }}>
+                <Text style={{ fontSize: 12.5, color: '#E8EDF7', lineHeight: 1.55 }}>
+                    一句话：秦桧跪像的力量不是「被践踏」，是<Text style={{ color: '#FFB454', fontWeight: 'bold' }}>「不能被抹掉」</Text>。要抄的是后半句。
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ background: 'rgba(255,180,84,0.08)', border: '1px solid rgba(255,180,84,0.3)', borderRadius: 10, padding: '11px 22px', marginTop: 14 }}>
+        <Text style={{ fontSize: 13, color: '#DDE4F0', lineHeight: 1.5 }}>
+            <Text style={{ color: '#FFB454', fontWeight: 'bold' }}>判定：</Text>这个创意保留「双向 + 不对称 + 不可撤销」的结构，丢掉「聚众施压」的外壳。它就不再是一个情绪广场，而是一套<Text style={{ fontWeight: 'bold' }}>可验证、可追溯、可申诉的公共记录</Text>——这在法律和产品上都站得住。
+        </Text>
+    </Box>
+
+    <Box style={{ background: 'rgba(216,90,48,0.08)', border: '1px solid rgba(216,90,48,0.32)', borderRadius: 10, padding: '9px 22px', marginTop: 10 }}>
+        <Text style={{ fontSize: 12, color: '#C4CDE0', lineHeight: 1.5 }}>
+            <Text style={{ color: '#D85A30', fontWeight: 'bold' }}>还有一条纯商业理由：</Text>聚众羞辱是审核成本最高的内容形态。Character.AI 的推理成本随互动时长上涨，<Text style={{ color: '#FFB454', fontWeight: 'bold' }}>2000 万月活也撑不住，2026 年 10 月破产</Text>；UGC 广场的审核成本同理——参与的人越多，单点成本越高，而收入是固定的。
+        </Text>
+    </Box>
+</Slide>

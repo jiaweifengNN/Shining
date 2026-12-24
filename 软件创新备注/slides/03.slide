@@ -1,0 +1,44 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>WHERE THE APP SITS · 软硬如何分工</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>一条链路，三段各管一件事</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 14 }} />
+    </Box>
+
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 24 }}>
+        {[
+            { n: '①', stage: '硬件', name: '事件生成器', d: '只产生事件，不产生视频。判定发生在快门之前，那 90% 的废料根本不进内存。', out: 'L2 事件包', c: '#D85A30', a: '216,90,48' },
+            { n: '②', stage: '云端', name: '重演引擎', d: '把事件包还原成可看的分镜动画。不是还原画质，是还原"发生了什么"。', out: '可播放的重演', c: '#4F46E5', a: '79,70,229' },
+            { n: '③', stage: '手机', name: 'App', d: '让你找到它、看重演、并对它做点什么——这是唯一会长出用户关系的一段。', out: '你的动作与注脚', c: '#22D3EE', a: '34,211,238' },
+        ].map((r, i) => (
+            <Box key={i} style={{ flex: 1, flexDirection: 'row', alignItems: 'center' }}>
+                <Box style={{ flex: 1, background: `rgba(${r.a},0.09)`, border: '1px solid #26324E', borderTop: `3px solid ${r.c}`, borderRadius: 12, padding: '18px 18px', flexDirection: 'column', gap: 8, height: 286 }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'baseline', gap: 8 }}>
+                        <Text style={{ fontSize: 20, color: r.c, fontWeight: 'bold', fontFamily: 'Arial' }}>{r.n}</Text>
+                        <Text style={{ fontSize: 12, color: r.c, fontWeight: 'bold', letterSpacing: 2 }}>{r.stage}</Text>
+                    </Box>
+                    <Text style={{ fontSize: 20, color: '#FFFFFF', fontWeight: 'bold' }}>{r.name}</Text>
+                    <Text style={{ fontSize: 12.5, color: '#AEB9CE', lineHeight: 1.6, flex: 1 }}>{r.d}</Text>
+                    <Box style={{ background: 'rgba(255,255,255,0.05)', borderRadius: 6, padding: '7px 10px', flexDirection: 'column', gap: 3 }}>
+                        <Text style={{ fontSize: 10.5, color: '#8A97B0', letterSpacing: 1 }}>输出</Text>
+                        <Text style={{ fontSize: 12.5, color: r.c, fontWeight: 'bold' }}>{r.out}</Text>
+                    </Box>
+                </Box>
+                {i < 2 && <Text style={{ fontSize: 20, color: '#3A4869', marginHorizontal: 2 }}>→</Text>}
+            </Box>
+        ))}
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 14, marginTop: 20 }}>
+        <Box style={{ flex: 1, background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.38)', borderRadius: 10, padding: '12px 22px' }}>
+            <Text style={{ fontSize: 14, color: '#E8EDF7', lineHeight: 1.5 }}>
+                三段里，<Text style={{ color: '#FFB454', fontWeight: 'bold' }}>只有第三段是「社交产品」</Text>，前两段都是「工具」。所以这份文档真正要吵清楚的，是第三段。
+            </Text>
+        </Box>
+        <Box style={{ flex: 1, background: 'rgba(29,158,117,0.10)', border: '1px solid rgba(29,158,117,0.4)', borderRadius: 10, padding: '12px 22px' }}>
+            <Text style={{ fontSize: 14, color: '#E8EDF7', lineHeight: 1.5 }}>
+                分界线也是<Text style={{ color: '#FFB454', fontWeight: 'bold' }}>权力的分界线</Text>：前两段决定"你能看到什么"，第三段决定"你能对它做什么"。
+            </Text>
+        </Box>
+    </Box>
+</Slide>

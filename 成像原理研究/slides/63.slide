@@ -1,0 +1,28 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>SOURCES · 数据来源与方法说明</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>这份研究是怎么做出来的</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'row', gap: 20, marginTop: 10 }}>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 10 }}>
+            <Box style={{ background: '#131C33', border: '1px solid #26324E', borderRadius: 10, padding: '14px 16px' }}>
+                <Text style={{ fontSize: 14, color: '#4F46E5', fontWeight: 'bold', marginBottom: 6 }}>调研范围</Text>
+                <Text style={{ fontSize: 12.5, color: '#AEB9CE', lineHeight: 1.45 }}>学术论文（IEEE/CVPR/NeurIPS 公开检索）、大厂研究院公开资料（Meta/Google/Qualcomm官方披露）、众筹创业项目（Kickstarter/Indiegogo及项目官网）、开源DIY社区（GitHub/Hackaday公开仓库）、专利检索（USPTO公开数据库）</Text>
+            </Box>
+            <Box style={{ background: '#131C33', border: '1px solid #26324E', borderRadius: 10, padding: '14px 16px' }}>
+                <Text style={{ fontSize: 14, color: '#4F46E5', fontWeight: 'bold', marginBottom: 6 }}>证据分级原则（呼应 P37）</Text>
+                <Text style={{ fontSize: 12.5, color: '#AEB9CE', lineHeight: 1.45 }}>厂商官方说法标注来源不直接引用为事实；独立评测保留原文语境；检索未覆盖或无法验证的数据明确标注缺失，不假装存在</Text>
+            </Box>
+        </Box>
+        <Box style={{ flex: 1, background: '#2A1414', border: '1px solid #D85A30', borderRadius: 10, padding: '16px', flexDirection: 'column', gap: 8 }}>
+            <Text style={{ fontSize: 14, color: '#D85A30', fontWeight: 'bold' }}>已核实排除的虚假信息</Text>
+            <Text style={{ fontSize: 12.5, color: '#F0B8A8', lineHeight: 1.5 }}>网传"Canon ClipCam"配"Tachyon-1定制ASIC"等细节，经与官方公告及多家媒体交叉核实，<span style={{ color: '#D85A30', fontWeight: 'bold' }}>判定为疑似AI生成的虚构内容</span>，本研究不采信、不引用。这一案例本身也说明：全球范围调研中，信息真伪核实和证据分级同等重要</Text>
+        </Box>
+    </Box>
+    <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.35)', borderRadius: 12, padding: '12px 24px', marginTop: 6 }}>
+        <Text style={{ fontSize: 14, color: '#E8EDF7', lineHeight: 1.4 }}>
+            研究周期：<span style={{ color: '#FFB454', fontWeight: 'bold' }}>2026年11月</span>。所有数字和结论均为该时间点的可得信息，技术和市场格局仍在快速演变。
+        </Text>
+    </Box>
+</Slide>

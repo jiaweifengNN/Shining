@@ -1,0 +1,27 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px', position: 'relative' }}>
+    <Box style={{ position: 'absolute', top: 0, right: 0, width: 420, height: 420, background: 'radial-gradient(circle at 80% 20%, rgba(79,70,229,0.22) 0%, rgba(10,15,31,0) 70%)' }} />
+    <Box style={{ flexDirection: 'row', width: '100%', height: '100%', alignItems: 'center', gap: 70, position: 'relative' }}>
+        <Box style={{ width: 300, flexDirection: 'column', gap: 10 }}>
+            <Text style={{ fontSize: 58, color: '#FFFFFF', fontWeight: 'bold' }}>目录</Text>
+            <Text style={{ fontSize: 19, color: '#22D3EE', letterSpacing: 7, fontWeight: 'bold' }}>CONTENTS</Text>
+            <Box style={{ width: 56, height: 3, background: '#FFB454', marginTop: 14 }} />
+        </Box>
+        <Box style={{ flex: 1, flexDirection: 'column' }}>
+            {[
+                { num: '01', name: '人肉相机', sub: '画师就是一套完整的成像系统', page: 'P03 - P06' },
+                { num: '02', name: '把成像搬出大脑', sub: '暗箱与感光材料', page: 'P07 - P09' },
+                { num: '03', name: '光在镜头里的 5 厘米', sub: 'Pocket 4P 的光路、数据流与芯片', page: 'P10 - P14' },
+                { num: '04', name: '从 1 到 2', sub: '换了什么，没换什么', page: 'P15 - P18' },
+            ].map((c, i) => (
+                <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', padding: '26px 0', borderBottom: i < 3 ? '1px solid #26324E' : 'none' }}>
+                    <Text style={{ fontSize: 26, color: '#22D3EE', fontWeight: 'bold', width: 62, fontFamily: 'Arial' }}>{c.num}</Text>
+                    <Box style={{ flex: 1, flexDirection: 'column', gap: 4 }}>
+                        <Text style={{ fontSize: 25, color: '#FFFFFF', fontWeight: 'bold' }}>{c.name}</Text>
+                        <Text style={{ fontSize: 15, color: '#8A97B0' }}>{c.sub}</Text>
+                    </Box>
+                    <Text style={{ fontSize: 15, color: '#8A97B0' }}>{c.page}</Text>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+</Slide>

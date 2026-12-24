@@ -1,0 +1,22 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', position: 'relative', overflow: 'hidden' }}>
+    <Image src="assets/ch1-cover.png" style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, objectFit: 'cover' }} />
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'linear-gradient(to top, rgba(6,10,22,0.95) 0%, rgba(6,10,22,0.62) 40%, rgba(6,10,22,0.12) 72%, rgba(6,10,22,0.32) 100%)' }} />
+    <Box style={{ position: 'absolute', left: 0, bottom: 0, width: 1280, height: 720, padding: '60px', flexDirection: 'column', justifyContent: 'flex-end' }}>
+        <Animation animType="fadeIn" duration={700}>
+            <Text style={{ fontSize: 15, color: '#22D3EE', letterSpacing: 6, fontWeight: 'bold' }}>IMAGING PRINCIPLES · 成像原理研究</Text>
+        </Animation>
+        <Animation animType="floatIn" duration={800} delay={200}>
+            <Text style={{ fontSize: 76, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.15, marginTop: 18 }}>从眼睛到像素</Text>
+        </Animation>
+        <Animation animType="fadeIn" duration={700} delay={500}>
+            <Text style={{ fontSize: 22, color: '#C9D4E8', marginTop: 16, lineHeight: 1.5 }}>一次成像原理的完整研究：光路、硬件评估、竞品定位，三章一体</Text>
+        </Animation>
+        <Animation animType="fadeIn" duration={700} delay={750}>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 26 }}>
+                <Box style={{ width: 44, height: 2, background: '#FFB454' }} />
+                <Text style={{ fontSize: 17, color: '#FFB454', letterSpacing: 2 }}>从画师的手，到大疆 Pocket 4P，到一台 55 mW 的事件记录机</Text>
+            </Box>
+        </Animation>
+        <Text style={{ fontSize: 15, color: '#8A97B0', marginTop: 34 }}>技术分享 · 2026 年 11 月</Text>
+    </Box>
+</Slide>

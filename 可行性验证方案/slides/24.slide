@@ -1,0 +1,34 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>STEP 03 · 硬件验证</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>三条验收线，一个不许改的规定</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 18, marginTop: 24 }}>
+        {[
+            { n: 'LINE 01', t: '功耗', tgt: '≤ 55 mW 平均', c: '#1D9E75', d: '对应分档自适应下的日常混合场景（静态 160×120@1fps / 场景 320×240@3-5fps / 动作 320×240@10-15fps）。测的是整机平均，不是峰值。' },
+            { n: 'LINE 02', t: '格式兼容', tgt: '事件包零改动可消费', c: '#FFB454', d: '把 EVT 板产出的事件包，直接喂给第①步同一个模型、同一段 prompt。不改一行代码。这是最硬的一条。' },
+            { n: 'LINE 03', t: '丢事件率', tgt: '关键事件漏检 < 5%', c: '#4F46E5', d: '用同一段场景，对比「高清全量素材跑出的标准答案」和「EVT 板事件包跑出的答案」，算漏检与误报。' },
+        ].map((r, i) => (
+            <Box key={i} style={{ flex: 1, background: '#131C33', border: '1px solid #26324E', borderTop: '3px solid ' + r.c, borderRadius: 12, padding: '18px 20px', flexDirection: 'column', gap: 9 }}>
+                <Text style={{ fontSize: 11.5, color: r.c, letterSpacing: 3, fontWeight: 'bold' }}>{r.n}</Text>
+                <Text style={{ fontSize: 23, color: '#FFFFFF', fontWeight: 'bold' }}>{r.t}</Text>
+                <Text style={{ fontSize: 15, color: r.c, fontWeight: 'bold' }}>{r.tgt}</Text>
+                <Text style={{ fontSize: 12.5, color: '#AEB9CE', lineHeight: 1.5, flex: 1 }}>{r.d}</Text>
+            </Box>
+        ))}
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 16, marginTop: 22 }}>
+        <Box style={{ flex: 1.2, background: 'rgba(255,180,84,0.12)', border: '1px solid rgba(255,180,84,0.5)', borderRadius: 12, padding: '16px 20px', flexDirection: 'column', gap: 7 }}>
+            <Text style={{ fontSize: 13.5, color: '#FFB454', letterSpacing: 2, fontWeight: 'bold' }}>那个不许改的规定</Text>
+            <Text style={{ fontSize: 15, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.5 }}>如果硬件做出来的事件包，需要改模型侧代码才能用——判硬件不合格，不是判模型要适配。</Text>
+            <Text style={{ fontSize: 12, color: '#C9D4E8', lineHeight: 1.45 }}>因为改模型等于悄悄移动了验收标准，而验收标准一旦可以移动，这场验证就失去意义了。</Text>
+        </Box>
+        <Box style={{ flex: 1, background: '#131C33', border: '1px solid #26324E', borderRadius: 12, padding: '16px 20px', flexDirection: 'column', gap: 7 }}>
+            <Text style={{ fontSize: 13, color: '#8A97B0', letterSpacing: 2, fontWeight: 'bold' }}>选型前提（已在硬件章确定）</Text>
+            <Text style={{ fontSize: 12.5, color: '#DDE4F0', lineHeight: 1.55 }}>接口是硬约束：VD55G4 出 MIPI CSI-2，所以 <Text style={{ color: '#1D9E75', fontWeight: 'bold' }}>STM32 U5 为 EVT 首选</Text>（DCMI/CSI + 官方配套）；<Text style={{ color: '#FFB454', fontWeight: 'bold' }}>Apollo4 Blue Plus 留 DVT 再评估</Text>；<Text style={{ color: '#D85A30', fontWeight: 'bold' }}>nRF5340 无摄像头接口，直接出局</Text>。</Text>
+        </Box>
+    </Box>
+</Slide>

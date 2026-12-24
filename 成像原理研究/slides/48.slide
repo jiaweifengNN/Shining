@@ -1,0 +1,41 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>STARTUPS · 众筹与创业项目</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>这条赛道已经有人下场，但都没做对架构</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center', gap: 10, marginTop: 6 }}>
+        <Box style={{ flexDirection: 'row', gap: 16, alignItems: 'stretch' }}>
+            <Box style={{ width: 250, background: '#1A2642', border: '1px solid #3A4A74', borderRadius: 10, padding: '10px 14px', justifyContent: 'center', flexDirection: 'column', gap: 3 }}>
+                <Text style={{ fontSize: 15, color: '#FFFFFF', fontWeight: 'bold' }}>Limitless Pendant</Text>
+                <Text style={{ fontSize: 11, color: '#8A97B0' }}>2024 发布 · 2025.12 被 Meta 收购停服</Text>
+            </Box>
+            <Box style={{ flex: 1, background: '#131C33', border: '1px solid #26324E', borderRadius: 10, padding: '10px 16px', justifyContent: 'center' }}>
+                <Text style={{ fontSize: 12.5, color: '#AEB9CE', lineHeight: 1.4 }}>挂脖吊坠，$99+订阅。前作 Rewind 录屏幕（视觉），做成硬件时<span style={{ color: '#FFB454', fontWeight: 'bold' }}>主动砍掉视觉只留音频</span>：波束成形麦克风+同意模式+LED指示灯。纯音频宣称 100h 续航——录音的隐私攻击感低于拍照，这是模态取舍背后的社会学</Text>
+            </Box>
+        </Box>
+        <Box style={{ flexDirection: 'row', gap: 12, alignItems: 'stretch' }}>
+            {[
+                ['Canon Ivy Rec', '真实在售', '佳能可穿戴录像，连续录制为主，无事件驱动设计'],
+                ['Sein PAI / The Drop', '众筹/发布中', '主打"随身AI伴侣"叙事，画质路线仍是连续视频'],
+                ['Perfect Memory', '2016 历史项目', '早期"完美记忆"众筹，技术条件不成熟未规模化'],
+            ].map((r, i) => (
+                <Box key={i} style={{ flex: 1, background: '#131C33', border: '1px solid #26324E', borderRadius: 10, padding: '10px 14px', flexDirection: 'column', gap: 4 }}>
+                    <Text style={{ fontSize: 13, color: '#FFFFFF', fontWeight: 'bold' }}>{r[0]}</Text>
+                    <Text style={{ fontSize: 11, color: '#8A97B0' }}>{r[1]}</Text>
+                    <Text style={{ fontSize: 12, color: '#AEB9CE', lineHeight: 1.4 }}>{r[2]}</Text>
+                </Box>
+            ))}
+        </Box>
+        <Box style={{ background: '#2A1414', border: '1px solid #D85A30', borderRadius: 10, padding: '10px 16px' }}>
+            <Text style={{ fontSize: 12.5, color: '#F0B8A8', lineHeight: 1.45 }}>
+                <span style={{ color: '#D85A30', fontWeight: 'bold' }}>核实排除：</span>网传"Canon ClipCam"配"Tachyon-1定制ASIC"等细节，经交叉核实为<span style={{ color: '#D85A30', fontWeight: 'bold' }}>疑似AI生成的虚构信息</span>，不采信。
+            </Text>
+        </Box>
+    </Box>
+    <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.35)', borderRadius: 12, padding: '12px 24px' }}>
+        <Text style={{ fontSize: 14, color: '#E8EDF7', lineHeight: 1.4 }}>
+            共同盲区：<span style={{ color: '#FFB454', fontWeight: 'bold' }}>都在卖"记录"，没人卖"理解"</span>——Limitless 转录对话却不生成故事，画质派录制视频却不做重演。
+        </Text>
+    </Box>
+</Slide>

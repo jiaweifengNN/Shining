@@ -1,0 +1,33 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>EVIDENCE GRADING · 证据分级</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>调研里的话，不是一个可信度</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center', gap: 16 }}>
+        <Box style={{ background: '#131C33', border: '1px solid #26324E', borderRadius: 12, padding: '14px 24px' }}>
+            <Text style={{ fontSize: 15, color: '#AEB9CE', lineHeight: 1.55 }}>以「Looki 漫画是最受欢迎的功能」这句话为例：它最初被我们当成厂商自称之外的独立结论引用，被追问后发现站不住——分级方法是：</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', gap: 16 }}>
+            {[
+                ['01', '厂商说法', '不可直接引用为事实', 'Looki 官方 / 博客自称「漫画是最受欢迎功能，领先很多」——由 Mighty Gadget 评测转述，源头是厂商公关话术，不是独立调查。', '#D85A30', 'rgba(216,90,48,0.10)', 'rgba(216,90,48,0.35)'],
+                ['02', '独立评测', '可引用，但要带原文语境', 'Gear Diary：「这是我最喜欢的东西」，但同文吐槽漫画水准忽高忽低；搜狐实测明确说「最喜欢的是 AI Vlog，漫画排第二」——两篇独立评测结论互相矛盾。', '#FFB454', 'rgba(255,180,84,0.10)', 'rgba(255,180,84,0.35)'],
+                ['03', '缺失数据', '不能假装它存在', '没有任何第三方做过量化的用户调研（样本量、问卷、留存率）。「公认最受欢迎」这个表述本身在证据链上不存在，是我们自己加的词。', '#8A97B0', 'rgba(138,151,176,0.08)', 'rgba(138,151,176,0.30)'],
+            ].map((c, i) => (
+                <Box key={i} style={{ flex: 1, background: c[5], border: '1px solid ' + c[6], borderRadius: 12, padding: '18px 20px', flexDirection: 'column', gap: 10 }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'baseline', gap: 10 }}>
+                        <Text style={{ fontSize: 22, color: c[4], fontWeight: 'bold', fontFamily: 'Arial' }}>{c[0]}</Text>
+                        <Text style={{ fontSize: 18, color: '#FFFFFF', fontWeight: 'bold' }}>{c[1]}</Text>
+                    </Box>
+                    <Text style={{ fontSize: 13.5, color: c[4], fontWeight: 'bold' }}>{c[2]}</Text>
+                    <Text style={{ fontSize: 14, color: '#C4CDE0', lineHeight: 1.55 }}>{c[3]}</Text>
+                </Box>
+            ))}
+        </Box>
+        <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.35)', borderRadius: 12, padding: '16px 28px' }}>
+            <Text style={{ fontSize: 18, color: '#E8EDF7', lineHeight: 1.5 }}>
+                这份调研里所有「验证了需求」的表述，已按这三色重新核对——<span style={{ color: '#FFB454', fontWeight: 'bold' }}>说「跑通了产品形态」，不说「证明了需求公认」</span>。
+            </Text>
+        </Box>
+    </Box>
+</Slide>

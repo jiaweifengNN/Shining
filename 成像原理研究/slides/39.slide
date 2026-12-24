@@ -1,0 +1,34 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>SENSOR LANDSCAPE · 事件相机赛道</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>"只报变化不报画面"，不止 Prophesee 一家</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center', gap: 16 }}>
+        <Box style={{ flexDirection: 'row', gap: 14 }}>
+            {[
+                ['Prophesee', 'GenX320 · 法国', '320×320，36 μW 超低功耗模式，典型 3 mW；与 Sony 合资量产；官方话术「events, not images」', '量产最成熟，生态最完整', '#1D9E75'],
+                ['iniVation', 'DVXplorer 系列 · 瑞士', '苏黎世大学神经形态视觉实验室衍生公司，事件相机学术源头之一，面向机器人与工业检测', '技术最早，偏研究与工业', '#85B7EB'],
+                ['Samsung', 'DVS-Gen4 · 韩国', '三星自研事件视觉传感器，探索与存储芯片业务整合，面向移动端低功耗视觉', '大厂背书，尚未独立产品化', '#22D3EE'],
+                ['ST Micro', 'VD55G4/65G4 · 欧洲', '不算严格的事件相机，但 always-on detect-and-wake 架构同样奉行"先不处理、被触发才升档"', '折中路线，MCU 直连好落地', '#FFB454'],
+            ].map((c, i) => (
+                <Box key={i} style={{ flex: 1, background: '#131C33', border: '1px solid #26324E', borderRadius: 12, padding: '16px 18px', flexDirection: 'column', gap: 8 }}>
+                    <Text style={{ fontSize: 17, color: c[4], fontWeight: 'bold' }}>{c[0]}</Text>
+                    <Text style={{ fontSize: 12, color: '#8A97B0' }}>{c[1]}</Text>
+                    <Text style={{ fontSize: 13, color: '#C4CDE0', lineHeight: 1.5, flex: 1 }}>{c[2]}</Text>
+                    <Box style={{ borderTop: '1px solid #26324E', paddingTop: 8 }}>
+                        <Text style={{ fontSize: 12.5, color: c[4], fontWeight: 'bold', lineHeight: 1.4 }}>{c[3]}</Text>
+                    </Box>
+                </Box>
+            ))}
+        </Box>
+        <Box style={{ background: '#131C33', border: '1px solid #26324E', borderRadius: 12, padding: '14px 24px' }}>
+            <Text style={{ fontSize: 14.5, color: '#AEB9CE', lineHeight: 1.55 }}>这些硅片目前的落地场景是眼动追踪、手势识别、跌倒检测、工业振动检测——都是「检测到变化就报警」，没有一家把它用在「生活事件记录」这个场景上。2026 年被行业称为事件相机商业化的转折年，但转向的是安防和机器人，不是消费记录。</Text>
+        </Box>
+        <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.35)', borderRadius: 12, padding: '16px 28px' }}>
+            <Text style={{ fontSize: 18, color: '#E8EDF7', lineHeight: 1.5 }}>
+                "事件触发升档"这颗芯片赛道已经有 3-4 家在卷，<span style={{ color: '#FFB454', fontWeight: 'bold' }}>缺的是把它接到"生活记录+云端理解"场景的那个人</span>。
+            </Text>
+        </Box>
+    </Box>
+</Slide>

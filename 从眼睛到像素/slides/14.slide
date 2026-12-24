@@ -1,0 +1,35 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>CHAPTER 03 · KEY TECH</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>四个让画面"变好"的关键技术</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center' }}>
+        <Box style={{ flexDirection: 'row', gap: 16 }}>
+            <Box style={{ width: 450, height: 400, background: '#1A2642', border: '1px solid #3A4A74', borderRadius: 12, padding: 26, flexDirection: 'column', gap: 14 }}>
+                <Text style={{ fontSize: 15, color: '#FFB454', fontWeight: 'bold', letterSpacing: 2 }}>01 · 动态范围</Text>
+                <Text style={{ fontSize: 24, color: '#FFFFFF', fontWeight: 'bold' }}>LOFIC：给每个像素配一个"副水桶"</Text>
+                <Text style={{ fontSize: 17, color: '#C4CDE0', lineHeight: 1.65 }}>像素里的电荷满了会溢出，画面就死白。LOFIC 在主光电二极管旁边放一个高满阱容副桶：主桶装不下就流过去，最后两桶一起算。</Text>
+                <Text style={{ fontSize: 17, color: '#C4CDE0', lineHeight: 1.65 }}>17 档动态范围，意味着最亮与最暗同时可读的部分相差约 13 万倍——逆光人像的天空和脸都保得住。</Text>
+                <Box style={{ marginTop: 'auto' }}>
+                    <Text style={{ fontSize: 15, color: '#8A97B0' }}>大光比场景：不再二选一</Text>
+                </Box>
+            </Box>
+            <Box style={{ flex: 1, flexDirection: 'column', gap: 14 }}>
+                {[
+                    ['02 · 色彩', '拜耳阵列：先拍马赛克，再猜颜色', '每个像素只戴一种颜色滤镜（绿占一半），其余颜色靠邻居插值"猜"出来——这一步叫去马赛克，RAW 就是没猜过的原材料。'],
+                    ['03 · 对焦', '全像素 PDAF：一个像素当两个人用', '把像素分成左右两半各看一半画面，两半的错位量就是离焦量——一次算出该往哪对、走多远，比"试探"快得多。'],
+                    ['04 · 防抖', '三轴机械云台：把镜头物理按住', '不是后期裁切画面，而是 IMU 感知抖动、无刷电机反向抵消——画面在传感器上根本没晃过。'],
+                ].map((c, i) => (
+                    <Box key={i} style={{ flex: 1, background: '#131C33', border: '1px solid #26324E', borderRadius: 12, padding: '16px 22px', flexDirection: 'column', gap: 6 }}>
+                        <Box style={{ flexDirection: 'row', alignItems: 'baseline', gap: 12 }}>
+                            <Text style={{ fontSize: 15, color: '#FFB454', fontWeight: 'bold' }}>{c[0]}</Text>
+                            <Text style={{ fontSize: 19, color: '#FFFFFF', fontWeight: 'bold' }}>{c[1]}</Text>
+                        </Box>
+                        <Text style={{ fontSize: 14.5, color: '#8A97B0', lineHeight: 1.5 }}>{c[2]}</Text>
+                    </Box>
+                ))}
+            </Box>
+        </Box>
+    </Box>
+</Slide>

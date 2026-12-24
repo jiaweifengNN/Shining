@@ -1,0 +1,23 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>STAGE 06 · 推广</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>商业模式和公关策略要在上市前定好</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'row', gap: 20, marginTop: 10 }}>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 10 }}>
+            <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.35)', borderRadius: 10, padding: '14px 16px' }}>
+                <Text style={{ fontSize: 14, color: '#FFB454', fontWeight: 'bold', marginBottom: 6 }}>商业模式：订阅制几乎必选</Text>
+                <Text style={{ fontSize: 12.5, color: '#E8EDF7', lineHeight: 1.45 }}>云端大模型调用成本远高于 Narrative 时代的存储成本，买断制撑不起持续的理解服务。若坚持买断制，必须配合"端侧可独立导出原始数据"才能成立</Text>
+            </Box>
+            <Box style={{ background: '#131C33', border: '1px solid #26324E', borderRadius: 10, padding: '14px 16px' }}>
+                <Text style={{ fontSize: 14, color: '#22D3EE', fontWeight: 'bold', marginBottom: 6 }}>渠道策略：B2B 垂直优先</Text>
+                <Text style={{ fontSize: 12.5, color: '#AEB9CE', lineHeight: 1.45 }}>优先级：B2B 垂直行业（运动/医疗康复/工业安全）{'>'} Kickstarter 众筹 {'>'} 直接零售——隐私争议敏感度从低到高排列</Text>
+            </Box>
+        </Box>
+        <Box style={{ flex: 1, background: '#2A1414', border: '1px solid #D85A30', borderRadius: 10, padding: '16px', flexDirection: 'column', gap: 8 }}>
+            <Text style={{ fontSize: 14, color: '#D85A30', fontWeight: 'bold' }}>隐私公关：预防胜于补救</Text>
+            <Text style={{ fontSize: 12.5, color: '#F0B8A8', lineHeight: 1.5 }}>Google Glass"Glasshole"事件是核心教训——产品一旦被贴上"侵犯隐私"的标签，上市后的公关补救基本无效。必须在<span style={{ color: '#D85A30', fontWeight: 'bold' }}>产品设计阶段</span>就把隐私能力做成可见、可感知的硬件特征（指示灯、物理开关），而非藏在说明书第8页</Text>
+        </Box>
+    </Box>
+</Slide>

@@ -1,0 +1,40 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>OPEN SOURCE · 开源与 DIY 社区</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>极客们已经把功耗下限打出来了</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'row', gap: 20, marginTop: 10 }}>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 12 }}>
+            {[
+                ['OpenLifelogCam', 'ESP32-CAM', '低成本开源生活记录相机，社区自发维护，验证 ESP32 系硬件可支撑基础记录功能'],
+                ['LifeCaptureOS', '本地 Ollama 视觉模型', '端侧跑本地视觉大模型做理解，不依赖云端——隐私优先路线的 DIY 实践'],
+                ['trackthe.life', '黑客松 MVP', '快速验证"事件时间轴"UI 概念，证明产品形态在 DIY 圈已有共识'],
+            ].map((r, i) => (
+                <Box key={i} style={{ background: '#131C33', border: '1px solid #26324E', borderRadius: 10, padding: '14px 16px', flexDirection: 'column', gap: 6 }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'baseline', gap: 10 }}>
+                        <Text style={{ fontSize: 15, color: '#FFFFFF', fontWeight: 'bold' }}>{r[0]}</Text>
+                        <Text style={{ fontSize: 12, color: '#8A97B0' }}>{r[1]}</Text>
+                    </Box>
+                    <Text style={{ fontSize: 13, color: '#AEB9CE', lineHeight: 1.45 }}>{r[2]}</Text>
+                </Box>
+            ))}
+        </Box>
+        <Box style={{ flex: 0.85, flexDirection: 'column', gap: 10 }}>
+            <Box style={{ background: '#1A2642', border: '1px solid #3A4A74', borderRadius: 10, padding: '16px', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
+                <Text style={{ fontSize: 12, color: '#8A97B0', letterSpacing: 2 }}>HatCam · Pi Zero W + Azure</Text>
+                <Text style={{ fontSize: 13, color: '#C4CDE0', textAlign: 'center', lineHeight: 1.4, marginTop: 4 }}>帽子集成相机 + 云端理解，验证"可穿戴+云理解"形态可被业余爱好者独立实现</Text>
+            </Box>
+            <Box style={{ background: 'rgba(29,158,117,0.14)', border: '1px solid #1D9E75', borderRadius: 10, padding: '18px', flexDirection: 'column', alignItems: 'center', gap: 4 }}>
+                <Text style={{ fontSize: 12, color: '#8A97B0', letterSpacing: 2 }}>ESP32-CAM / XIAO ESP32S3</Text>
+                <Text style={{ fontSize: 44, color: '#1D9E75', fontWeight: 'bold', fontFamily: 'Arial' }}>14μA</Text>
+                <Text style={{ fontSize: 12, color: '#AEB9CE' }}>深度睡眠功耗基准（社区实测）</Text>
+            </Box>
+        </Box>
+    </Box>
+    <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.35)', borderRadius: 12, padding: '12px 24px', marginTop: 6 }}>
+        <Text style={{ fontSize: 14, color: '#E8EDF7', lineHeight: 1.4 }}>
+            DIY 社区验证了<span style={{ color: '#FFB454', fontWeight: 'bold' }}>硬件下限可以做到极低功耗</span>，但清一色停留在"能跑起来"，没人做分档自适应+云端重演的完整闭环。
+        </Text>
+    </Box>
+</Slide>

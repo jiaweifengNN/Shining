@@ -1,0 +1,43 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>RECALL FAILURE · 存下来不等于用得上</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>它记了 10 GB，却答不出 9 月的事</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+
+    <Box style={{ background: '#131C33', border: '1px solid #26324E', borderLeft: '3px solid #D85A30', borderRadius: 10, padding: '14px 20px', marginTop: 20 }}>
+        <Text style={{ fontSize: 15, color: '#E8EDF7', lineHeight: 1.6 }}>
+            用户原话：问它「<Text style={{ color: '#FFB454', fontWeight: 'bold' }}>9 月我和团队讨论的那个项目截止期是什么</Text>」，它要么幻觉，要么说找不到。
+        </Text>
+        <Text style={{ fontSize: 12.5, color: '#8A97B0', marginTop: 5 }}>—— 一位欧盟用户，6 个月 10 GB 录音，Hacker News 公开复盘</Text>
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 18, marginTop: 20 }}>
+        {[
+            { n: '01', t: '二次方复杂度', d: 'LLM 算力随上下文长度平方增长：上下文窗口翻倍，算力要四倍。这决定了「把所有东西塞进去」从成本上就走不通。', c: '#D85A30' },
+            { n: '02', t: 'Lost in the middle', d: '研究显示模型只对长上下文的开头和结尾可靠，中间的引用显著退化。6 个月的对话，绝大部分都在「中间」。', c: '#D85A30' },
+            { n: '03', t: '灾难性遗忘', d: '固定 128k 窗口的 agent，随着对话堆积会不断丢掉早期信息。这不是 bug，是架构决定的。', c: '#D85A30' },
+        ].map((r, i) => (
+            <Box key={i} style={{ flex: 1, background: '#131C33', border: '1px solid #26324E', borderRadius: 10, padding: '15px 17px', flexDirection: 'column', gap: 7 }}>
+                <Text style={{ fontSize: 11.5, color: r.c, letterSpacing: 2, fontWeight: 'bold' }}>{r.n}</Text>
+                <Text style={{ fontSize: 17, color: '#FFFFFF', fontWeight: 'bold' }}>{r.t}</Text>
+                <Text style={{ fontSize: 12.5, color: '#AEB9CE', lineHeight: 1.5 }}>{r.d}</Text>
+            </Box>
+        ))}
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 16, marginTop: 20, alignItems: 'stretch' }}>
+        <Box style={{ flex: 1, background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.45)', borderRadius: 12, padding: '15px 20px', flexDirection: 'column', gap: 6 }}>
+            <Text style={{ fontSize: 13, color: '#FFB454', letterSpacing: 2, fontWeight: 'bold' }}>对我们的启示（比想象中更直接）</Text>
+            <Text style={{ fontSize: 14, color: '#FFFFFF', lineHeight: 1.5 }}>
+                我们不能把「理解」这一步<Text style={{ fontWeight: 'bold', color: '#FFB454' }}>推迟到检索时</Text>。必须在上传那一刻就把语义抽出来，存成结构化事件——否则就是把 Limitless 的坑再踩一遍。
+            </Text>
+        </Box>
+        <Box style={{ flex: 1, background: 'rgba(79,70,229,0.12)', border: '1px solid rgba(79,70,229,0.4)', borderRadius: 12, padding: '15px 20px', flexDirection: 'column', gap: 6 }}>
+            <Text style={{ fontSize: 13, color: '#9A93F0', letterSpacing: 2, fontWeight: 'bold' }}>这解释了为什么 L2 必须带 stats</Text>
+            <Text style={{ fontSize: 14, color: '#FFFFFF', lineHeight: 1.5 }}>
+                事件包的 <Text style={{ fontFamily: 'Consolas, monospace', color: '#FFB454', fontSize: 13 }}>t0 / area_ratio / persist_ms</Text> 就是让模型<Text style={{ fontWeight: 'bold', color: '#FFB454' }}>不必回读全文</Text>就能定位「什么时候值得看」，把长上下文问题换成短查询问题。
+            </Text>
+        </Box>
+    </Box>
+</Slide>

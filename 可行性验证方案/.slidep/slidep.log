@@ -1,0 +1,349 @@
+=== boot pid=37352 ts=2026-11-21 11:14:12.916 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/01.slide ===
+[2026-11-21 11:14:12.910] [INFO ] [pid=37352] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:14:13.029] [INFO ] [pid=37352] [slide-version] fileId=981D27E6 version=1 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=33164 ts=2026-11-21 11:14:24.768 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/02.slide ===
+[2026-11-21 11:14:24.764] [INFO ] [pid=33164] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:14:24.822] [INFO ] [pid=33164] [slide-version] fileId=981D27E6 version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=16740 ts=2026-11-21 11:14:30.508 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/03.slide ===
+[2026-11-21 11:14:30.504] [INFO ] [pid=16740] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:14:30.563] [INFO ] [pid=16740] [slide-version] fileId=981D27E6 version=3 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=35584 ts=2026-11-21 11:14:36.660 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/04.slide ===
+[2026-11-21 11:14:36.656] [INFO ] [pid=35584] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:14:36.714] [INFO ] [pid=35584] [slide-version] fileId=981D27E6 version=4 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=37840 ts=2026-11-21 11:14:43.475 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/05.slide ===
+[2026-11-21 11:14:43.470] [INFO ] [pid=37840] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:14:43.530] [INFO ] [pid=37840] [slide-version] fileId=981D27E6 version=5 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=34528 ts=2026-11-21 11:14:49.897 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/06.slide ===
+[2026-11-21 11:14:49.891] [INFO ] [pid=34528] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:14:49.958] [INFO ] [pid=34528] [slide-version] fileId=981D27E6 version=6 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=8304 ts=2026-11-21 11:14:56.404 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/07.slide ===
+[2026-11-21 11:14:56.400] [INFO ] [pid=8304] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:14:56.463] [INFO ] [pid=8304] [slide-version] fileId=981D27E6 version=7 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=33000 ts=2026-11-21 11:15:03.737 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/08.slide ===
+[2026-11-21 11:15:03.731] [INFO ] [pid=33000] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:15:03.857] [INFO ] [pid=33000] [slide-version] fileId=981D27E6 version=8 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=32456 ts=2026-11-21 11:15:11.034 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/09.slide ===
+[2026-11-21 11:15:11.029] [INFO ] [pid=32456] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:15:11.091] [INFO ] [pid=32456] [slide-version] fileId=981D27E6 version=9 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=26220 ts=2026-11-21 11:15:21.454 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/10.slide ===
+[2026-11-21 11:15:21.449] [INFO ] [pid=26220] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:15:21.538] [INFO ] [pid=26220] [slide-version] fileId=981D27E6 version=10 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=31856 ts=2026-11-21 11:15:39.551 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/11.slide ===
+[2026-11-21 11:15:39.545] [INFO ] [pid=31856] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:15:39.613] [INFO ] [pid=31856] [slide-version] fileId=981D27E6 version=11 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=32760 ts=2026-11-21 11:15:50.373 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/12.slide ===
+[2026-11-21 11:15:50.335] [INFO ] [pid=32760] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:15:50.470] [INFO ] [pid=32760] [slide-version] fileId=981D27E6 version=12 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=5364 ts=2026-11-21 11:16:12.988 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/13.slide ===
+[2026-11-21 11:16:12.984] [INFO ] [pid=5364] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:16:13.046] [INFO ] [pid=5364] [slide-version] fileId=981D27E6 version=13 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=31284 ts=2026-11-21 11:16:20.904 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/14.slide ===
+[2026-11-21 11:16:20.865] [INFO ] [pid=31284] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:16:21.008] [INFO ] [pid=31284] [slide-version] fileId=981D27E6 version=14 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=24900 ts=2026-11-21 11:16:40.792 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/15.slide ===
+[2026-11-21 11:16:40.781] [INFO ] [pid=24900] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:16:40.920] [INFO ] [pid=24900] [slide-version] fileId=981D27E6 version=15 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=20956 ts=2026-11-21 11:16:49.074 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/16.slide ===
+[2026-11-21 11:16:49.070] [INFO ] [pid=20956] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:16:49.124] [INFO ] [pid=20956] [slide-version] fileId=981D27E6 version=16 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=16564 ts=2026-11-21 11:16:55.915 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/17.slide ===
+[2026-11-21 11:16:55.911] [INFO ] [pid=16564] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:16:55.976] [INFO ] [pid=16564] [slide-version] fileId=981D27E6 version=17 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=33928 ts=2026-11-21 11:17:02.632 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/18.slide ===
+[2026-11-21 11:17:02.628] [INFO ] [pid=33928] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:17:02.681] [INFO ] [pid=33928] [slide-version] fileId=981D27E6 version=18 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=35044 ts=2026-11-21 11:17:08.855 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/19.slide ===
+[2026-11-21 11:17:08.851] [INFO ] [pid=35044] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:17:08.903] [INFO ] [pid=35044] [slide-version] fileId=981D27E6 version=19 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=33044 ts=2026-11-21 11:17:14.983 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/20.slide ===
+[2026-11-21 11:17:14.977] [INFO ] [pid=33044] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:17:15.057] [INFO ] [pid=33044] [slide-version] fileId=981D27E6 version=20 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=29900 ts=2026-11-21 11:17:23.651 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/21.slide ===
+[2026-11-21 11:17:23.643] [INFO ] [pid=29900] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:17:23.751] [INFO ] [pid=29900] [slide-version] fileId=981D27E6 version=21 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=25512 ts=2026-11-21 11:17:37.458 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/22.slide ===
+[2026-11-21 11:17:37.440] [INFO ] [pid=25512] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:17:37.575] [INFO ] [pid=25512] [slide-version] fileId=981D27E6 version=22 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=17292 ts=2026-11-21 11:17:54.410 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/23.slide ===
+[2026-11-21 11:17:54.386] [INFO ] [pid=17292] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:17:54.620] [INFO ] [pid=17292] [slide-version] fileId=981D27E6 version=23 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=27556 ts=2026-11-21 11:18:03.551 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/24.slide ===
+[2026-11-21 11:18:03.547] [INFO ] [pid=27556] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-21 11:18:03.607] [INFO ] [pid=27556] [slide-version] fileId=981D27E6 version=24 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=23044 ts=2026-11-21 11:18:11.110 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js inspect 可行性验证方案.pptx --out C:/Users/jiawei.feng01/AppData/Local/Temp/val.md ===
+[2026-11-21 11:18:11.106] [INFO ] [pid=23044] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+=== boot pid=33468 ts=2026-11-23 15:25:42.404 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new11.slide ===
+[2026-11-23 15:25:42.400] [INFO ] [pid=33468] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:25:43.458] [INFO ] [pid=33468] [slide-version] fileId=sid_mwq0 version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=41812 ts=2026-11-23 15:25:56.258 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new12.slide ===
+[2026-11-23 15:25:56.254] [INFO ] [pid=41812] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:25:56.310] [INFO ] [pid=41812] [slide-version] fileId=sid_mwq0 version=1 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=40308 ts=2026-11-23 15:26:06.675 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new13.slide ===
+[2026-11-23 15:26:06.671] [INFO ] [pid=40308] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:26:06.724] [INFO ] [pid=40308] [slide-version] fileId=sid_mwq0 version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=42900 ts=2026-11-23 15:26:24.071 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/24.slide --page-index 26 ===
+[2026-11-23 15:26:24.067] [INFO ] [pid=42900] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:26:24.157] [INFO ] [pid=42900] [slide-version] fileId=sid_mwq0 version=3 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=35572 ts=2026-11-23 15:26:30.221 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/23.slide --page-index 25 ===
+[2026-11-23 15:26:30.215] [INFO ] [pid=35572] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:26:30.275] [INFO ] [pid=35572] [slide-version] fileId=sid_mwq0 version=4 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=39968 ts=2026-11-23 15:26:38.856 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/22.slide --page-index 24 ===
+[2026-11-23 15:26:38.852] [INFO ] [pid=39968] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:26:38.904] [INFO ] [pid=39968] [slide-version] fileId=sid_mwq0 version=5 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=6952 ts=2026-11-23 15:26:47.297 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/21.slide --page-index 23 ===
+[2026-11-23 15:26:47.293] [INFO ] [pid=6952] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:26:47.349] [INFO ] [pid=6952] [slide-version] fileId=sid_mwq0 version=6 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=40084 ts=2026-11-23 15:26:52.548 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/20.slide --page-index 22 ===
+[2026-11-23 15:26:52.544] [INFO ] [pid=40084] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:26:52.599] [INFO ] [pid=40084] [slide-version] fileId=sid_mwq0 version=7 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=40068 ts=2026-11-23 15:26:58.568 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/19.slide --page-index 21 ===
+[2026-11-23 15:26:58.565] [INFO ] [pid=40068] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:26:58.627] [INFO ] [pid=40068] [slide-version] fileId=sid_mwq0 version=8 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=34804 ts=2026-11-23 15:27:07.833 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/18.slide --page-index 20 ===
+[2026-11-23 15:27:07.830] [INFO ] [pid=34804] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:27:07.884] [INFO ] [pid=34804] [slide-version] fileId=sid_mwq0 version=9 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=40976 ts=2026-11-23 15:27:18.133 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/17.slide --page-index 19 ===
+[2026-11-23 15:27:18.130] [INFO ] [pid=40976] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:27:18.181] [INFO ] [pid=40976] [slide-version] fileId=sid_mwq0 version=10 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=36664 ts=2026-11-23 15:27:23.786 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/16.slide --page-index 18 ===
+[2026-11-23 15:27:23.782] [INFO ] [pid=36664] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:27:23.839] [INFO ] [pid=36664] [slide-version] fileId=sid_mwq0 version=11 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=41800 ts=2026-11-23 15:27:29.745 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/15.slide --page-index 17 ===
+[2026-11-23 15:27:29.741] [INFO ] [pid=41800] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:27:29.794] [INFO ] [pid=41800] [slide-version] fileId=sid_mwq0 version=12 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=29148 ts=2026-11-23 15:27:39.640 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/14.slide --page-index 16 ===
+[2026-11-23 15:27:39.637] [INFO ] [pid=29148] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:27:39.690] [INFO ] [pid=29148] [slide-version] fileId=sid_mwq0 version=13 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=21884 ts=2026-11-23 15:27:45.531 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/13.slide --page-index 15 ===
+[2026-11-23 15:27:45.527] [INFO ] [pid=21884] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:27:45.581] [INFO ] [pid=21884] [slide-version] fileId=sid_mwq0 version=14 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=28168 ts=2026-11-23 15:27:51.626 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/12.slide --page-index 14 ===
+[2026-11-23 15:27:51.619] [INFO ] [pid=28168] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:27:51.690] [INFO ] [pid=28168] [slide-version] fileId=sid_mwq0 version=15 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=41608 ts=2026-11-23 15:27:58.504 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/11.slide --page-index 13 ===
+[2026-11-23 15:27:58.497] [INFO ] [pid=41608] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:27:58.618] [INFO ] [pid=41608] [slide-version] fileId=sid_mwq0 version=16 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=30296 ts=2026-11-23 15:28:10.242 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new11.slide --page-index 10 ===
+[2026-11-23 15:28:10.238] [INFO ] [pid=30296] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:28:10.315] [INFO ] [pid=30296] [slide-version] fileId=sid_mwq0 version=17 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=40316 ts=2026-11-23 15:28:17.209 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new12.slide --page-index 11 ===
+[2026-11-23 15:28:17.205] [INFO ] [pid=40316] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:28:17.293] [INFO ] [pid=40316] [slide-version] fileId=sid_mwq0 version=18 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=42260 ts=2026-11-23 15:28:28.011 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new13.slide --page-index 12 ===
+[2026-11-23 15:28:28.002] [INFO ] [pid=42260] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:28:28.066] [INFO ] [pid=42260] [slide-version] fileId=sid_mwq0 version=19 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=6092 ts=2026-11-23 15:28:53.698 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js inspect 可行性验证方案.pptx --out C:/Users/jiawei.feng01/AppData/Local/Temp/val2.md ===
+[2026-11-23 15:28:53.685] [INFO ] [pid=6092] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+=== boot pid=22892 ts=2026-11-23 15:33:13.196 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/02.slide --page-index 1 ===
+[2026-11-23 15:33:13.190] [INFO ] [pid=22892] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:33:13.245] [INFO ] [pid=22892] [slide-version] fileId=5A26173E version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=14268 ts=2026-11-23 15:33:20.956 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/09.slide --page-index 8 ===
+[2026-11-23 15:33:20.952] [INFO ] [pid=14268] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:33:21.021] [INFO ] [pid=14268] [slide-version] fileId=5A26173E version=1 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=40880 ts=2026-11-23 15:33:30.365 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/20.slide --page-index 19 ===
+[2026-11-23 15:33:30.361] [INFO ] [pid=40880] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:33:30.419] [INFO ] [pid=40880] [slide-version] fileId=5A26173E version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=36892 ts=2026-11-23 15:33:39.142 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/24.slide --page-index 23 ===
+[2026-11-23 15:33:39.138] [INFO ] [pid=36892] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 15:33:39.193] [INFO ] [pid=36892] [slide-version] fileId=5A26173E version=3 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=476 ts=2026-11-23 15:33:55.402 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js inspect 可行性验证方案.pptx --out C:/Users/jiawei.feng01/AppData/Local/Temp/val3.md ===
+[2026-11-23 15:33:55.397] [INFO ] [pid=476] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+=== boot pid=3124 ts=2026-11-23 16:29:19.200 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new27.slide ===
+[2026-11-23 16:29:19.196] [INFO ] [pid=3124] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:29:19.304] [ERROR] [pid=3124] [http] editorStatus http 404 url=http://127.0.0.1:39099/localapi/editor/status req={"file_path":"D:\\workbuddyspace\\2026-11-02-15-30-28\\可行性验证方案\\可行性验证方案.pptx"} resp={"code":-1,"message":"no editor open for file_path=D:\\workbuddyspace\\2026-11-02-15-30-28\\可行性验证方案\\可行性验证方案.pptx"} ms=33
+[2026-11-23 16:29:19.312] [WARN ] [pid=3124] [slide-version] no editor for filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx, trigger reopen
+[2026-11-23 16:29:19.324] [ERROR] [pid=3124] [http] editorStatus http 404 url=http://127.0.0.1:39099/localapi/editor/status req={"file_path":"D:\\workbuddyspace\\2026-11-02-15-30-28\\可行性验证方案\\可行性验证方案.pptx"} resp={"code":-1,"message":"no editor open for file_path=D:\\workbuddyspace\\2026-11-02-15-30-28\\可行性验证方案\\可行性验证方案.pptx"} ms=4
+[2026-11-23 16:29:19.331] [INFO ] [pid=3124] [open-file] open send url=http://127.0.0.1:39099/localapi/open filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+[2026-11-23 16:29:19.433] [INFO ] [pid=3124] [open-file] open ok fileId=24823571 fileType=slide filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx ms=94
+[2026-11-23 16:29:19.445] [INFO ] [pid=3124] [slide-version] fileId=24823571 version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=21688 ts=2026-11-23 16:29:27.312 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new27.slide ===
+[2026-11-23 16:29:27.306] [INFO ] [pid=21688] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:29:27.365] [INFO ] [pid=21688] [slide-version] fileId=24823571 version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=35208 ts=2026-11-23 16:29:42.019 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new28.slide ===
+[2026-11-23 16:29:42.012] [INFO ] [pid=35208] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:29:42.077] [INFO ] [pid=35208] [slide-version] fileId=24823571 version=1 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=23012 ts=2026-11-23 16:29:57.440 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/27.slide --page-index 28 ===
+[2026-11-23 16:29:57.435] [INFO ] [pid=23012] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:29:57.524] [INFO ] [pid=23012] [slide-version] fileId=24823571 version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=40520 ts=2026-11-23 16:30:04.578 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new28.slide --page-index 27 ===
+[2026-11-23 16:30:04.574] [INFO ] [pid=40520] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:30:04.642] [INFO ] [pid=40520] [slide-version] fileId=24823571 version=3 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=39496 ts=2026-11-23 16:30:12.245 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new27.slide --page-index 26 ===
+[2026-11-23 16:30:12.241] [INFO ] [pid=39496] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:30:12.303] [INFO ] [pid=39496] [slide-version] fileId=24823571 version=4 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=42676 ts=2026-11-23 16:31:09.954 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js inspect 可行性验证方案.pptx --out C:/Users/jiawei.feng01/AppData/Local/Temp/val4.md ===
+[2026-11-23 16:31:09.950] [INFO ] [pid=42676] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+=== boot pid=28644 ts=2026-11-23 16:31:39.045 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/02.slide --page-index 1 ===
+[2026-11-23 16:31:39.041] [INFO ] [pid=28644] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:31:39.093] [INFO ] [pid=28644] [slide-version] fileId=6F25B6CF version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=7912 ts=2026-11-23 16:34:31.186 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js inspect 可行性验证方案.pptx --out C:/Users/jiawei.feng01/AppData/Local/Temp/val5.md ===
+[2026-11-23 16:34:31.182] [INFO ] [pid=7912] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+=== boot pid=36892 ts=2026-11-23 16:37:11.811 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new24.slide ===
+[2026-11-23 16:37:11.806] [INFO ] [pid=36892] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:37:11.939] [INFO ] [pid=36892] [slide-version] fileId=sid_mwt0 version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=7924 ts=2026-11-23 16:37:21.278 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new25.slide ===
+[2026-11-23 16:37:21.275] [INFO ] [pid=7924] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:37:21.328] [INFO ] [pid=7924] [slide-version] fileId=sid_mwt0 version=1 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=22132 ts=2026-11-23 16:37:33.687 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/29.slide --page-index 30 ===
+[2026-11-23 16:37:33.679] [INFO ] [pid=22132] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:37:33.778] [INFO ] [pid=22132] [slide-version] fileId=sid_mwt0 version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=31976 ts=2026-11-23 16:37:41.779 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/28.slide --page-index 29 ===
+[2026-11-23 16:37:41.773] [INFO ] [pid=31976] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:37:41.846] [INFO ] [pid=31976] [slide-version] fileId=sid_mwt0 version=3 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=9772 ts=2026-11-23 16:37:49.321 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/27.slide --page-index 28 ===
+[2026-11-23 16:37:49.317] [INFO ] [pid=9772] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:37:49.395] [INFO ] [pid=9772] [slide-version] fileId=sid_mwt0 version=4 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=25128 ts=2026-11-23 16:37:59.445 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/26.slide --page-index 27 ===
+[2026-11-23 16:37:59.438] [INFO ] [pid=25128] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:37:59.521] [INFO ] [pid=25128] [slide-version] fileId=sid_mwt0 version=5 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=37784 ts=2026-11-23 16:38:16.285 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/25.slide --page-index 26 ===
+[2026-11-23 16:38:16.281] [INFO ] [pid=37784] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:38:16.354] [INFO ] [pid=37784] [slide-version] fileId=sid_mwt0 version=6 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=26228 ts=2026-11-23 16:38:27.734 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/24.slide --page-index 25 ===
+[2026-11-23 16:38:27.729] [INFO ] [pid=26228] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:38:27.919] [INFO ] [pid=26228] [slide-version] fileId=sid_mwt0 version=7 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=35648 ts=2026-11-23 16:38:59.733 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new24.slide --page-index 23 ===
+[2026-11-23 16:38:59.729] [INFO ] [pid=35648] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:39:00.093] [INFO ] [pid=35648] [slide-version] fileId=sid_mwt0 version=8 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=40972 ts=2026-11-23 16:39:11.265 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new25.slide --page-index 24 ===
+[2026-11-23 16:39:11.261] [INFO ] [pid=40972] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:39:11.344] [INFO ] [pid=40972] [slide-version] fileId=sid_mwt0 version=9 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=37560 ts=2026-11-23 16:39:23.556 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js inspect 可行性验证方案.pptx --out C:/Users/jiawei.feng01/AppData/Local/Temp/val6.md ===
+[2026-11-23 16:39:23.552] [INFO ] [pid=37560] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+=== boot pid=41760 ts=2026-11-23 16:41:01.304 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/02.slide --page-index 1 ===
+[2026-11-23 16:41:01.298] [INFO ] [pid=41760] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:41:01.400] [INFO ] [pid=41760] [slide-version] fileId=41241046 version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=38708 ts=2026-11-23 16:41:16.203 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/20.slide --page-index 19 ===
+[2026-11-23 16:41:16.195] [INFO ] [pid=38708] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:41:16.302] [INFO ] [pid=38708] [slide-version] fileId=41241046 version=1 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=37328 ts=2026-11-23 16:41:33.978 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/26.slide --page-index 25 ===
+[2026-11-23 16:41:33.972] [INFO ] [pid=37328] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:41:34.484] [INFO ] [pid=37328] [slide-version] fileId=41241046 version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=24956 ts=2026-11-23 16:41:48.769 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/29.slide --page-index 28 ===
+[2026-11-23 16:41:48.764] [INFO ] [pid=24956] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-23 16:41:48.830] [INFO ] [pid=24956] [slide-version] fileId=41241046 version=3 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=41376 ts=2026-11-23 16:45:48.522 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js inspect 可行性验证方案.pptx --out C:/Users/jiawei.feng01/AppData/Local/Temp/f.md ===
+[2026-11-23 16:45:48.518] [INFO ] [pid=41376] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+=== boot pid=26956 ts=2026-12-05 14:33:43.468 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new11.slide --page-index 11 ===
+[2026-12-05 14:33:43.468] [ERROR] [pid=26956] [http] editorStatus http 404 url=http://127.0.0.1:39099/localapi/editor/status req={"file_path":"D:\\workbuddyspace\\2026-11-02-15-30-28\\可行性验证方案\\可行性验证方案.pptx"} resp={"code":-1,"message":"no editor open for file_path=D:\\workbuddyspace\\2026-11-02-15-30-28\\可行性验证方案\\可行性验证方案.pptx"} ms=218
+[2026-12-05 14:33:43.534] [WARN ] [pid=26956] [slide-version] no editor for filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx, trigger reopen
+[2026-12-05 14:33:43.581] [ERROR] [pid=26956] [http] editorStatus http 404 url=http://127.0.0.1:39099/localapi/editor/status req={"file_path":"D:\\workbuddyspace\\2026-11-02-15-30-28\\可行性验证方案\\可行性验证方案.pptx"} resp={"code":-1,"message":"no editor open for file_path=D:\\workbuddyspace\\2026-11-02-15-30-28\\可行性验证方案\\可行性验证方案.pptx"} ms=39
+[2026-12-05 14:33:43.588] [INFO ] [pid=26956] [editor-client] open send url=http://127.0.0.1:39099/localapi/open filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+[2026-12-05 14:33:46.682] [INFO ] [pid=26956] [editor-client] open ok fileId=4202D7DB fileType=slide filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx ms=3083
+[2026-12-05 14:33:46.709] [INFO ] [pid=26956] [slide-version] fileId=4202D7DB version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=2288 ts=2026-12-05 14:33:54.281 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new12.slide ===
+[2026-12-05 14:33:54.280] [INFO ] [pid=2288] [slide-version] fileId=4202D7DB version=1 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=23696 ts=2026-12-05 14:34:04.217 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/31.slide --page-index 32 ===
+[2026-12-05 14:34:04.216] [INFO ] [pid=23696] [slide-version] fileId=4202D7DB version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=21664 ts=2026-12-05 14:34:07.038 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/30.slide --page-index 31 ===
+[2026-12-05 14:34:07.037] [INFO ] [pid=21664] [slide-version] fileId=4202D7DB version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=25792 ts=2026-12-05 14:34:12.829 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/29.slide --page-index 30 ===
+[2026-12-05 14:34:12.829] [INFO ] [pid=25792] [slide-version] fileId=4202D7DB version=3 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=18524 ts=2026-12-05 14:34:17.212 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/28.slide --page-index 29 ===
+[2026-12-05 14:34:17.212] [INFO ] [pid=18524] [slide-version] fileId=4202D7DB version=4 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=14768 ts=2026-12-05 14:34:21.792 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/27.slide --page-index 28 ===
+[2026-12-05 14:34:21.791] [INFO ] [pid=14768] [slide-version] fileId=4202D7DB version=5 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=20064 ts=2026-12-05 14:34:27.834 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/26.slide --page-index 27 ===
+[2026-12-05 14:34:27.834] [INFO ] [pid=20064] [slide-version] fileId=4202D7DB version=6 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=28480 ts=2026-12-05 14:34:33.450 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/25.slide --page-index 26 ===
+[2026-12-05 14:34:33.449] [INFO ] [pid=28480] [slide-version] fileId=4202D7DB version=7 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=26668 ts=2026-12-05 14:34:39.155 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/24.slide --page-index 25 ===
+[2026-12-05 14:34:39.154] [INFO ] [pid=26668] [slide-version] fileId=4202D7DB version=8 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=20508 ts=2026-12-05 14:34:46.554 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/23.slide --page-index 24 ===
+[2026-12-05 14:34:46.553] [INFO ] [pid=20508] [slide-version] fileId=4202D7DB version=9 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=24548 ts=2026-12-05 14:34:51.711 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/22.slide --page-index 23 ===
+[2026-12-05 14:34:51.710] [INFO ] [pid=24548] [slide-version] fileId=4202D7DB version=10 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=9948 ts=2026-12-05 14:34:55.516 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/21.slide --page-index 22 ===
+[2026-12-05 14:34:55.516] [INFO ] [pid=9948] [slide-version] fileId=4202D7DB version=11 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=28584 ts=2026-12-05 14:34:59.388 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/20.slide --page-index 21 ===
+[2026-12-05 14:34:59.388] [INFO ] [pid=28584] [slide-version] fileId=4202D7DB version=12 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=11824 ts=2026-12-05 14:35:03.074 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/19.slide --page-index 20 ===
+[2026-12-05 14:35:03.073] [INFO ] [pid=11824] [slide-version] fileId=4202D7DB version=13 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=25312 ts=2026-12-05 14:35:06.895 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/18.slide --page-index 19 ===
+[2026-12-05 14:35:06.893] [INFO ] [pid=25312] [slide-version] fileId=4202D7DB version=14 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=22624 ts=2026-12-05 14:35:12.211 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/17.slide --page-index 18 ===
+[2026-12-05 14:35:12.210] [INFO ] [pid=22624] [slide-version] fileId=4202D7DB version=15 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=11144 ts=2026-12-05 14:35:19.394 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/16.slide --page-index 17 ===
+[2026-12-05 14:35:19.391] [INFO ] [pid=11144] [slide-version] fileId=4202D7DB version=16 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=26892 ts=2026-12-05 14:35:27.013 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/15.slide --page-index 16 ===
+[2026-12-05 14:35:27.012] [INFO ] [pid=26892] [slide-version] fileId=4202D7DB version=17 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=24836 ts=2026-12-05 14:35:32.206 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/14.slide --page-index 15 ===
+[2026-12-05 14:35:32.206] [INFO ] [pid=24836] [slide-version] fileId=4202D7DB version=18 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=12068 ts=2026-12-05 14:35:36.599 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/13.slide --page-index 14 ===
+[2026-12-05 14:35:36.598] [INFO ] [pid=12068] [slide-version] fileId=4202D7DB version=19 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=12460 ts=2026-12-05 14:35:42.539 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/12.slide --page-index 13 ===
+[2026-12-05 14:35:42.538] [INFO ] [pid=12460] [slide-version] fileId=4202D7DB version=20 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=15956 ts=2026-12-05 14:35:51.679 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/31.slide --page-index 32 ===
+[2026-12-05 14:35:51.678] [INFO ] [pid=15956] [slide-version] fileId=4202D7DB version=21 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=12448 ts=2026-12-05 14:35:58.798 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js inspect 可行性验证方案.pptx --out C:/Users/jiawei.feng01/AppData/Local/Temp/v.md ===
+[2026-12-05 14:35:58.797] [INFO ] [pid=12448] [editor-client] open send url=http://127.0.0.1:39099/localapi/open filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+[2026-12-05 14:35:59.468] [INFO ] [pid=12448] [editor-client] open ok fileId=748498B2 fileType=slide filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx ms=651
+=== boot pid=25344 ts=2026-12-05 14:37:18.273 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/31.slide --page-index 31 ===
+[2026-12-05 14:37:18.271] [INFO ] [pid=25344] [slide-version] fileId=748498B2 version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=20996 ts=2026-12-05 14:37:24.059 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/30.slide --page-index 30 ===
+[2026-12-05 14:37:24.057] [INFO ] [pid=20996] [slide-version] fileId=748498B2 version=1 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=7616 ts=2026-12-05 14:37:29.442 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/29.slide --page-index 29 ===
+[2026-12-05 14:37:29.441] [INFO ] [pid=7616] [slide-version] fileId=748498B2 version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=20904 ts=2026-12-05 14:37:34.312 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/28.slide --page-index 28 ===
+[2026-12-05 14:37:34.311] [INFO ] [pid=20904] [slide-version] fileId=748498B2 version=3 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=25700 ts=2026-12-05 14:37:39.704 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/27.slide --page-index 27 ===
+[2026-12-05 14:37:39.703] [INFO ] [pid=25700] [slide-version] fileId=748498B2 version=4 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=13852 ts=2026-12-05 14:37:44.434 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/26.slide --page-index 26 ===
+[2026-12-05 14:37:44.433] [INFO ] [pid=13852] [slide-version] fileId=748498B2 version=5 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=4392 ts=2026-12-05 14:37:48.961 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/25.slide --page-index 25 ===
+[2026-12-05 14:37:48.960] [INFO ] [pid=4392] [slide-version] fileId=748498B2 version=6 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=14232 ts=2026-12-05 14:37:53.864 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/24.slide --page-index 24 ===
+[2026-12-05 14:37:53.863] [INFO ] [pid=14232] [slide-version] fileId=748498B2 version=7 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=21640 ts=2026-12-05 14:37:58.439 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/23.slide --page-index 23 ===
+[2026-12-05 14:37:58.438] [INFO ] [pid=21640] [slide-version] fileId=748498B2 version=8 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=28188 ts=2026-12-05 14:38:02.249 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/22.slide --page-index 22 ===
+[2026-12-05 14:38:02.248] [INFO ] [pid=28188] [slide-version] fileId=748498B2 version=9 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=27656 ts=2026-12-05 14:38:06.552 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/21.slide --page-index 21 ===
+[2026-12-05 14:38:06.551] [INFO ] [pid=27656] [slide-version] fileId=748498B2 version=10 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=14300 ts=2026-12-05 14:38:13.647 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/20.slide --page-index 20 ===
+[2026-12-05 14:38:13.645] [INFO ] [pid=14300] [slide-version] fileId=748498B2 version=11 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=18188 ts=2026-12-05 14:38:18.079 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/19.slide --page-index 19 ===
+[2026-12-05 14:38:18.076] [INFO ] [pid=18188] [slide-version] fileId=748498B2 version=12 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=7888 ts=2026-12-05 14:38:22.935 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/18.slide --page-index 18 ===
+[2026-12-05 14:38:22.934] [INFO ] [pid=7888] [slide-version] fileId=748498B2 version=13 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=27396 ts=2026-12-05 14:38:27.778 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/17.slide --page-index 17 ===
+[2026-12-05 14:38:27.777] [INFO ] [pid=27396] [slide-version] fileId=748498B2 version=14 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=23452 ts=2026-12-05 14:38:32.437 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/16.slide --page-index 16 ===
+[2026-12-05 14:38:32.436] [INFO ] [pid=23452] [slide-version] fileId=748498B2 version=15 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=15064 ts=2026-12-05 14:38:37.040 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/15.slide --page-index 15 ===
+[2026-12-05 14:38:37.039] [INFO ] [pid=15064] [slide-version] fileId=748498B2 version=16 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=27156 ts=2026-12-05 14:38:41.361 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/14.slide --page-index 14 ===
+[2026-12-05 14:38:41.360] [INFO ] [pid=27156] [slide-version] fileId=748498B2 version=17 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=25312 ts=2026-12-05 14:38:45.167 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/13.slide --page-index 13 ===
+[2026-12-05 14:38:45.167] [INFO ] [pid=25312] [slide-version] fileId=748498B2 version=18 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=19268 ts=2026-12-05 14:38:52.458 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/12why.slide --page-index 12 ===
+[2026-12-05 14:38:52.457] [INFO ] [pid=19268] [slide-version] fileId=748498B2 version=19 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=1364 ts=2026-12-05 14:38:55.882 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new12.slide --page-index 11 ===
+[2026-12-05 14:38:55.882] [INFO ] [pid=1364] [slide-version] fileId=748498B2 version=20 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=20996 ts=2026-12-05 14:38:59.533 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/new11.slide --page-index 10 ===
+[2026-12-05 14:38:59.533] [INFO ] [pid=20996] [slide-version] fileId=748498B2 version=21 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=23480 ts=2026-12-05 14:39:06.414 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js inspect 可行性验证方案.pptx --out C:/Users/jiawei.feng01/AppData/Local/Temp/v2.md ===
+[2026-12-05 14:39:06.413] [INFO ] [pid=23480] [editor-client] open send url=http://127.0.0.1:39099/localapi/open filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+[2026-12-05 14:39:06.970] [INFO ] [pid=23480] [editor-client] open ok fileId=D78923DF fileType=slide filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx ms=543
+=== boot pid=19752 ts=2026-12-05 14:39:31.012 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/02.slide --page-index 1 ===
+[2026-12-05 14:39:31.011] [INFO ] [pid=19752] [slide-version] fileId=D78923DF version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=28516 ts=2026-12-05 14:39:34.738 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/09.slide --page-index 8 ===
+[2026-12-05 14:39:34.737] [INFO ] [pid=28516] [slide-version] fileId=D78923DF version=1 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=14232 ts=2026-12-05 14:39:37.983 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/20.slide --page-index 20 ===
+[2026-12-05 14:39:37.982] [INFO ] [pid=14232] [slide-version] fileId=D78923DF version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=28260 ts=2026-12-05 14:39:41.296 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/26.slide --page-index 26 ===
+[2026-12-05 14:39:41.295] [INFO ] [pid=28260] [slide-version] fileId=D78923DF version=3 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=27012 ts=2026-12-05 14:39:44.594 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/29.slide --page-index 29 ===
+[2026-12-05 14:39:44.594] [INFO ] [pid=27012] [slide-version] fileId=D78923DF version=4 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=656 ts=2026-12-05 14:42:17.036 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/15.slide --page-index 14 ===
+[2026-12-05 14:42:17.036] [INFO ] [pid=656] [slide-version] fileId=D78923DF version=5 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=25768 ts=2026-12-05 14:46:57.616 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/02.slide --page-index 1 ===
+[2026-12-05 14:46:57.615] [INFO ] [pid=25768] [slide-version] fileId=D78923DF version=6 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=2868 ts=2026-12-05 14:47:03.386 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js inspect 可行性验证方案.pptx --out C:\Users\jiawei.feng01\AppData\Local\Temp\f.md ===
+[2026-12-05 14:47:03.385] [INFO ] [pid=2868] [editor-client] open send url=http://127.0.0.1:39099/localapi/open filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+[2026-12-05 14:47:04.087] [INFO ] [pid=2868] [editor-client] open ok fileId=A610A3F1 fileType=slide filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx ms=686
+=== boot pid=30172 ts=2026-12-07 16:59:45.596 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 可行性验证方案.pptx --dsl-file slides/14.slide --page-index 13 ===
+[2026-12-07 16:59:45.595] [INFO ] [pid=30172] [slide-version] fileId=sid_mxcp version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+=== boot pid=16028 ts=2026-12-07 16:59:51.271 cwd=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js inspect 可行性验证方案.pptx --out C:\Users\jiawei.feng01\AppData\Local\Temp\p14.md ===
+[2026-12-07 16:59:51.270] [INFO ] [pid=16028] [editor-client] open send url=http://127.0.0.1:39099/localapi/open filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx
+[2026-12-07 16:59:51.940] [INFO ] [pid=16028] [editor-client] open ok fileId=DADD00EB fileType=slide filePath=D:\workbuddyspace\2026-11-02-15-30-28\可行性验证方案\可行性验证方案.pptx ms=654

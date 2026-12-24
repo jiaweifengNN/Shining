@@ -1,0 +1,82 @@
+=== boot pid=22732 ts=2026-11-03 11:21:01.911 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js create 从像素到事件.pptx ===
+[2026-11-03 11:21:01.907] [INFO ] [pid=22732] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+=== boot pid=21268 ts=2026-11-03 11:22:30.308 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/01.slide ===
+[2026-11-03 11:22:30.307] [INFO ] [pid=21268] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:22:30.362] [INFO ] [pid=21268] [slide-version] fileId=sid_mw04 version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=30088 ts=2026-11-03 11:23:59.818 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/02.slide ===
+[2026-11-03 11:23:59.816] [INFO ] [pid=30088] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:23:59.870] [INFO ] [pid=30088] [slide-version] fileId=sid_mw04 version=1 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=25816 ts=2026-11-03 11:25:13.097 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/02.slide ===
+[2026-11-03 11:25:13.096] [INFO ] [pid=25816] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:25:13.165] [INFO ] [pid=25816] [slide-version] fileId=sid_mw04 version=1 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=13448 ts=2026-11-03 11:26:20.942 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/03.slide ===
+[2026-11-03 11:26:20.941] [INFO ] [pid=13448] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:26:20.993] [INFO ] [pid=13448] [slide-version] fileId=sid_mw04 version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=31276 ts=2026-11-03 11:27:27.090 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/04.slide ===
+[2026-11-03 11:27:27.089] [INFO ] [pid=31276] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:27:27.141] [INFO ] [pid=31276] [slide-version] fileId=sid_mw04 version=3 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=13772 ts=2026-11-03 11:28:30.690 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/05.slide ===
+[2026-11-03 11:28:30.689] [INFO ] [pid=13772] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:28:30.746] [INFO ] [pid=13772] [slide-version] fileId=sid_mw04 version=4 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=26444 ts=2026-11-03 11:29:33.503 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/06.slide ===
+[2026-11-03 11:29:33.502] [INFO ] [pid=26444] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:29:33.558] [INFO ] [pid=26444] [slide-version] fileId=sid_mw04 version=5 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=26428 ts=2026-11-03 11:30:33.739 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/07.slide ===
+[2026-11-03 11:30:33.738] [INFO ] [pid=26428] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:30:33.796] [INFO ] [pid=26428] [slide-version] fileId=sid_mw04 version=6 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=20172 ts=2026-11-03 11:31:39.658 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/08.slide ===
+[2026-11-03 11:31:39.657] [INFO ] [pid=20172] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:31:39.716] [INFO ] [pid=20172] [slide-version] fileId=sid_mw04 version=7 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=7676 ts=2026-11-03 11:33:02.177 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/09.slide ===
+[2026-11-03 11:33:02.176] [INFO ] [pid=7676] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:33:02.241] [INFO ] [pid=7676] [slide-version] fileId=sid_mw04 version=8 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=23528 ts=2026-11-03 11:33:28.795 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/09.slide --page-index 8 ===
+[2026-11-03 11:33:28.794] [INFO ] [pid=23528] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:33:28.849] [INFO ] [pid=23528] [slide-version] fileId=sid_mw04 version=9 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=31380 ts=2026-11-03 11:34:27.344 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/10.slide ===
+[2026-11-03 11:34:27.343] [INFO ] [pid=31380] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:34:27.402] [INFO ] [pid=31380] [slide-version] fileId=sid_mw04 version=10 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=30552 ts=2026-11-03 11:35:12.197 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/11.slide ===
+[2026-11-03 11:35:12.195] [INFO ] [pid=30552] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:35:12.250] [INFO ] [pid=30552] [slide-version] fileId=sid_mw04 version=11 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=28468 ts=2026-11-03 11:47:31.799 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js inspect 从像素到事件.pptx --out ./_inspect.md ===
+[2026-11-03 11:47:31.797] [INFO ] [pid=28468] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+=== boot pid=31196 ts=2026-11-03 11:47:41.078 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js screenshot 从像素到事件.pptx --page-index 8 --out ./_p9.png ===
+[2026-11-03 11:47:41.076] [INFO ] [pid=31196] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:47:41.156] [INFO ] [pid=31196] [slide-version] fileId=B68903A4 version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=32740 ts=2026-11-03 11:48:39.003 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js screenshot 从像素到事件.pptx --page-index 1 --out ./_p2.png ===
+[2026-11-03 11:48:39.002] [INFO ] [pid=32740] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:48:39.072] [INFO ] [pid=32740] [slide-version] fileId=B68903A4 version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=16856 ts=2026-11-03 11:50:07.674 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/09.slide --page-index 8 ===
+[2026-11-03 11:50:07.673] [INFO ] [pid=16856] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:50:07.743] [INFO ] [pid=16856] [slide-version] fileId=B68903A4 version=0 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=32548 ts=2026-11-03 11:50:11.635 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js screenshot 从像素到事件.pptx --page-index 8 --out ./_p9_fix.png ===
+[2026-11-03 11:50:11.634] [INFO ] [pid=32548] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:50:11.700] [INFO ] [pid=32548] [slide-version] fileId=B68903A4 version=1 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=23888 ts=2026-11-03 11:51:45.723 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/09.slide --page-index 8 ===
+[2026-11-03 11:51:45.721] [INFO ] [pid=23888] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:51:45.792] [INFO ] [pid=23888] [slide-version] fileId=B68903A4 version=1 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=32036 ts=2026-11-03 11:51:49.394 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js screenshot 从像素到事件.pptx --page-index 8 --out ./_p9_fix2.png ===
+[2026-11-03 11:51:49.392] [INFO ] [pid=32036] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:51:49.454] [INFO ] [pid=32036] [slide-version] fileId=B68903A4 version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=29832 ts=2026-11-03 11:53:22.255 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js screenshot 从像素到事件.pptx --page-index 3 --out ./_chk_3.png ===
+[2026-11-03 11:53:22.253] [INFO ] [pid=29832] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:53:22.317] [INFO ] [pid=29832] [slide-version] fileId=B68903A4 version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=27840 ts=2026-11-03 11:53:27.075 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js screenshot 从像素到事件.pptx --page-index 4 --out ./_chk_4.png ===
+[2026-11-03 11:53:27.073] [INFO ] [pid=27840] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:53:27.137] [INFO ] [pid=27840] [slide-version] fileId=B68903A4 version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=28812 ts=2026-11-03 11:53:31.670 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js screenshot 从像素到事件.pptx --page-index 5 --out ./_chk_5.png ===
+[2026-11-03 11:53:31.669] [INFO ] [pid=28812] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:53:31.732] [INFO ] [pid=28812] [slide-version] fileId=B68903A4 version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=32512 ts=2026-11-03 11:53:36.408 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js screenshot 从像素到事件.pptx --page-index 7 --out ./_chk_7.png ===
+[2026-11-03 11:53:36.406] [INFO ] [pid=32512] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:53:36.472] [INFO ] [pid=32512] [slide-version] fileId=B68903A4 version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=29248 ts=2026-11-03 11:56:20.763 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/05.slide --page-index 4 ===
+[2026-11-03 11:56:20.761] [INFO ] [pid=29248] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:56:20.816] [INFO ] [pid=29248] [slide-version] fileId=B68903A4 version=2 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=23500 ts=2026-11-03 11:56:29.065 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js screenshot 从像素到事件.pptx --page-index 4 --out ./_chk_5b.png ===
+[2026-11-03 11:56:29.064] [INFO ] [pid=23500] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 11:56:29.173] [INFO ] [pid=23500] [slide-version] fileId=B68903A4 version=3 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx
+=== boot pid=22732 ts=2026-11-03 14:00:41.110 cwd=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件 argv=C:\Users\jiawei.feng01\.workbuddy\binaries\node\versions\22.22.2-6\node_modules\@tencent\slidep\dist\index.js upsert-dsl 从像素到事件.pptx --dsl-file slides/09.slide --page-index 8 ===
+[2026-11-03 14:00:41.109] [INFO ] [pid=22732] [server-url] baseUrl=http://127.0.0.1:39099 source=env
+[2026-11-03 14:00:41.198] [INFO ] [pid=22732] [slide-version] fileId=B68903A4 version=3 filePath=D:\workbuddyspace\2026-11-02-15-30-28\从像素到事件\从像素到事件.pptx

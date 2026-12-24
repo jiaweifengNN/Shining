@@ -1,0 +1,39 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>ACADEMIA · 学术前沿深挖</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>论文已经把路铺了一半</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'row', gap: 20, marginTop: 10 }}>
+        <Box style={{ flex: 1.15, flexDirection: 'column', gap: 12 }}>
+            {[
+                ['CVPR 2024', '企鹿行为监测', '野外可穿戴设备用事件相机长期记录动物行为，验证"只记事件"在真实低功耗场景下可行', '#4F46E5'],
+                ['TU Delft', '事件降采样', '证明事件流可大幅降采样仍保留行为可识别性，为"分档自适应"提供学术依据', '#4F46E5'],
+                ['神经形态视觉综述', '2023-2024', '系统梳理事件相机在低功耗持续感知中的定位——结论与本项目路线一致：事件驱动是能效最优解', '#4F46E5'],
+            ].map((r, i) => (
+                <Box key={i} style={{ background: '#131C33', border: '1px solid #26324E', borderRadius: 10, padding: '14px 16px', flexDirection: 'column', gap: 6 }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'baseline', gap: 10 }}>
+                        <Text style={{ fontSize: 15, color: '#FFFFFF', fontWeight: 'bold' }}>{r[0]}</Text>
+                        <Text style={{ fontSize: 12, color: '#8A97B0' }}>{r[1]}</Text>
+                    </Box>
+                    <Text style={{ fontSize: 13, color: '#AEB9CE', lineHeight: 1.45 }}>{r[2]}</Text>
+                </Box>
+            ))}
+        </Box>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 12 }}>
+            <Box style={{ background: '#1A2642', border: '1px solid #3A4A74', borderRadius: 10, padding: '14px 16px', flexDirection: 'column', gap: 6 }}>
+                <Text style={{ fontSize: 14, color: '#22D3EE', fontWeight: 'bold' }}>Egocentric 视觉记忆压缩</Text>
+                <Text style={{ fontSize: 13, color: '#C4CDE0', lineHeight: 1.5 }}>ESOM 流式物体记忆、Ego4D 数据集（第一视角百万小时级标注）、EchoGuide 声学触发拍摄、Vinci 第一视角助手——四条线共同指向"第一视角记忆不需要连续画面，需要的是可检索的事件结构"</Text>
+            </Box>
+            <Box style={{ background: 'rgba(79,70,229,0.14)', border: '1px solid rgba(79,70,229,0.4)', borderRadius: 10, padding: '14px 16px', flexDirection: 'column', gap: 6 }}>
+                <Text style={{ fontSize: 14, color: '#22D3EE', fontWeight: 'bold' }}>任务导向语义通信（ToSC）</Text>
+                <Text style={{ fontSize: 13, color: '#C4CDE0', lineHeight: 1.5 }}>四元组模型 + SRC 语义精炼类别：只传"完成下游理解任务所需的最小语义"，而非完整画面。Semantic Multiplexing 实测对比传统压缩，<span style={{ color: '#FFB454', fontWeight: 'bold' }}>能效提升 8-54 倍</span></Text>
+            </Box>
+        </Box>
+    </Box>
+    <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.35)', borderRadius: 12, padding: '12px 24px', marginTop: 8 }}>
+        <Text style={{ fontSize: 14, color: '#E8EDF7', lineHeight: 1.4 }}>
+            学术界已经验证了每一块积木——事件降采样可行、语义通信能效可观、记忆压缩有数据集支撑。<span style={{ color: '#FFB454', fontWeight: 'bold' }}>没有论文把三块积木拼成一台消费级整机</span>。
+        </Text>
+    </Box>
+</Slide>

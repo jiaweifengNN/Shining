@@ -1,0 +1,44 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>FREE EVIDENCE · 免费的一半答案</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>它证明了价值，没证明方法</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+
+    <Box style={{ flexDirection: 'row', gap: 20, marginTop: 22 }}>
+        <Box style={{ flex: 1, background: 'rgba(29,158,117,0.10)', border: '1px solid rgba(29,158,117,0.42)', borderRadius: 12, padding: '18px 20px', flexDirection: 'column', gap: 10 }}>
+            <Text style={{ fontSize: 14, color: '#1D9E75', letterSpacing: 2, fontWeight: 'bold' }}>已经帮我们证明的</Text>
+            {[
+                ['有人愿意为「事后可检索的第一视角记忆」付费', '硬件 $99 + Unlimited 订阅曾 $29-50/月，有用户真心认为「像有了个私人秘书」'],
+                ['纯音频、且信息量远低于视频，也够用', '它连摄像头都没有，只靠声音就能形成「让健忘成为过去」的体验'],
+                ['形态成立：挂脖 / 磁吸 / 无感佩戴', '31.9mm 宽、16mm 厚、8 色，用户夸的是硬件做工'],
+                ['这个品类有战略价值', 'Meta、Amazon（Bee）先后收下同类团队'],
+            ].map((r, i) => (
+                <Box key={i} style={{ flexDirection: 'column', gap: 3, borderTop: i > 0 ? '1px solid rgba(29,158,117,0.22)' : 'none', paddingTop: i > 0 ? 8 : 0 }}>
+                    <Text style={{ fontSize: 13.5, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.4 }}>{r[0]}</Text>
+                    <Text style={{ fontSize: 12, color: '#9BB0A8', lineHeight: 1.4 }}>{r[1]}</Text>
+                </Box>
+            ))}
+        </Box>
+        <Box style={{ flex: 1, background: 'rgba(216,90,48,0.10)', border: '1px solid rgba(216,90,48,0.42)', borderRadius: 12, padding: '18px 20px', flexDirection: 'column', gap: 10 }}>
+            <Text style={{ fontSize: 14, color: '#D85A30', letterSpacing: 2, fontWeight: 'bold' }}>完全没证明的（正是我们要验的）</Text>
+            {[
+                ['「记全」到底有没有用', '用户原话：更像「花哨的转写服务 + 平庸的搜索」，10GB 语音里只有 10% 真有价值'],
+                ['视频级信息量是否带来增量价值', '它主动砍掉了视觉。视频能不能做到音频做不到的事，无人验证'],
+                ['能不能从稀疏数据重演出故事', '它走的是「全量转写 + 全文检索」的路，没走「先筛后演」的路'],
+                ['低功耗 + 长续航 + 隐私 能否同时成立', '实际续航 6-7 小时（宣传 100h 是间歇口径），LED 常亮不可关'],
+            ].map((r, i) => (
+                <Box key={i} style={{ flexDirection: 'column', gap: 3, borderTop: i > 0 ? '1px solid rgba(216,90,48,0.22)' : 'none', paddingTop: i > 0 ? 8 : 0 }}>
+                    <Text style={{ fontSize: 13.5, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.4 }}>{r[0]}</Text>
+                    <Text style={{ fontSize: 12, color: '#C0A49A', lineHeight: 1.4 }}>{r[1]}</Text>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+
+    <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.38)', borderRadius: 12, padding: '14px 24px', marginTop: 20 }}>
+        <Text style={{ fontSize: 15, color: '#E8EDF7', lineHeight: 1.5 }}>
+            换句话说：<Text style={{ color: '#FFB454', fontWeight: 'bold' }}>「这个赛道有人要」这一半，Limitless 已经付过钱了；「从稀疏事件里重演」这一半，它根本没往那个方向走</Text>。我们的验证只需要做后半段，成本因此低得多。
+        </Text>
+    </Box>
+</Slide>

@@ -1,0 +1,23 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', padding: '60px' }}>
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        <Text style={{ fontSize: 14, color: '#22D3EE', letterSpacing: 4, fontWeight: 'bold' }}>STAGE 03 · 算法</Text>
+        <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: 'bold', marginTop: 8 }}>可解释性优先于炫技</Text>
+        <Box style={{ width: '100%', height: 1, background: '#26324E', marginTop: 16 }} />
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center', gap: 14, marginTop: 6 }}>
+        <Box style={{ flexDirection: 'row', gap: 16 }}>
+            <Box style={{ flex: 1, background: '#131C33', border: '1px solid #26324E', borderRadius: 10, padding: '16px', flexDirection: 'column', gap: 8 }}>
+                <Text style={{ fontSize: 15, color: '#4F46E5', fontWeight: 'bold' }}>压缩：DPCM + 帧差 + 熵编码</Text>
+                <Text style={{ fontSize: 13, color: '#AEB9CE', lineHeight: 1.45 }}>熵编码选用算术编码 / Range Coder，压缩率优于 Huffman——这是三章讲的压缩技术选型在算法层的落地</Text>
+            </Box>
+            <Box style={{ flex: 1, background: '#131C33', border: '1px solid #26324E', borderRadius: 10, padding: '16px', flexDirection: 'column', gap: 8 }}>
+                <Text style={{ fontSize: 15, color: '#4F46E5', fontWeight: 'bold' }}>触发：两级事件检测</Text>
+                <Text style={{ fontSize: 13, color: '#AEB9CE', lineHeight: 1.45 }}>一级：阈值法做低功耗唤醒；二级：轻量 CNN 做确认判断——避免误触发浪费功耗，也避免漏触发丢事件</Text>
+            </Box>
+        </Box>
+        <Box style={{ background: 'rgba(255,180,84,0.10)', border: '1px solid rgba(255,180,84,0.35)', borderRadius: 10, padding: '16px 20px', flexDirection: 'column', gap: 8 }}>
+            <Text style={{ fontSize: 15, color: '#FFB454', fontWeight: 'bold' }}>分档自适应：用 FSM，不用强化学习</Text>
+            <Text style={{ fontSize: 13, color: '#E8EDF7', lineHeight: 1.5 }}>有限状态机（静态/场景/动作三档切换）比强化学习更适合这个场景——<span style={{ color: '#FFB454' }}>功耗必须是确定性的，不能让一个黑箱模型决定设备什么时候多耗电</span>。FSM的参数（阈值、迟滞时间）可以云端离线调优后下发，既保留可解释性又能持续优化</Text>
+        </Box>
+    </Box>
+</Slide>

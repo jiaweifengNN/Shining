@@ -1,0 +1,25 @@
+<Slide style={{ width: 1280, height: 720, background: '#0A0F1F', position: 'relative', overflow: 'hidden' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'radial-gradient(circle at 82% 18%, rgba(79,70,229,0.30) 0%, rgba(10,15,31,0) 62%)' }} />
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'radial-gradient(circle at 8% 92%, rgba(34,211,238,0.14) 0%, rgba(10,15,31,0) 55%)' }} />
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 720, padding: '60px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Animation animType="fadeIn" duration={700}>
+            <Text style={{ fontSize: 15, color: '#22D3EE', letterSpacing: 6, fontWeight: 'bold' }}>VALIDATION PLAN · 可行性验证方案</Text>
+        </Animation>
+        <Animation animType="floatIn" duration={800} delay={180}>
+            <Text style={{ fontSize: 68, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.16, marginTop: 20 }}>先证明值得做</Text>
+        </Animation>
+        <Animation animType="floatIn" duration={800} delay={320}>
+            <Text style={{ fontSize: 68, color: '#FFB454', fontWeight: 'bold', lineHeight: 1.16 }}>再证明做得到</Text>
+        </Animation>
+        <Animation animType="fadeIn" duration={700} delay={540}>
+            <Text style={{ fontSize: 21, color: '#C9D4E8', marginTop: 22, lineHeight: 1.6, width: 900 }}>这台「不需要看见的相机」到底能不能成。硬件、事件数据、模型三者的关系，以及一条可以从零成本开始的验证路线。</Text>
+        </Animation>
+        <Animation animType="fadeIn" duration={700} delay={760}>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 30 }}>
+                <Box style={{ width: 44, height: 2, background: '#FFB454' }} />
+                <Text style={{ fontSize: 16, color: '#FFB454', letterSpacing: 1 }}>① 模型验证 1 周 / 0 元　→　② 契约定稿　→　③ 硬件验证 6 周 / 几千元</Text>
+            </Box>
+        </Animation>
+        <Text style={{ fontSize: 15, color: '#8A97B0', marginTop: 32 }}>与《成像原理研究》配套 · 2026 年 11 月</Text>
+    </Box>
+</Slide>
